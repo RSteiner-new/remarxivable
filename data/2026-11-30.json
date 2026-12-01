@@ -1,0 +1,548 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T09:44:50Z",
+ "status": "final",
+ "source": "https://arxiv.org/list/math.CO/new",
+ "screened": 100,
+ "screened_new": 74,
+ "screened_cross": 26,
+ "scored": 100,
+ "shown": 30,
+ "order": "random",
+ "papers": [
+  {
+   "id": "2611.35480",
+   "type": "new",
+   "title": "On $Q$-Polynomial Graphs and Entrywise Closure of Their Adjacency Algebras",
+   "authors": [
+    "Ivy Liu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "18 pages, preliminary version, any comments are welcome",
+   "abstract": "We study the $Q$-polynomial property for general graphs introduced by P. Terwilliger. We prove that the Cartesian product of two $Q$-polynomial graphs is $Q$-polynomial whenever their eigenvalues, in suitable $Q$-polynomial orderings, form arithmetic progressions with the same common difference. We use this result to construct an infinite family of $Q$-polynomial graphs whose adjacency algebras are not closed under entrywise multiplication, disproving a conjecture of P. Terwilliger. We then propose a refined conjecture: every $Q$-polynomial graph whose adjacency algebra is not closed under entrywise multiplication admits two nontrivial equitable partitions such that each cell of one partition meets each cell of the other in exactly one vertex. We prove this refined conjecture for abelian Cayley graphs.",
+   "abs": "https://arxiv.org/abs/2611.35480",
+   "pdf": "https://arxiv.org/pdf/2611.35480"
+  },
+  {
+   "id": "2611.37436",
+   "type": "new",
+   "title": "Diagonal Boolean Ramsey numbers are superlinear",
+   "authors": [
+    "Krystian Gajdzica",
+    "Jędrzej Hodor",
+    "Piotr Micek"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "7 pages",
+   "abstract": "For a positive integer $n$, the Boolean lattice of order $n$, denoted $\\mathcal{B}_n$, is the family of all subsets of $\\{1,\\dots,n\\}$ ordered by inclusion. The diagonal Boolean Ramsey number $R(n)$ is the least integer $N$ such that every $2$-coloring of $\\mathcal{B}_N$ contains a monochromatic induced copy of $\\mathcal{B}_n$. We show that $R(n) = \\widetilde{\\Omega}(n^{3/2})$, which improves the previous linear bound of Ivan and Wessels. The upper bound remains $\\mathcal{O}(n^2)$. The proof was found by OpenAI's ChatGPT-6 Astra.",
+   "abs": "https://arxiv.org/abs/2611.37436",
+   "pdf": "https://arxiv.org/pdf/2611.37436"
+  },
+  {
+   "id": "2611.35288",
+   "type": "cross",
+   "title": "Efficient algorithms for uniformly sampling four- and five-colorings of grid regions",
+   "authors": [
+    "Jacob Platnick",
+    "Dana Randall"
+   ],
+   "categories": [
+    "cs.DS",
+    "math.CO"
+   ],
+   "primary": "cs.DS",
+   "comments": "21 pages, 3 figures",
+   "abstract": "A proper $q$-coloring of a graph assigns one of $q$ colors to each vertex so that adjacent vertices receive different colors, corresponding to the zero-temperature antiferromagnetic Potts model from statistical physics. On rectangular square-grid regions with free boundary, Glauber dynamics is known to mix rapidly for three colors and for every $q\\ge 6$, while the cases $q=4$ and $q=5$ have remained open for about two decades. We give efficient algorithms for both, using a different method for each. For four colors we give a fully polynomial randomized approximation scheme (FPRAS) for the number of proper four-colorings of an arbitrary bipartite planar graph, and an efficient sampling algorithm. The class contains every finite subgraph of $\\mathbb{Z}^2$: rectangular grids and grid domains with or without holes. On a simple graph with $N$ vertices, the counting algorithm achieves relative error $\\delta$ in time $O(N^{13}\\delta^{-2}\\log^2(2N/\\delta))$. The algorithm does not run a Markov chain on colorings directly. We use Rys' spin representation to show that the number of four-colorings equals $2^{N-M}$ times the partition function of a six-vertex model with weights $(2,1,1)$ on the medial graph, where $M$ is the number of edges, and we approximate this partition function with the recent FPRAS of Chen and Liu for counting the common bases of two matroids. For five colors we show that Glauber dynamics itself is rapidly mixing on rectangular grid regions. On an $h\\times w$ rectangle with free boundary, a heat bath that resamples two adjacent rows at a time mixes in $O(s\\log(n/\\varepsilon))$ updates, where $n=hw$ and $s$ is the shorter side, and Glauber dynamics has inverse spectral gap $O(ns^3)$. The analysis rests on a coupling estimate for two-row strips that was checked by an integer verifier.",
+   "abs": "https://arxiv.org/abs/2611.35288",
+   "pdf": "https://arxiv.org/pdf/2611.35288"
+  },
+  {
+   "id": "2611.36059",
+   "type": "cross",
+   "title": "The Nevo--Peeva conjecture on powers of edge ideals",
+   "authors": [
+    "Tai Huy Ha"
+   ],
+   "categories": [
+    "math.AC",
+    "math.CO"
+   ],
+   "primary": "math.AC",
+   "comments": "12 pages",
+   "abstract": "We establish the conjecture of Nevo and Peeva, which asserts that all sufficiently large powers of the edge ideal of a gapfree graph have linear resolutions. Equivalently, gapfreeness characterizes the graphs for which some positive power of the edge ideal has a linear resolution.",
+   "abs": "https://arxiv.org/abs/2611.36059",
+   "pdf": "https://arxiv.org/pdf/2611.36059"
+  },
+  {
+   "id": "2611.37383",
+   "type": "new",
+   "title": "Counterexamples to the Bilu--Linial signing conjecture in every degree $d\\ge3$ and an improved upper bound",
+   "authors": [
+    "Jonatan Beiruty"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "For every integer $d\\ge3$, we construct a finite $d$-regular graph $G$ such that every edge signing $s$ satisfies $\\|A_s\\|>2\\sqrt{d-1}$. This disproves the Bilu--Linial signing conjecture in every degree. We also prove that every finite simple graph of maximum degree at most $d$ has an edge signing satisfying \\[ \\|A_s\\|<(1+\\sqrt2)\\sqrt{d-1} \\approx2.414213\\ldots\\sqrt{d-1}. \\] Our proof uses direct, elementary linear-algebraic techniques and improves the best known universal coefficient for two-sided graph signing bounds. Using the same proof technique, we also recover the celebrated bound $2\\sqrt{d-1}$ for bipartite graphs.",
+   "abs": "https://arxiv.org/abs/2611.37383",
+   "pdf": "https://arxiv.org/pdf/2611.37383"
+  },
+  {
+   "id": "2611.35008",
+   "type": "new",
+   "title": "Avoiding Isosceles Triangles in the Integer Grid",
+   "authors": [
+    "Samuel Korsky"
+   ],
+   "categories": [
+    "math.CO",
+    "math.MG"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We construct a set of $\\Omega(n)$ points in the $n\\times n$ integer grid containing no isosceles triangle (including degenerate triangles). For every $\\varepsilon>0$, we also construct a set of $\\Omega_\\varepsilon(n^{2\\log_5 3-\\varepsilon})$ grid points containing no isosceles right triangle in any orientation, improving upon a bound of Károlyi and Solymosi.",
+   "abs": "https://arxiv.org/abs/2611.35008",
+   "pdf": "https://arxiv.org/pdf/2611.35008"
+  },
+  {
+   "id": "2611.35514",
+   "type": "new",
+   "title": "Least-distortion Euclidean embeddings of distance-regular graphs",
+   "authors": [
+    "Hirotake Kurihara"
+   ],
+   "categories": [
+    "math.CO",
+    "math.MG"
+   ],
+   "primary": "math.CO",
+   "comments": "14 pages, no figure",
+   "abstract": "Let $\\Gamma$ be a distance-regular graph of diameter $d$, with distinct eigenvalues $k=\\theta_0>\\theta_1>\\cdots>\\theta_d$ and cosine sequences $u_i(\\theta_j)$. For every $1\\le i\\le d$, we prove that $(1-u_i(\\theta_j))/(1-u_1(\\theta_j))$ is maximized over $1\\le j\\le d$ at $j=1$. This proves a conjecture of Cioabă, Gupta, Ihringer, and Kurihara arising from Vallentin's work on Euclidean embeddings. As a consequence, we determine the least Euclidean distortion of $\\Gamma$ and prove that the standard representation associated with $\\theta_1$ is optimal. The proof uses the Perron--Frobenius theorem and a nonnegative matrix representation of an element of the Bose--Mesner algebra.",
+   "abs": "https://arxiv.org/abs/2611.35514",
+   "pdf": "https://arxiv.org/pdf/2611.35514"
+  },
+  {
+   "id": "2611.36240",
+   "type": "new",
+   "title": "Triangles in $C_5$-free graphs",
+   "authors": [
+    "Guorong Gao",
+    "Jialin He",
+    "Tianchi Yang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "We already published an early version on GitHub in October 2026. URL: this https URL",
+   "abstract": "We determine asymptotically the maximum number of triangles in a $C_5$-free graph. More precisely, we prove that $$ex(n,K_3,C_5)=\\left(\\frac1{3\\sqrt3}+o(1)\\right)n^{3/2}, $$ establishing the asymptotic optimality of a construction of Bollobás and Győri. The proof combines counts of paths of length two with spectral estimates for adjacency matrices and graph removal lemmas.",
+   "abs": "https://arxiv.org/abs/2611.36240",
+   "pdf": "https://arxiv.org/pdf/2611.36240"
+  },
+  {
+   "id": "2611.36499",
+   "type": "new",
+   "title": "Ground sets of intersecting set-pair systems and maximal intersecting families",
+   "authors": [
+    "Elizaveta Iarovikova",
+    "Andrey Kupavskii",
+    "Hong Liu",
+    "Ilya Lobatskii",
+    "Yakov Shubin"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "An intersecting set-pair system is a family $\\{(A_i,B_i):1\\le i\\le m\\}$ such that $A_i\\cap B_j=\\varnothing$ if and only if $i=j$. Tuza asked how large its ground set can be when $|A_i|=a$ and $|B_i|=b$ for every $i$. We determine this maximum asymptotically, proving that \\[ n(a,b)=(1+o(1))\\max_{1\\le s\\le a}s\\binom{a+b-s}{b}, \\] for integers $a\\ge b\\ge1$ as $a\\to\\infty$. We also resolve asymptotically a question of Erdős and Lovász on the maximum size of the ground set of a maximal intersecting $k$-uniform family. We prove that this maximum is $(1/2+o(1))\\binom{2k-2}{k-1}$ as $k\\to\\infty$, showing that their construction is asymptotically optimal.",
+   "abs": "https://arxiv.org/abs/2611.36499",
+   "pdf": "https://arxiv.org/pdf/2611.36499"
+  },
+  {
+   "id": "2611.36835",
+   "type": "new",
+   "title": "Improved bounds for non-vanishing transversals",
+   "authors": [
+    "Adrian Beker"
+   ],
+   "categories": [
+    "math.CO",
+    "math.NT"
+   ],
+   "primary": "math.CO",
+   "comments": "17 pages",
+   "abstract": "Given $A_1,\\ldots,A_m \\subseteq \\mathbb{Z}$, a non-vanishing transversal is a sequence $(a_1,\\ldots,a_m) \\in A_1\\times\\ldots\\times A_m$ with no non-empty zero-sum subsequence. Let $g(m)$ be the least positive integer $n$ such that any $A_1,\\ldots,A_m$ of size $n$ have a non-vanishing transversal. It is not difficult to see that $g(m) \\geq m+1$, and Goddyn and Tarsi conjectured that this is tight. In this direction, Alon and Ruzsa proved the upper bound $g(m) \\leq m^{1+o(1)}$, in the quantitative form $g(m) \\leq m\\exp\\bigl(O(\\sqrt{\\log m\\log\\log m})\\bigr)$. In this paper, we improve this to $g(m) = O\\bigl(m(\\log m)^2\\bigr)$. The key ingredient is an improved upper bound on the expected minimum fractional part in a random dilate of a set of $n$ integers, which was found by GPT-6 Astra.",
+   "abs": "https://arxiv.org/abs/2611.36835",
+   "pdf": "https://arxiv.org/pdf/2611.36835"
+  },
+  {
+   "id": "2611.35292",
+   "type": "cross",
+   "title": "Stepping up to higher dimensions",
+   "authors": [
+    "Stevo Todorcevic",
+    "Jing Zhang"
+   ],
+   "categories": [
+    "math.LO",
+    "math.CO"
+   ],
+   "primary": "math.LO",
+   "comments": "51 pages",
+   "abstract": "We design a coloring $c_3: [\\omega_3]^4\\to \\omega$ such that $c''_3 [\\Gamma]^4=\\omega$ for any uncountable $\\Gamma\\subseteq \\omega_3.$ The method is based on far-reaching extensions of minimal walks and oscillation theory originally used by the first author in designing the corresponding lower-dimensional analogues $c_2: [\\omega_2]^3\\to \\omega$ and $c_1: [\\omega_1]^2\\to \\omega$ in [Tod94] and [Tod87], respectively.",
+   "abs": "https://arxiv.org/abs/2611.35292",
+   "pdf": "https://arxiv.org/pdf/2611.35292"
+  },
+  {
+   "id": "2611.37020",
+   "type": "new",
+   "title": "Sharp minimum-degree thresholds and stability for clique joins of odd cycles",
+   "authors": [
+    "Jinze Hu",
+    "Yanmei Hong",
+    "Menghan Ma",
+    "Qinghai Liu",
+    "Liping Zhang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "For an integer $c\\ge2$, the chromatic profile of a graph $H$, denoted by $\\delta_{\\chi}(H,c)$, is the infimum of all $d\\in[0,1]$ such that every sufficiently large $H$-free graph $G$ with $\\delta(G)\\ge d|V(G)|$ is $c$-colourable. For vertex-disjoint graphs $H_1$ and $H_2$, let $H_1\\vee H_2$ denote their join, obtained by adding all edges between them. We write $C_k$ and $K_r$ for the cycle on $k$ vertices and the complete graph on $r$ vertices, respectively. In this paper, we determine $\\delta_{\\chi}(K_r\\vee C_{2k+1},r+2)$ for all integers $r\\ge1$ and $k\\ge2$. We also establish quantitative stability results describing the structure of non-$(r+2)$-colourable $(K_r\\vee C_{2k+1})$-free graphs whose minimum degree is close to the corresponding threshold. We further determine the fixed-target homomorphism threshold for odd wheels, proving that $\\delta_{\\hom}(K_1\\vee C_{2k+1},\\overline{C_7})=\\max\\{5/9,(2k+3)/(4k+4)\\}$ for every $k\\ge2$.",
+   "abs": "https://arxiv.org/abs/2611.37020",
+   "pdf": "https://arxiv.org/pdf/2611.37020"
+  },
+  {
+   "id": "2611.35378",
+   "type": "new",
+   "title": "On the number of triangles in $K_{1,2,2}$-free graphs",
+   "authors": [
+    "Ritesh Goenka"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "6 pages",
+   "abstract": "For every sufficiently large $n \\in \\mathbb{N}$, we construct an $n$-vertex tripartite graph with at least $n^{2.0002}$ triangles in which no vertex neighbourhood contains a $4$-cycle, thereby giving an improved lower bound on the generalised Turán number $\\operatorname{ex}(n, K_3, K_{1,2,2})$. This answers a question of Kostochka, Mubayi, and Verstraëte on the Turán numbers of expansions of even wheels and also disproves Tsai's induced double Turán conjecture. Our construction labels vertices by vectors in the union of a lattice and one of its translates so that the three vertex labels on every triangle sum to an element of a Sidon set, thereby forbidding a $4$-wheel. The proof is due to GPT 6.2 Astra.",
+   "abs": "https://arxiv.org/abs/2611.35378",
+   "pdf": "https://arxiv.org/pdf/2611.35378"
+  },
+  {
+   "id": "2611.37859",
+   "type": "new",
+   "title": "Pairwise incomparable and uncomplemented families",
+   "authors": [
+    "Julia Böttcher",
+    "Pedram Noohi",
+    "Jozef Skokan",
+    "John Talbot"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "In 1976 Hilton proved that whenever families $\\mathcal{A}_1, \\mathcal{A}_2\\subseteq2^{[n]}$ are uncomplemented (i.e. $\\bar{A}\\not\\in \\mathcal{A}_i$ for $A\\in \\mathcal{A}_i$) and pairwise incomparable (i.e. if $A\\in \\mathcal{A}_i$ and $B\\in \\mathcal{A}_j$ for $i\\neq j$, then $A\\not\\subseteq B$ and $B\\not\\subseteq A$), then necessarily $|\\mathcal{A}_1|+|\\mathcal{A}_2|\\leq 2^{n-1}$. He then conjectured that extending this to $k$ families $\\mathcal{A}_1\\ldots ,\\mathcal{A}_k$ would lead to $\\sum_{i=1}^{k}|\\mathcal{A}_i|\\leq 2^{n-1}$. We prove this conjecture, and show that if at least three of the families are non-empty then in fact $\\sum_{i=1}^{k}|\\mathcal{A}_i|\\leq 2^{n-1}-1$, which is tight whenever $3\\leq k\\leq n$. Finally we show, again for $k \\ge 3$, that if for every $i\\not=j$ there is a complementary pair between $\\mathcal{A}_i$ and $\\mathcal{A}_j$, then $\\sum_{i=1}^k|\\mathcal{A}_i|\\leq 2^{n-1}-2$.",
+   "abs": "https://arxiv.org/abs/2611.37859",
+   "pdf": "https://arxiv.org/pdf/2611.37859"
+  },
+  {
+   "id": "2611.37153",
+   "type": "new",
+   "title": "A transversal Dirac theorem for Berge Hamilton cycles",
+   "authors": [
+    "Ailian Chen",
+    "Nayi Jin",
+    "Zihao Wei"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "33 pages",
+   "abstract": "Let $\\mathcal{H}=(H_1,\\ldots,H_n)$ be an $r$-graph system on $n$ vertices, $3\\le r<n$. We prove that $\\mathcal{H}$ has a rainbow Berge Hamilton cycle if every $H_i$ has minimum vertex degree at least $\\binom{\\lfloor(n-1)/2\\rfloor}{r-1}+1$ for $2r<n$, or at least $r$ for $2r\\ge n$. The bound is sharp for every $(n,r)$, even for identical layers.",
+   "abs": "https://arxiv.org/abs/2611.37153",
+   "pdf": "https://arxiv.org/pdf/2611.37153"
+  },
+  {
+   "id": "2611.36811",
+   "type": "new",
+   "title": "Erdős-Szekeres bound for induced Ramsey numbers",
+   "authors": [
+    "Rajko Nenadov"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "16 pages",
+   "abstract": "The Erdős-Szekeres bound from 1935 gives $\\log r(F,H)=O(s\\log(2t/s))$ for all graphs $F$ and $H$ on $s$ and $t$ vertices, respectively, where $2\\le s\\le t$. We prove that this bound extends to induced Ramsey numbers. The dependence on $s$ and $t$ is optimal in general, up to an absolute constant factor.",
+   "abs": "https://arxiv.org/abs/2611.36811",
+   "pdf": "https://arxiv.org/pdf/2611.36811"
+  },
+  {
+   "id": "2611.36392",
+   "type": "new",
+   "title": "Polypositroids are Ehrhart positive",
+   "authors": [
+    "Yao Li",
+    "Sihong Shao"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "35 pages, 4 figures. We obtained the main result on October 13, 2026. We count lattice points by inclusion-exclusion over interval partitions. To prove that the Ehrhart coefficients are nonnegative, we use volume estimates near the truncation endpoints to control the negative terms before taking one-sided limits of the integral kernels",
+   "abstract": "We prove that integral polypositroids are Ehrhart positive. In particular, all positroid base polytopes are Ehrhart positive. An inclusion-exclusion recurrence for lattice-point generating functions is derived from the interval inequalities. The generating functions are represented by operators whose integral kernels are computed using divided differences. Weight-preserving cancellation reduces the proof to two endpoint corrections given by one-sided kernel limits at the lower and upper bounds on the coordinate sum. A volume estimate near each endpoint shows that both corrections have nonnegative coefficients. The Ehrhart polynomial is then recovered from the lower correction at the prescribed total coordinate sum.",
+   "abs": "https://arxiv.org/abs/2611.36392",
+   "pdf": "https://arxiv.org/pdf/2611.36392"
+  },
+  {
+   "id": "2611.36316",
+   "type": "new",
+   "title": "Counterexamples to the Laborde--Payan--Xuong Conjecture and the Directed Path Partition Conjecture",
+   "authors": [
+    "Jiangdong Ai",
+    "Xiangjun Wang",
+    "Ruibo Zhao"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "12 pages, 3 figures",
+   "abstract": "Let $D$ be a digraph and let $\\lambda(D)$ denote the number of vertices in a longest path of $D$. In 1982, Laborde, Payan and Xuong conjectured that every digraph $D$ has a stable set which meets every longest path of $D$. For $\\lambda(D)\\ge2$, this is the case $q=1$ of the Directed Path Partition Conjecture, which states that for every digraph $D$ and every integer $q$ with $1\\le q\\le \\lambda(D)-1$, there exists a partition $(A,B)$ of $V(D)$ such that $\\lambda(D[A])\\le q$ and $\\lambda(D[B])\\le \\lambda(D)-q$. In this paper, we disprove both conjectures, even for oriented graphs. For every integer $\\ell\\ge 28$, we construct an oriented graph $D_\\ell$ with $\\ell(\\ell+3)$ vertices and $\\lambda(D_\\ell)=\\ell$ such that no stable set of $D_\\ell$ meets every longest path of $D_\\ell$. The smallest graph in this family is $D_{28}$, with $868$ vertices.",
+   "abs": "https://arxiv.org/abs/2611.36316",
+   "pdf": "https://arxiv.org/pdf/2611.36316"
+  },
+  {
+   "id": "2611.35252",
+   "type": "new",
+   "title": "Weakly intersecting--union families",
+   "authors": [
+    "Yang Huang",
+    "Andrey Kupavskii",
+    "Anyuan Tian"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "A family of subsets of an $n$-element set, $n\\ge2$, is weakly intersecting--union if any two members intersect and fail to cover the ground set unless they are complementary. We determine its maximum size, resolving the last remaining problem in Gronau's 1981 classification of Boolean conditions on pairs of sets. The maximum is $2^{n-2}$ for odd $n$ and for $n\\ge 10$, and $\\binom {n}{n/2}$ for $n=2,4,6,8$. In the proof, we use the Marica--Schönheim difference inequality, bounds on ranks of incidence matrices, and a double count of common subsets that omit a given point.",
+   "abs": "https://arxiv.org/abs/2611.35252",
+   "pdf": "https://arxiv.org/pdf/2611.35252"
+  },
+  {
+   "id": "2611.35422",
+   "type": "new",
+   "title": "Torsion in the homology of subrack lattices",
+   "authors": [
+    "Amir Saki",
+    "Usef Faghihi"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "7 pages",
+   "abstract": "Heckenberger, Shareshian, and Welker asked whether the order complex of the nonempty proper subracks of a rack can have torsion in its integral homology. We construct a finite quandle whose homology in degree 298 has a cyclic direct summand of order 2. More generally, for each finite simplicial complex K with at least one vertex, we construct a finite conjugation quandle whose proper subrack order complex has a suspension of K as a homotopy retract. It follows that every finite abelian group occurs as a direct summand in the integral homology of such an order complex. Heckenberger, Shareshian, and Welker also asked whether a proper subrack order complex can be acyclic. For finite racks, we show that this is equivalent to asking whether the order complex is contractible for some union of conjugacy classes in a finite group with trivial solvable radical.",
+   "abs": "https://arxiv.org/abs/2611.35422",
+   "pdf": "https://arxiv.org/pdf/2611.35422"
+  },
+  {
+   "id": "2611.36285",
+   "type": "cross",
+   "title": "The Asymptotic Rank of the Five-Cycle Tensor",
+   "authors": [
+    "Emile Anand"
+   ],
+   "categories": [
+    "cs.CC",
+    "math.AG",
+    "math.CO",
+    "math.MG"
+   ],
+   "primary": "cs.CC",
+   "comments": "20 pages, 2 figures",
+   "abstract": "Graph tensors generalize the matrix multiplication tensor, and their asymptotic rank measures both the complexity of the associated multilinear forms and the cost of creating networks of entangled states. The five-cycle is the first graph beyond the triangle, and its asymptotic rank was only known to lie between $n^4$ and $n^{25/6}$. By Strassen's duality theorem, asymptotic rank is controlled by spectral points, and each spectral point assigns prices to the edges of a graph that behave like distances. These distances always come from a CAT(0) space, which is a space of nonpositive curvature in which every triangle is at least as thin as a Euclidean triangle with the same side lengths. Euclidean spaces, trees, and hyperbolic spaces are all examples. This turns upper bounds on tensor rank into questions about the geometry of a few points. We prove a sharp inequality for five points in a CAT(0) space. If $S$ is the sum of the five cyclic side lengths, $L$ is the sum of the five diagonals, and $r_i$ is the sum of the distances from the $i$'th point to the others, then $L+r_{e+3}\\le 3S$ whenever $\\{e,e+1\\}$ is a longest side, and the constant $3$ is best possible. Combined with Zhou's copositive constraint on spectral points, this shows that $L$ is at most $49/12$, which is sharp. Together with the exact exponent of rectangular matrix multiplication, it gives $\\widetilde{R}_{\\mathbb F}(\\mathsf{GT}_n(C_5))=n^{49/12}$. We also give bounds for pentagons with unequal bond dimensions and for graphs with fractional pentagon packings, and we determine the exponent of separated decompositions of $\\mathrm{tr}(A_0 A_1 A_2 A_3 A_4)$. As an application to quantum information, we show that five parties who share GHZ states and use stochastic local operations need asymptotically $49/12$ GHZ states per copy to create a pentagon of qubit EPR pairs.",
+   "abs": "https://arxiv.org/abs/2611.36285",
+   "pdf": "https://arxiv.org/pdf/2611.36285"
+  },
+  {
+   "id": "2611.36721",
+   "type": "new",
+   "title": "A proof of the weak Meyniel's Conjecture",
+   "authors": [
+    "Joshua Erde"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "Initial version, comments welcome",
+   "abstract": "Cops and robbers is a pursuit game played on graphs by two players, one controlling a robber and one controlling a family of cops. The cop number $c(G)$ of a graph is defined to be the smallest number of cops which have a strategy to catch a robber. Probably the most well-known conjecture in the area is Meyniel's conjecture, that $c(G) = O( \\sqrt{n})$ for every connected $n$-vertex graph $G$. Despite much attention, after 40 years the best known bounds are of the form $c(G) \\leq n^{1-o(1)}$ and it is an open problem, known as the weak Meyniel's conjecture, to give a bound of the form $n^{1-\\varepsilon}$ for some $\\varepsilon >0$. In this paper we give a proof of the weak Meyniel's conjecture, showing that $c(G) = O\\left( n^{\\frac{3}{4}}\\ln n\\right)$. Our proof is probabilistic in nature, relying on an information theoretical argument to show that for every fixed distribution on robber walks of length $\\textrm{diam}(G)\\cdot \\ln n$, there is a deterministic adaptive strategy for one cop that intercepts a walk sampled from this distribution with probability $\\Omega\\left(n^{-\\frac{1}{2}}\\right)$.",
+   "abs": "https://arxiv.org/abs/2611.36721",
+   "pdf": "https://arxiv.org/pdf/2611.36721"
+  },
+  {
+   "id": "2611.35194",
+   "type": "new",
+   "title": "More than $2^d$ neighbourly simplices in $\\mathbb R^d$",
+   "authors": [
+    "Jarosław Grytczuk",
+    "Andrzej P. Kisielewicz",
+    "Krzysztof Przesławski"
+   ],
+   "categories": [
+    "math.CO",
+    "math.MG"
+   ],
+   "primary": "math.CO",
+   "comments": "20 pages, 1 figure",
+   "abstract": "Two $d$-simplices in $\\R^d$ are neighbourly if their intersection is $(d-1)$-dimensional. Let $S_d$ be the largest size of a family of pairwise neighbourly $d$-simplices in $\\R^d$. Zaks constructed $2^d$ such simplices, and it has been conjectured that $S_d=2^d$; this is true for $d\\le3$. We construct $18$ pairwise neighbourly $4$-simplices in $\\R^4$. Combined with Zaks's doubling step this gives $S_d\\ge 9\\cdot2^{d-3}$ for every $d\\ge4$, so the conjecture fails in every dimension $d\\ge4$. The construction rests on nine $4$-simplices that lie on one side of a hyperplane and have a facet in it. Nine is one more than the largest number of pairwise neighbourly tetrahedra, and indeed eleven of the $36$ contacts take place strictly above the hyperplane. For upper bounds we use neighbourly codes: sets of words of weight $k$ over $\\{0,1,\\st\\}$ with pairwise different supports, every two of which conflict in exactly one position. Their largest size $M_k$ satisfies $S_d\\le M_{d+1}$. We prove $M_k<\\tfrac{35}{46}\\,2^k$ for all $k$ and $M_k=3\\cdot2^{k-2}$ for $k\\le8$. Consequently $S_d<\\tfrac{35}{23}\\,2^d$ for all $d$, and $18\\le S_4\\le24$. We also show that a neighbourly family in $\\R^d$ with more than $2^d$ members contains two rainbow triples sharing two members.",
+   "abs": "https://arxiv.org/abs/2611.35194",
+   "pdf": "https://arxiv.org/pdf/2611.35194"
+  },
+  {
+   "id": "2611.37707",
+   "type": "new",
+   "title": "Counterexamples to the List Total Colouring Conjecture from any regular graph",
+   "authors": [
+    "Wouter Cames van Batenburg",
+    "Jan Goedgebeur",
+    "Giuseppe Mazzuoccolo",
+    "Pietro Negrini"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "11 pages, 3 figures",
+   "abstract": "Noel recently disproved the List Total Colouring Conjecture by exhibiting a cubic graph of order $20$ with total chromatic number $4$ and list total chromatic number $5$. We show that such a counterexample is a particular instance of a much broader construction, which produces counterexamples from any $t$-regular graph, for every $t\\geq 3$. More precisely, replacing each vertex of a $t$-regular graph $G$ with a copy of $K_{t-1,t}$ and joining corresponding terminals yields a $t$-regular graph $R_t(G)$ with total chromatic number $t+1$ and list total chromatic number $t+2$. Consequently, there are infinitely many regular counterexamples of every degree at least three. Moreover, they can be chosen to be bipartite.",
+   "abs": "https://arxiv.org/abs/2611.37707",
+   "pdf": "https://arxiv.org/pdf/2611.37707"
+  },
+  {
+   "id": "2611.35004",
+   "type": "new",
+   "title": "A counterexample to Terao's conjecture for free hyperplane arrangements over $\\mathbb{F}_{121}$",
+   "authors": [
+    "Shuhei Tsujie"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "3 pages",
+   "abstract": "We give a counterexample to Terao's conjecture for free hyperplane arrangements defined over the finite field $\\mathbb{F}_{121}$.",
+   "abs": "https://arxiv.org/abs/2611.35004",
+   "pdf": "https://arxiv.org/pdf/2611.35004"
+  },
+  {
+   "id": "2611.35827",
+   "type": "new",
+   "title": "Existence of strong starters in finite abelian groups",
+   "authors": [
+    "Xiaomiao Wang",
+    "Tao Feng",
+    "Hengrui Liu",
+    "Weiyi Sun"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "17 pages",
+   "abstract": "Let $(G,+)$ be a finite abelian group of odd order with identity $0_G$. A strong starter in $G$ is a set of unordered pairs $\\{\\{x_i,y_i\\}:1\\le i\\le (|G|-1)/2\\}$ such that these pairs partition $G\\setminus\\{0_G\\}$, the set $\\{\\pm(x_i-y_i):1\\le i\\le (|G|-1)/2\\}$ equals $G\\setminus\\{0_G\\}$, and the sums $x_i+y_i$, $1\\le i\\le (|G|-1)/2$, are distinct and nonzero. Horton (1989) conjectured that every nontrivial finite abelian group of odd order admits a strong starter except for $\\mathbb{Z}_3$, $\\mathbb{Z}_5$, $\\mathbb{Z}_9$, and $\\mathbb{Z}_3\\times\\mathbb{Z}_3$. In this paper, we confirm Horton's conjecture. As applications, we determine which cycles of odd order or twice an odd order admit optimal extended irregular dominating sets. We also establish the existence of three pairwise orthogonal starters in finite abelian groups of odd order, and the existence of cyclic Room squares.",
+   "abs": "https://arxiv.org/abs/2611.35827",
+   "pdf": "https://arxiv.org/pdf/2611.35827"
+  },
+  {
+   "id": "2611.37649",
+   "type": "new",
+   "title": "Graph reductions and the topology of flag complexes",
+   "authors": [
+    "Jesús F. Espinoza",
+    "Martín Eduardo Frías-Armenta",
+    "Rosalía G. Hernández-Amador",
+    "Héctor A. Hernández-Hernández"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.CG",
+    "cs.DM",
+    "cs.GR"
+   ],
+   "primary": "math.CO",
+   "comments": "24 pages. Ancillary material includes the 10-page supplement \"Finite closures and graph certificates\" and two programs for counting cop-win graphs of order ten",
+   "abstract": "Ivashchenko's transformations characterise the graphs whose clique complexes are contractible. A graph is strong I-contractible if it reduces to one vertex by deleting vertices and edges. At each step the neighbours of the vertex, or the common neighbours of the endpoints of the edge, must induce a strong I-contractible graph. Write $\\mathfrak{I}_S$ for this family. We show that $14$ is the least order of an I-contractible graph outside $\\mathfrak{I}_S$ and also the least number of vertices of a contractible, non-collapsible flag complex. Our example attains both bounds. Its clique complex has no free face, yet adding one edge to the graph gives a member of $\\mathfrak{I}_S$. Since the common neighbours of its endpoints induce a path, the new edge can be deleted admissibly. If contractibility is weakened to acyclicity over $\\mathbb{F}_2$, the minimum order outside $\\mathfrak{I}_S$ drops to $13$. There are exactly three examples of that order up to isomorphism, each with first integral homology $\\mathbb{Z}/3$. They also attain the least number of vertices of a flag complex with odd torsion in first homology. These three graphs disprove the acyclicity assertion of Conjecture 14 of Dochtermann, Espinoza, Frías-Armenta and Hernández. The graph of order $14$ and its one-edge extension disprove the remaining assertion and Conjecture 15, respectively. The lower bounds follow from an enumeration of connected graphs through order $13$. Among $K_4$-free graphs of order $14$, exactly eight isomorphism classes are I-contractible and lie outside $\\mathfrak{I}_S$.",
+   "abs": "https://arxiv.org/abs/2611.37649",
+   "pdf": "https://arxiv.org/pdf/2611.37649"
+  },
+  {
+   "id": "2611.37002",
+   "type": "new",
+   "title": "A proof of the Letzter--Morrison conjecture on reduced multisets",
+   "authors": [
+    "Wenkai Yang",
+    "Chuhan Lei"
+   ],
+   "categories": [
+    "math.CO",
+    "math.NT"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "A finite multiset over an abelian group is reduced if every proper submultiset has fewer distinct subsequence sums. Letzter and Morrison introduced reduced multisets in 2023 to study zero-sum cycles in complete digraphs. For a prime $p$, let $h_p(2)$ be the maximum size of a reduced multiset over $C_p^2$. Letzter and Morrison [7] established the lower bound $h_p(2)\\ge2p-2$ and conjectured that $h_p(2)\\le2p+c$ for some absolute constant $c$. %, and the upper bound $h_p(2)\\le2p-1$ follows from Peng's result on additive bases. In this paper, we use two different methods to prove that $h_p(2)=2p-2$ for every prime $p$, and formed this construction.",
+   "abs": "https://arxiv.org/abs/2611.37002",
+   "pdf": "https://arxiv.org/pdf/2611.37002"
+  },
+  {
+   "id": "2611.35499",
+   "type": "new",
+   "title": "On Support Enumerators of Polymatroids",
+   "authors": [
+    "Warut Thawinrak"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "27 pages",
+   "abstract": "We generalize the strong Mason conjecture to integral polymatroids (also known as independence polytopes). Specifically, we introduce the support enumerator of an integral polymatroid as the polynomial $c_0 + c_1t + \\cdots$, whose coefficient $c_k$ is the number of lattice points in the polymatroid with exactly $k$ positive coordinates, and conjecture that these coefficients form a strongly log-concave sequence. We show that our conjecture holds for polymatroids that are Minkowski sums of simplices, and provide alternative descriptions of their support enumerators. Beyond log-concavity, we also study the palindromicity, $\\gamma$-positivity, and real-rootedness of the support enumerators. We provide several characterizations of palindromic support enumerators. In particular, we show that the palindromicity holds precisely when the polymatroid is a preorder polytope. We further show that these palindromic support enumerators are $\\gamma$-positive, are the $h$-polynomials of simplicial polytopes, and are not real-rooted in general. Our results resolve several conjectures of Athanasiadis and Chapoton.",
+   "abs": "https://arxiv.org/abs/2611.35499",
+   "pdf": "https://arxiv.org/pdf/2611.35499"
+  },
+  {
+   "id": "2611.37621",
+   "type": "new",
+   "title": "Sharp bounds and interlacing for linear combinations of Eulerian-type polynomials",
+   "authors": [
+    "Shi-Mei Ma"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "91 pages",
+   "abstract": "The Eulerian polynomials $A_n(x)$ count permutations of $\\{1,2,\\ldots,n\\}$ by descents. For $n\\ge3$, write $$ A_n+bA_{n-1}+cA_{n-2} =(A_n-cxA_{n-2})+\\bigl(bA_{n-1}+c(1+x)A_{n-2}\\bigr). $$ The summands are symmetric polynomials in degrees $n-1$ and $n-2$. To study the zeros of $A_n-cxA_{n-2}$, we use the operators $\\mathcal L_s=(z^2-1)\\frac{d}{dz}+sz$. Let $F$ and $G$ have the same degree $d\\ge2$ and be both even or both odd. Suppose $F(1)=0$ and their zeros are simple and lie in $[-1,1]$ and $(-1,1)$, respectively. If their positive zeros alternate strictly, so do those of $\\mathcal L_\\mu F$ and $\\mathcal L_\\nu G$ whenever $\\nu>0$ and $0\\le\\nu-\\mu\\le2$. This range is sharp uniformly in $\\nu>0$. We determine when $A_n-cxA_{n-2}$ has only simple real zeros, proving Zhang's conjecture, and when $(1+x)A_n+kxA_{n-1}$ is Hurwitz stable. We also prove the real-rootedness of the descent polynomial of $(n-3)$-stack-sortable permutations for $n\\ge4$. A residue criterion gives sharp real-rootedness bounds for three-term combinations in five Eulerian and Narayana families. For cycle-weighted Eulerian polynomials $A_n(x;q)$, we determine when $A_n(x;q)+b_iA_{n-1}(x;q)-cxA_{n-2}(x;q)$ forms a fully interlacing row as $b_i$ increases. For $q>0$, the $q$-Eulerian transformation sends every nonzero nonnegative combination of $t^{n-j}(1+t)^j$, $0\\le j\\le n$, to a real-rooted polynomial for all $n\\ge1$ if and only if $q\\ge1$.",
+   "abs": "https://arxiv.org/abs/2611.37621",
+   "pdf": "https://arxiv.org/pdf/2611.37621"
+  }
+ ],
+ "surveys": [],
+ "listed_new": 74,
+ "listed_cross": 26
+}
