@@ -1,0 +1,566 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T09:45:41Z",
+ "status": "final",
+ "source": "https://arxiv.org/list/math.CO/new",
+ "screened": 180,
+ "screened_new": 123,
+ "screened_cross": 57,
+ "scored": 180,
+ "shown": 30,
+ "order": "random",
+ "papers": [
+  {
+   "id": "2611.40206",
+   "type": "new",
+   "title": "A tower of reducible sets and new lower bounds for three-term progression-free sets in $\\mathbb{F}_p^n$ and in the integers",
+   "authors": [
+    "Christian Elsholtz",
+    "Arnd Roth"
+   ],
+   "categories": [
+    "math.CO",
+    "math.NT"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We develop an inductive construction of non-mid-point reducible sets in tori of arbitrary dimension. It is a new type of lifting to higher dimensions, which can improve upon the density obtained by Cartesian products. Starting from a one-dimensional interval, the construction produces a tower of sets whose slice measures satisfy a linear recursion. We prove an additional exponential growth compared with the previous constructions. By the lifting principle of Elsholtz, Proske and Sauermann this yields three-term progression-free subsets of $(\\Zm)^n$ of size $(cm)^{n-O(\\log n)}$ with $c=0.554993$, for every fixed $m\\ge2$, where $c=\\sqrt{7/24}\\approx0.5401$ was known. A quantitative version of the induction preserves the potentials that Elsholtz, Hunter, Proske and Sauermann use in Behrend's construction, up to arbitrarily small losses of volume. Consequently $r_3(N)\\ge N\\cdot2^{-(C+o(1))\\sqrt{\\log_2N}}$ with $C<2.60685$, improving the previous constant $2\\sqrt{\\log_2(24/7)}\\approx2.6665$. A different removal order yields larger reducible sets in dimensions two and three, and improves the construction in dimension four. We also prove upper bounds for reducible sets and for the inductive construction.",
+   "abs": "https://arxiv.org/abs/2611.40206",
+   "pdf": "https://arxiv.org/pdf/2611.40206"
+  },
+  {
+   "id": "2611.40501",
+   "type": "new",
+   "title": "List-avoiding orientation of graphs and spanning Alon-Tarsi subdigraphs",
+   "authors": [
+    "Chenglong Deng",
+    "Xuding Zhu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Given a graph $G$ and a list assignment $F$ that assigns to each vertex $v$ a set $F(v)$ of integers, an orientation $D$ of $G$ is $F$-avoiding if $d_D^+(v) \\notin F(v)$ for each vertex $v$. Akbari, Dalirrooyfard, Ehsani, Ozeki and Sherkati proposed the following conjectures: (1) If $G$ has an orientation $D$ such that $|F(v)| \\le d_D^+(v)-1$, then $G$ has an $F$-avoiding orientation. (2) If $|F(v)| \\le \\frac{d_G(v)-1}{2}$, then $G$ has an $F$-avoiding orientation. An application of Combinatorial Nullstellensatz relates the list avoiding orientation problem of a graph $G$ to Alon-Tarsi orientation of spanning subgraphs of $G$. This paper proves that every finite loopless digraph $D$ has a subset $S$ of arcs such that the underlying graph $\\underline{S}$ of $S$ is a forest, and $D-S$ is an AT-digraph. Moreover, every orientation $S'$ of $\\underline{S}$ extends to an orientation $D'$ of $\\underline{D}$ such that $D$ and $D'$ have the same out-degree sequence, and $D'-S'$ is an AT-digraph. As a consequence, we confirm Conjecture (1), and a slightly weaker version of Conjecture (2):If $|F(v)| \\le d_G(v)/2-1$ for each vertex $v$, then $G$ has an $F$-avoiding orientation. We also prove the upper bound $o_\\ell(G)\\le o(G)+2$ conjectured by Abe and Ozeki for the list-orientation number.",
+   "abs": "https://arxiv.org/abs/2611.40501",
+   "pdf": "https://arxiv.org/pdf/2611.40501"
+  },
+  {
+   "id": "2611.38489",
+   "type": "new",
+   "title": "Positivity of polynomial quotients of q-binomial coefficients",
+   "authors": [
+    "Shuai Yang",
+    "Yueming Zhong"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "12 pages,no figures",
+   "abstract": "We prove the conjecture of Gatzweiler and Krattenthaler that a polynomial quotient of two Gaussian binomial coefficients with the same upper index has nonnegative integer coefficients. For $0\\le\\ell<k\\le n/2$, such a quotient $\\qbin nk/\\qbin n\\ell$ is the Hilbert series of an Artinian weighted complete intersection, with weights and defining degrees prescribed by its product formula. The underlying combinatorial result concerns two disjoint integer intervals of equal length: divisibility inequalities imply the semigroup inequalities that guarantee the existence of the required regular sequence. The proof uses Kneser's addition theorem and an elementary lemma locating a multiple of the largest generator. In the final case, we change the cyclic modulus from the largest generator to the smallest. We also give an explicit specialization over the rational numbers and an algorithm that constructs finite monomial sets, closed under taking divisors, whose weight enumerators are these quotients. A four-variable example illustrates the complete intersection realization.",
+   "abs": "https://arxiv.org/abs/2611.38489",
+   "pdf": "https://arxiv.org/pdf/2611.38489"
+  },
+  {
+   "id": "2611.40441",
+   "type": "new",
+   "title": "A proof of the equitable vertex arboricity conjecture",
+   "authors": [
+    "Bei Niu",
+    "Xin Zhang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We prove that every simple graph $G$ admits an equitable partition into $r$ induced forests whenever $r\\ge\\lceil(\\Delta(G)+1)/2\\rceil$. This settles the equitable vertex arboricity conjecture of Wu, Zhang, and Li (2013) in its full form.",
+   "abs": "https://arxiv.org/abs/2611.40441",
+   "pdf": "https://arxiv.org/pdf/2611.40441"
+  },
+  {
+   "id": "2611.38638",
+   "type": "new",
+   "title": "The Proof of the Faudree--Gyárfás--Schelp--Tuza Conjecture",
+   "authors": [
+    "Zhijun Lu",
+    "Chengshuo Qiao",
+    "Qirui Ying",
+    "Huimin Song"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "26 pages, 6 figures. Supplementary proofs, verification code, and data are available at this https URL",
+   "abstract": "In 1990, Faudree, Gyárfás, Schelp and Tuza proposed a relaxation of their multigraph version of the Erdős--Nešetřil conjecture on strong edge coloring. They conjectured that every finite loopless multigraph $G$ satisfies $\\omega(L(G)^2)\\leq\\Delta^2+\\lfloor\\frac{\\Delta}{2}\\rfloor^2$, where $\\Delta=\\Delta(G)$ is the maximum degree, $L(G)$ is the line graph of $G$, and $\\omega$ is the clique number. In this paper, we prove this conjecture. We first introduce the weighted flag algebra method, which generalizes the local flag algebra method of Davey et al. [ arXiv:2607.12461 ], to show that $\\omega(L(G)^2)\\leq\\frac{5}{4}\\Delta^2$ for every finite loopless multigraph $G$. This settles the even-degree case. For odd $\\Delta\\geq 9$, we show that if $\\omega(L(G)^2)>\\Delta^2+\\lfloor\\frac{\\Delta}{2}\\rfloor^2$, then $L(G)^2$ has a clique exceeding this bound whose vertices correspond to a set of edges of $G$ that includes both a pair of parallel edges and five edges forming an induced five-cycle in the underlying simple graph of $G$. Counting around such cycles gives a bound that contradicts the weighted flag inequalities. The remaining small degrees are handled separately, thereby completing the proof.",
+   "abs": "https://arxiv.org/abs/2611.38638",
+   "pdf": "https://arxiv.org/pdf/2611.38638"
+  },
+  {
+   "id": "2611.38892",
+   "type": "new",
+   "title": "Rank and Order of Graphs: A Seidel Matrix Approach",
+   "authors": [
+    "Ebrahim Ghorbani"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "17 pages",
+   "abstract": "Motivated by the problem of relating the chromatic number of a graph to its rank and its connections to communication complexity, Kotlov and Lovász (1996) proved that the maximum order of a reduced graph of rank $r$ is $\\Theta(2^{r/2})$, where the rank of a graph is the rank of its adjacency matrix $A$, and reduced means that $A$ has distinct nonzero rows. Akbari, Cameron and Khosrovshahi (2004) conjectured that this maximum is $2^{r/2+1}-2$ for even $r$ and $5\\cdot2^{(r-3)/2}-2$ for odd $r$. Ghorbani, Mohammadian and Tayfeh-Rezaie (2015) proved that if the conjecture is false, then there exists a counterexample of rank at most $46$. We prove the conjecture and characterize all graphs of maximum order. Our proof is independent of the reduction to rank at most $46$. We also prove the analogous conjecture for the corank of a graph, defined as the rank of $A+I$. Our approach brings both conjectures into a unified framework by recasting them as extremal problems for Seidel matrices. Our proofs combine linear algebra over the binary and real fields with elementary discrete Fourier analysis.",
+   "abs": "https://arxiv.org/abs/2611.38892",
+   "pdf": "https://arxiv.org/pdf/2611.38892"
+  },
+  {
+   "id": "2611.38230",
+   "type": "new",
+   "title": "Genus monotonicity for numerical semigroups",
+   "authors": [
+    "Mingchang Liu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "41 pages, 2 figures. Code and exact data included as ancillary files",
+   "abstract": "Let $n_g$ denote the number of numerical semigroups of genus $g$. We prove that $n_{g+1}\\ge n_g$ for every integer $g\\ge0$, establishing the weak monotonicity form of the Bras-Amorós conjecture. The result applies to all numerical semigroups, without restrictions on multiplicity or conductor. The computer-assisted proof begins with a partial injection from genus $g$ to genus $g+1$. Its exceptional sources are leaves whose largest Kunz coordinate is four or five, and an explicit family of unused targets contains at least as many elements as this exceptional family. We establish this comparison by combining generating-function estimates for these semigroup populations with coefficient bounds obtained from relaxed Kunz-coordinate conditions. The relaxed counts are evaluated by transfer recurrences on paths and cycles. Explicit analytic estimates prove the comparison for $g\\ge837$; exact finite comparisons, combining transfer coefficients with analytic bounds, cover $1\\le g\\le836$. These computations do not require a census of all semigroups in the finite range. The stronger Fibonacci inequality is not established by this argument.",
+   "abs": "https://arxiv.org/abs/2611.38230",
+   "pdf": "https://arxiv.org/pdf/2611.38230"
+  },
+  {
+   "id": "2611.38352",
+   "type": "new",
+   "title": "Sublinear Bounds for Hat Guessing Numbers on Bipartite Graphs and Directed Blow-ups",
+   "authors": [
+    "Žarko Ranđelović"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "21 pages",
+   "abstract": "Consider a game in which players are placed at the vertices of a graph, each wearing a hat of one of $q$ possible colours. Each player can see the hats of their neighbours but not their own, and the players simultaneously guess the colours of their own hats. The hat-guessing number of the graph is the largest $q$ for which the players have a strategy that guarantees at least one correct guess, regardless of the assignment of hats. Gadouleau and Georgiou showed that the hat-guessing number of the complete bipartite graph $K_{n,n}$ is at most $n+1$. We show that it is in fact at most $(1+o(1))n/\\log\\log n$, hence proving a conjecture of He, Ido and Przybocki for sufficiently large $n$. More generally, we show that the hat-guessing number $\\mathrm{HG}(K_{m,n})=o(m)$ whenever $m\\leq n$ and $\\log n=o(m)$, as $m\\to\\infty$. We extend our results to certain classes of directed graphs, including blow-ups of directed cycles of arbitrary length. We also show that the leading asymptotic term in our bound cannot be improved within the probabilistic framework used in this paper.",
+   "abs": "https://arxiv.org/abs/2611.38352",
+   "pdf": "https://arxiv.org/pdf/2611.38352"
+  },
+  {
+   "id": "2611.39748",
+   "type": "new",
+   "title": "A constructible non-shellable $3$-sphere",
+   "authors": [
+    "Bruno Benedetti",
+    "Giuliamaria Menara"
+   ],
+   "categories": [
+    "math.CO",
+    "math.GT"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We extend the obstructions to shellability, constructibility and vertex-decomposability from knots to links. We also refine the existing obstructions to shellability, by following how a link grows along a shelling, in the spirit of persistent homology. This allows us to give the first example of a constructible, unshellable $3$-sphere, thereby settling a long-standing problem in combinatorial topology.",
+   "abs": "https://arxiv.org/abs/2611.39748",
+   "pdf": "https://arxiv.org/pdf/2611.39748"
+  },
+  {
+   "id": "2611.38698",
+   "type": "new",
+   "title": "Parity obstructions to precompact Ramsey expansions",
+   "authors": [
+    "Sofia Brenner",
+    "Jan Hubička",
+    "Colin Jahel",
+    "Jaroslav Nešetřil"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.DM",
+    "math.DS",
+    "math.GR",
+    "math.LO"
+   ],
+   "primary": "math.CO",
+   "comments": "30 pages. Accompanying Lean 4 formalisation: this https URL",
+   "abstract": "We give three strong amalgamation Fraïssé classes in finite languages with function symbols whose limits are $\\omega$-categorical and admit no precompact Ramsey expansions, based on Boolean algebras with a parity map, pairs of Boolean rings, and pairs of $\\mathbb F_2$-vector spaces with a bilinear form (BANANA). By colouring counts whose parities are determined by the structures modulo powers of $2$, we obtain finite structures of infinite Ramsey degree in each class, and likewise for every positive-dimensional subspace in the age of the countable symplectic space over $\\mathbb F_2$, answering a question of Ivanov and Jaffrennou negatively. The BANANA class has coherent EPPA and its limit has an amenable automorphism group with ample generics, disproving a conjecture of Hubička, Konečný, and Nešetřil and answering a question of Ivanov negatively. For the Boolean-algebra limit, the automorphism group admits a metrisable minimal flow with meagre orbits and continuum many nonconjugate closed maximal amenable subgroups.",
+   "abs": "https://arxiv.org/abs/2611.38698",
+   "pdf": "https://arxiv.org/pdf/2611.38698"
+  },
+  {
+   "id": "2611.38923",
+   "type": "cross",
+   "title": "The lower bound for sum-free subsets of sets of integers",
+   "authors": [
+    "Dongchun Han",
+    "Qinghai Zhong"
+   ],
+   "categories": [
+    "math.NT",
+    "math.CO"
+   ],
+   "primary": "math.NT",
+   "comments": "",
+   "abstract": "We prove that every set of $N\\ge2$ positive integers contains a sum-free subset of cardinality at least $N/3+c\\sqrt{\\log N}$, where $c>0$ is an absolute constant. This improves Bedert's lower bound of $N/3+c_0\\log\\log N$.",
+   "abs": "https://arxiv.org/abs/2611.38923",
+   "pdf": "https://arxiv.org/pdf/2611.38923"
+  },
+  {
+   "id": "2611.38695",
+   "type": "new",
+   "title": "An improved asymptotic lower bound for the Turán densities of daisies",
+   "authors": [
+    "Ziyi Feng"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "19 pages",
+   "abstract": "Ellis, Ivan and Leader constructed daisy-free hypergraphs by retaining sets whose vector labels form a basis over $\\mathbb{F}_2$. We extend their construction by labelling vertices with nonzero vectors of $\\mathbb{F}_q^r$ and retaining an $r$-set when its determinant belongs to a prescribed sign-symmetric set $A\\subseteq\\mathbb{F}_q^\\times$. The binary basis construction is the special case $q=2$, $A=\\{1\\}$. Over $\\mathbb{F}_5$, accepting the values $\\{\\pm1\\}$ improves the limiting lower bound for the Turán density of daisies from $\\beta_2=0.288788\\ldots$ to $\\beta_5/2=0.380166\\ldots$, where $\\beta_q=\\prod_{k\\ge1}(1-q^{-k})$. We prove that a nonempty sign-symmetric set $A$ guarantees daisy-freeness for every labelling and every dimension if and only if $(AA+AA)\\cap AA=\\varnothing$, where $AA=\\{ab:a,b\\in A\\}$. Under independent uniform sampling, each fixed pair $(q,A)$ gives limiting expected density $\\beta_q|A|/(q-1)$. We show that its maximum over all such rules is $\\beta_5/2$, attained precisely when $q=5$ and $A=\\{\\pm a\\}$ for some $a\\in\\mathbb{F}_5^\\times$. Uniform convergence shows that dimension-dependent choices do not improve this constant. Applications give dense induced $C_6$-free subgraphs of Boolean edge-layers and vertex sets of the hypercube meeting every four-dimensional subcube in at most five vertices.",
+   "abs": "https://arxiv.org/abs/2611.38695",
+   "pdf": "https://arxiv.org/pdf/2611.38695"
+  },
+  {
+   "id": "2611.38062",
+   "type": "new",
+   "title": "Unimodality of the $q$-super Catalan polynomials",
+   "authors": [
+    "Chunyan Qin"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.IT",
+    "math.NT"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We prove Allen's conjecture that the $q$-super Catalan polynomial $A_{m,n}(q)=[2m]_q![2n]_q!/([m]_q![n]_q![m+n]_q!)$ is unimodal for all nonnegative integers $m,n$. If $N=\\max(m,n)\\ge1000$, its coefficients increase strictly from degree $N$ to $\\lfloor(m^2+n^2-mn)/2\\rfloor$. The proof combines a positive recurrence with uniform Fourier estimates for adjacent coefficient differences and exact finite calculations.",
+   "abs": "https://arxiv.org/abs/2611.38062",
+   "pdf": "https://arxiv.org/pdf/2611.38062"
+  },
+  {
+   "id": "2611.41176",
+   "type": "new",
+   "title": "Every Cubic Graph Admits a 2-Quasi-Bisection",
+   "authors": [
+    "Aleksandr Mamleev",
+    "Daniil Shapko"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "12 pages. Ancillary files include the Lean 4 formalization and a note on the AI-assisted research workflow",
+   "abstract": "We prove the 2-quasi-bisection conjecture of Esperet, Mazzuoccolo and Tarsi for finite simple cubic graphs. More generally, every finite simple subcubic graph of even order has a two-colouring whose colour classes differ in size by at most two and whose monochromatic components have at most two vertices. The principal ingredient is a sharp bound on the gaps between attainable colour imbalances of a subcubic cactus with prescribed boundary colours. We establish a weighted version of this bound, in which the weights are coupled to the boundary conditions. This coupling permits contraction across bridges without increasing the gap bound. A maximal packing of vertex-disjoint even cycles reduces the general problem to the cactus case. By inverting these cycles one vertex at a time and tracking the imbalance on the uncovered vertices, we either obtain a suitable colouring directly or complete it by repair chains starting at the endpoints of at most two marked edges. The proof is independent of finite computational searches. The accompanying Lean formalization proves the even-order subcubic theorem and derives the cubic case as a corollary.",
+   "abs": "https://arxiv.org/abs/2611.41176",
+   "pdf": "https://arxiv.org/pdf/2611.41176"
+  },
+  {
+   "id": "2611.39564",
+   "type": "new",
+   "title": "Every graph contains an odd induced subgraph with linearly many edges",
+   "authors": [
+    "Jiangdong Ai",
+    "Qiwen Guo",
+    "Gregory Gutin",
+    "Yacong Zhou"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "A graph is odd (even, respectively) if all its vertices have odd (even, respectively) degree. For a graph $G$ without isolated vertices, let $f_o(G)$ be the maximum number of vertices in an odd induced subgraph of $G$. Solving a long-standing conjecture, Ferber and Krivelevich proved in 2022 that there is a constant $c>0$ such that $f_o(G)\\ge cn$ for every graph $G$ with $n$ non-isolated vertices. For a graph $G$, let $f_o^*(G)$ be the maximum number of edges in an odd induced subgraph of $G$. Scott asked in 2001 whether there is a constant $c>0$ such that $f_o^*(G)\\ge cm$ for every graph $G$ with $m$ edges. We answer this question in the affirmative. We prove that if $G$ has $m$ edges and $n$ non-isolated vertices, then $m\\le 1928f_o^*(G)+88n$, and consequently $f_o^*(G)\\ge m/3000$. We also prove that every graph with $n$ vertices and $m$ edges has an even induced subgraph with at least $(m-11n)/120$ edges; a term linear in $n$ cannot be avoided here, since an even induced subgraph of a forest has no edges.",
+   "abs": "https://arxiv.org/abs/2611.39564",
+   "pdf": "https://arxiv.org/pdf/2611.39564"
+  },
+  {
+   "id": "2611.41207",
+   "type": "new",
+   "title": "Counterexamples to Haiman's conjectures in every dimension greater than two",
+   "authors": [
+    "Eren Ercan"
+   ],
+   "categories": [
+    "math.CO",
+    "math.AC",
+    "math.AG"
+   ],
+   "primary": "math.CO",
+   "comments": "80 pages, 8 figures. Ancillary files: seven computational checkers with their certificates",
+   "abstract": "We disprove Haiman's polygraph freeness conjecture and the normality assertion for principal isospectral Hilbert schemes in every ambient dimension greater than two. Punctual divisors at $(n,d)=(96,3)$, $(20,4)$ and $(10,5)$ give counterexamples at all greater lengths and dimensions. The ordered covers fail $R_1$, seminormality and the Du Bois property along these divisors. An invariant Koszul complex transfers this obstruction to marked polygraphs, whose eventual projective dimensions at the three lengths are $94$, $18$ and $8$. The alternating pairing has the same ambient boundary. Every minimum-degree determinant in the plane has apolar dimension $n!$. In each fixed dimension $d\\geq3$, the derivative span of all minimum-degree alternants has exponentially vanishing dimension relative to $n!$, and is stable under every positive-order generalized polarization. This conclusion extends to a growing degree band; in dimension three, a band reaching $101/100$ of the minimum degree has exponential rate below $49/50$. We describe transverse orbit rings and canonical modules, and determine the conductors when the principal component is regular at the divisor. At any homogeneous punctual divisor of length $n\\geq3$, the normalization defect satisfies $\\delta\\geq\\mu n!h/2$, where $\\mu$ is the least alternating degree and $h$ is the unordered reconstruction degree. At length ten the tangent cone has $10!$ reduced lines, embedding dimension $46$ and conductor exponent $13$. We also compute invariant Tor algebras and prove that their exterior products persist in marked polygraphs.",
+   "abs": "https://arxiv.org/abs/2611.41207",
+   "pdf": "https://arxiv.org/pdf/2611.41207"
+  },
+  {
+   "id": "2611.38749",
+   "type": "new",
+   "title": "Parity Balancing of $\\ell_1$ Unit Vectors",
+   "authors": [
+    "Chunyin Zhao",
+    "Muwen Li"
+   ],
+   "categories": [
+    "math.CO",
+    "math.MG"
+   ],
+   "primary": "math.CO",
+   "comments": "English and Chinese versions; 24 pages",
+   "abstract": "Let $v_1,\\dots,v_n$ be unit vectors in $\\ell_1^d$, and suppose that $n$ and $d$ have opposite parity. We prove that for every $d\\ge 2$ there are signs $\\varepsilon_1,\\dots,\\varepsilon_n\\in\\{-1,1\\}$ such that $\\|\\sum_{i=1}^n \\varepsilon_i v_i\\|_1\\le d-1$, and that $d-1$ is sharp. The proof refines the classical rounding argument. A local rigidity lemma shows that if every corner of a certain parallelepiped lies outside the $\\ell_1$-ball of radius $d-1$, then the generating vectors have pairwise distinct dominant coordinates. Adjacent vertices exchange one free vector while preserving the number of positive fixed signs; connectedness and central symmetry give the parity contradiction. We also give deterministic constructions: a direct one in $O(nd^2)$ exact arithmetic operations and comparisons, and a blocked one in $O(nd^{(\\omega+1)/2}+d^\\omega)$, where $\\omega$ is the matrix multiplication exponent. With $\\omega\\le9/4$, the latter is $O(nd^{13/8})$ when $n>d$.",
+   "abs": "https://arxiv.org/abs/2611.38749",
+   "pdf": "https://arxiv.org/pdf/2611.38749"
+  },
+  {
+   "id": "2611.38354",
+   "type": "new",
+   "title": "Improved Almost-Periodicity Bounds and the Bogolyubov--Ruzsa Lemma",
+   "authors": [
+    "Yumou Fei"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.DM",
+    "math.PR"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "The celebrated work of Sanders (\\textit{Analysis \\& PDE}, 2012), building on the almost-periodicity argument of Croot and Sisask (\\textit{GAFA}, 2010), showed that if $A\\subseteq\\mathbb{F}_2^n$ has density $\\alpha>0$, then $2A-2A$ contains a linear subspace of codimension $O(\\log(2/\\alpha)^4)$. In this paper, we improve this upper bound on the codimension to $O(\\log(2/\\alpha)^3)$. The main conceptual idea behind our proof is to maintain a distribution of almost-periods, instead of a set of almost-periods, in the argument of Croot and Sisask. This leads to a martingale structure in the subsequent convolution bootstrapping step, and the ``unbiased'' nature of the martingale saves a factor of $\\log(2/\\alpha)$ in the codimension bound.",
+   "abs": "https://arxiv.org/abs/2611.38354",
+   "pdf": "https://arxiv.org/pdf/2611.38354"
+  },
+  {
+   "id": "2611.40315",
+   "type": "new",
+   "title": "A sharp parity bound for signed sums of Euclidean unit vectors",
+   "authors": [
+    "Chunyin Zhao",
+    "Muwen Li"
+   ],
+   "categories": [
+    "math.CO",
+    "math.CA",
+    "math.MG"
+   ],
+   "primary": "math.CO",
+   "comments": "15 pages",
+   "abstract": "Consider $n$ unit vectors in a Euclidean space of dimension $d\\ge1$. We prove that some signed sum has length at most $\\sqrt{d-1}$ when $n$ and $d$ have opposite parity, as conjectured by Hollom, Portier and Souza. For $n\\ge d$, both this bound and the classical bound $\\sqrt d$ for equal parity are sharp. When $n<d$, the sharp bound is $\\sqrt n$ in either case. For $d\\ge3$, a counterexample would give an odd-dimensional central section of a cube. We rule out the possible dimensions by face incidences and, in the last case, by a Gram matrix rank bound.",
+   "abs": "https://arxiv.org/abs/2611.40315",
+   "pdf": "https://arxiv.org/pdf/2611.40315"
+  },
+  {
+   "id": "2611.39670",
+   "type": "new",
+   "title": "A uniform additive bound for rainbow girth in Aharoni's conjecture",
+   "authors": [
+    "Yiming Hao",
+    "Hui Lei",
+    "Jianing Liu",
+    "Zhijun Xu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "10 pages",
+   "abstract": "The rainbow girth of an edge-colored graph is the minimum length of a cycle whose edges have pairwise distinct colors. Aharoni's generalization of the Caccetta--Häggkvist conjecture asserts that a simple $n$-vertex graph with $n$ color classes, each of size at least $r$, has rainbow girth at most $\\lceil n/r\\rceil$. Hompe and Huynh proved the upper bound $n/r+\\alpha_r$, where $\\alpha_r=O(r^5\\log^2 r)$. We answer their question about the dependence of the additive term on $r$ by proving that the rainbow girth is at most $n/r+5000$ for all $n$ and $r$.",
+   "abs": "https://arxiv.org/abs/2611.39670",
+   "pdf": "https://arxiv.org/pdf/2611.39670"
+  },
+  {
+   "id": "2611.39523",
+   "type": "new",
+   "title": "The asymptotic constant in Erdős's problem on distinct cycle lengths",
+   "authors": [
+    "Zhe Zhang",
+    "Zekun Wang",
+    "Renwen Tian"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $f_s(n)$ be the maximum number of edges in an $n$-vertex simple graph whose cycles have pairwise distinct lengths. We prove that $(f_s(n)-n)/\\sqrt{n}$ converges to the supremum $C$ of $r/\\sqrt{m}$ over finite connected simple graphs with this property and at least one edge, where $r$ is the cycle rank and $m$ the number of edges. For every $n\\ge1$ we have $f_s(n)<n+C\\sqrt{n}$, and the shortfall is $o(\\sqrt{n/(\\log n \\log\\log n)})$ as $n$ tends to infinity through all integers. Finite rational linear programs with mesh $1/k$ approximate $C^2$ from below with error $\\Theta(1/k)$. Five graph types give $C>\\sqrt{2.45}$, disproving the value $\\sqrt{22}/3$ conjectured by Lai and Liu. A weighted random spanning tree gives $C<1.6501<\\sqrt{3}$. For bipartite graphs the corresponding limit is $C/\\sqrt{2}$.",
+   "abs": "https://arxiv.org/abs/2611.39523",
+   "pdf": "https://arxiv.org/pdf/2611.39523"
+  },
+  {
+   "id": "2611.41156",
+   "type": "new",
+   "title": "Independent sets in degree-bounded graphs",
+   "authors": [
+    "István Tomon"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "31 pages",
+   "abstract": "A hereditary family of graphs $\\mathcal{F}$ is degree-bounded if there exists $f:\\mathbb{N}\\rightarrow\\mathbb{N}$ such that every $K_{t,t}$-free member of $\\mathcal{F}$ has average degree at most $f(t)$. Examples include many extensively studied families such as string graphs, graphs with no induced copy of a fixed tree $T$, and graphs whose adjacency matrices have bounded factorization norm. This has led to the systematic study of this notion. We prove two results for degree-bounded families, extending several results previously only known for particular instances. 1. If a bipartite member $G=(A,B;E)$ has at most $\\frac{1}{2}|A||B|$ edges, then there exist $X\\subset A$ and $Y\\subset B$ with no edges between and $|X||Y|\\geq (|A||B|)^{1-o(1)}$. We also construct examples with $|A|=|B|=n$ and edge density tending to 0 in which every such pair satisfies $|X||Y|=o(n^2)$. 2. For every fixed $r$, every $n$-vertex $K_r$-free member of $\\mathcal{F}$ has chromatic number $n^{o(1)}$. This answers a question of Du and McCarty.",
+   "abs": "https://arxiv.org/abs/2611.41156",
+   "pdf": "https://arxiv.org/pdf/2611.41156"
+  },
+  {
+   "id": "2611.38718",
+   "type": "new",
+   "title": "Finite $k$-existentially complete triangle-free graphs for all $k$",
+   "authors": [
+    "Daniel Carter"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "9 pages, 2 figures",
+   "abstract": "A graph $G$ is $k$-existentially complete triangle-free ($k$-ECTF) if it is triangle-free and for every pair of disjoint subsets $A,B\\subseteq V(G)$ with $A$ a stable set and $|A| + |B|\\le k$, there is a vertex in $V(G)\\setminus(A\\cup B)$ adjacent to every vertex in $A$ and none in $B$. The question of whether there exist finite $k$-ECTF graphs for all $k$ was originally asked by Cherlin, and it has been conjectured that there are no such graphs for $k$ sufficiently large. On the contrary, we provide a construction of finite $k$-ECTF graphs for all $k$. The construction was originally found by GPT-6.2 Sol; we present a slightly simpler variant. We in fact generalize it to solve the natural extension of the problem where you forbid $K_t$ instead of a triangle.",
+   "abs": "https://arxiv.org/abs/2611.38718",
+   "pdf": "https://arxiv.org/pdf/2611.38718"
+  },
+  {
+   "id": "2611.39808",
+   "type": "new",
+   "title": "Hypergraph containers with deferred constraints",
+   "authors": [
+    "Tianchi Yang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We introduce a deferral technique for the hypergraph container method: some forbidden configurations are set aside while the containers are constructed, and are used only when counting the independent sets inside each container. We apply it to two classical enumeration problems. First, for fixed $2\\le s\\le t$, the number of labelled $K_{s,t}$-free graphs on $n$ vertices is at most $2^{(\\frac{1}{2}(t-s+1)^{1/s}+o(1))n^{2-1/s}}$. This matches the trivial lower bound $2^{\\operatorname{ex}(n,K_{s,t})}$ asymptotically in the exponent whenever Füredi's bound on $\\operatorname{ex}(n,K_{s,t})$ is asymptotically sharp, in particular for $K_{2,t}$ and $K_{3,3}$. Second, the number of Sidon subsets of $[n]$ is $2^{(\\frac{1}{2}\\log_2 5+o(1))\\sqrt n}$. At the end of the paper, we also outline applications to other problems: induced Ramsey numbers, sets without $k$-term arithmetic progressions, and list colourings of linear hypergraphs.",
+   "abs": "https://arxiv.org/abs/2611.39808",
+   "pdf": "https://arxiv.org/pdf/2611.39808"
+  },
+  {
+   "id": "2611.38822",
+   "type": "new",
+   "title": "Promise Graph Coloring is NP-Hard",
+   "authors": [
+    "Sebastian Meyer"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.CC",
+    "cs.DM"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Given any pair (G, H) of finite graphs (undirected, without loops, non-bipartite) with a graph homomorphism G to H, the decision problem that decides for any graph K wether there is a graph homomorphism K to G or no graph homomorphism K to H (where it is promised that one case happens) is NP hard. In other words, the Brakensiek-Guruswami-Conjecture is true. In addition to the new result, this paper should serve as a more readable version of OpenAIs paper 106 on hardness of finding large independent sets in three-colorable graphs.",
+   "abs": "https://arxiv.org/abs/2611.38822",
+   "pdf": "https://arxiv.org/pdf/2611.38822"
+  },
+  {
+   "id": "2611.40340",
+   "type": "new",
+   "title": "The Crossing Number of Crossing-Critical Graphs Revisited",
+   "authors": [
+    "Ilkyoo Choi",
+    "John Baptist Gauci",
+    "Petr Hliněný",
+    "Tomáš Masařík",
+    "Alexandra Wesolek"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We prove that for any positive integer $k$, every $k$-crossing-critical graph has crossing number at most $\\tfrac32 k+c$ for an absolute constant $c$ independent of $k$. This is an improvement over the original upper bound of $\\frac52k+16$ by Richter and Thomassen, as well as the fairly recently improved bound of $2k+8\\sqrt k+47$ by Barát and Tóth. Our bound is the first one which breaks the barrier of $2k+o(k)$ estimates for general graphs.",
+   "abs": "https://arxiv.org/abs/2611.40340",
+   "pdf": "https://arxiv.org/pdf/2611.40340"
+  },
+  {
+   "id": "2611.38060",
+   "type": "new",
+   "title": "Straight boundary segments in the limiting shapes of Abelian sandpiles",
+   "authors": [
+    "Nikita Kalinin"
+   ],
+   "categories": [
+    "math.CO",
+    "math.DS"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Consider the Abelian sandpile on $\\mathbb Z^2$ with $n$ grains added at the origin to a constant integer background $h\\le2$. Let $K$ be any Hausdorff subsequential limit of the toppled sets rescaled by $n^{-1/2}$. We prove that at the outermost point of $K$ on each coordinate half-axis $K$ agrees locally with a closed half-plane. Thus the boundary contains a straight segment about each of these four points and therefore cannot be a circle.",
+   "abs": "https://arxiv.org/abs/2611.38060",
+   "pdf": "https://arxiv.org/pdf/2611.38060"
+  },
+  {
+   "id": "2611.41902",
+   "type": "cross",
+   "title": "A proof of Minh's conjecture",
+   "authors": [
+    "Hao Chen",
+    "Yulin Hu"
+   ],
+   "categories": [
+    "math.AC",
+    "math.CO"
+   ],
+   "primary": "math.AC",
+   "comments": "15 pages. Lean 4 formalization: this https URL",
+   "abstract": "We prove Minh's conjecture that, over any field, the ordinary and symbolic powers of the edge ideal of a finite simple graph have the same Castelnuovo--Mumford regularity at every positive exponent. We also prove that each ordinary power has the same regularity as its integral closure.",
+   "abs": "https://arxiv.org/abs/2611.41902",
+   "pdf": "https://arxiv.org/pdf/2611.41902"
+  },
+  {
+   "id": "2611.41040",
+   "type": "new",
+   "title": "A proof of the Manickam--Miklós--Singhi conjecture",
+   "authors": [
+    "Liangdong Fan",
+    "Yaojun Chen"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "26 pages",
+   "abstract": "Manickam, Miklós and Singhi (1988) conjectured that whenever $n\\ge4k$, every sequence of $n$ real numbers with nonnegative sum has at least $\\binom{n-1}{k-1}$ nonnegative $k$-sums. In this paper, we prove the conjecture and show the extremal family of nonnegative $k$-sets is unique. We further establish a quantitative stability theorem.",
+   "abs": "https://arxiv.org/abs/2611.41040",
+   "pdf": "https://arxiv.org/pdf/2611.41040"
+  },
+  {
+   "id": "2611.41062",
+   "type": "new",
+   "title": "Sharp fractional clique packings in clique-free graphs",
+   "authors": [
+    "Jialin He",
+    "Fuhong Ma"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We study fractional clique packings in graphs with forbidden cliques, focusing on the optimal lower bound in terms of the excess $e(G)-\\rho_{r-1}n^2$ above the asymptotic Turán benchmark. For integers $r\\ge3$ and $M\\ge r$, we prove that every $n$-vertex $K_{M+1}$-free graph $G$ satisfies \\[ \\nu_r^*(G)\\ge \\gamma_{r,M}\\bigl(e(G)-\\rho_{r-1}n^2\\bigr), \\qquad \\gamma_{r,M}:= \\min\\left\\{1,\\frac{2(M-1)}{r(M-r+1)}\\right\\}, \\] and show that $\\gamma_{r,M}$ is best possible for every pair $(r,M)$. Here, $\\nu_r^*(G)$ denotes the maximum total weight of a fractional $K_r$-packing in $G$, and $\\rho_{r-1}=(r-2)/(2(r-1))$. We further determine the optimal asymptotic coefficient for integer $K_r$-packings in $H$-free graphs, for every fixed graph $H$ with $\\chi(H)\\ge r+1$, uniformly over all positive excesses. In particular, this coefficient equals $1$ if and only if $\\chi(H)\\le r+2$. Our proof combines fractional symmetrization, positive semidefinite matrix methods, and a sampling argument derived from a sharp approximate Carathéodory theorem. These results quantify how a forbidden-clique condition strengthens fractional clique-packing bounds.",
+   "abs": "https://arxiv.org/abs/2611.41062",
+   "pdf": "https://arxiv.org/pdf/2611.41062"
+  }
+ ],
+ "surveys": [
+  {
+   "id": "2611.38672",
+   "type": "cross",
+   "title": "An Introduction to Discrete Mathematics",
+   "authors": [
+    "Darij Grinberg"
+   ],
+   "categories": [
+    "math.HO",
+    "math.CO",
+    "math.NT"
+   ],
+   "primary": "math.HO",
+   "comments": "309 version. See this https URL for homework sets. Comments are welcome!",
+   "abstract": "This is a rigorous undergraduate-level introduction to discrete mathematics, covering mathematical induction, finite sums and products, elementary number theory, maps and basic enumerative combinatorics. A familiarity with logic and proofs is assumed of the reader. The text is written for a quarter-long course; it will likely be extended with further topics (e.g., equivalence relations, games) as Drexel University introduces the semester schedule. Over 90 exercises (without solutions) are scattered through the text.",
+   "abs": "https://arxiv.org/abs/2611.38672",
+   "pdf": "https://arxiv.org/pdf/2611.38672"
+  }
+ ],
+ "listed_new": 123,
+ "listed_cross": 57
+}
