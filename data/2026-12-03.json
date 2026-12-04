@@ -1,0 +1,558 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T07:07:51Z",
+ "status": "final",
+ "source": "https://arxiv.org/list/math.CO/new",
+ "screened": 78,
+ "screened_new": 56,
+ "screened_cross": 22,
+ "scored": 78,
+ "shown": 30,
+ "order": "random",
+ "papers": [
+  {
+   "id": "2612.04223",
+   "type": "new",
+   "title": "Every graph with no $K_7^{-}$ minor is six-colourable",
+   "authors": [
+    "Cavit Erginsoy"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "16 pages, 1 figure. Lean 4 formalisation available at this https URL",
+   "abstract": "Let $K_7^{-}$ denote the graph obtained from $K_7$ by deleting one edge. We prove that every graph with no $K_7^{-}$ minor is six-colourable, settling a conjecture of Norin and Totschnig. Every 4-bilight graph on n vertices with n at least 3 and at least $4n-7$ edges contains a $K_7^{-}$ minor. For every n at least 8, there is a 4-bilight graph with $4n-8$ edges and no such minor. This settles a conjecture of Dvorak, Norin and Rahman for five-connected graphs with five edges to spare. Every five-connected graph on n vertices with n at least 6 and at least $4n-8$ edges contains a $K_7^{-}$ minor unless it is isomorphic to $K_{2,2,2,2}$. Excluding that exception, the maximum number of edges in a five-connected graph with no $K_7^{-}$ minor is $4n-9$. For every n at least 6 this bound is attained by the join of a triangle and a cycle on $n-3$ vertices. The proof combines a five-rooted density theorem that supplies two additional branch sets with at most one missing adjacency involving them, and a global analysis of degree-five vertices and five-vertex cuts.",
+   "abs": "https://arxiv.org/abs/2612.04223",
+   "pdf": "https://arxiv.org/pdf/2612.04223"
+  },
+  {
+   "id": "2612.03018",
+   "type": "new",
+   "title": "Positive Laurent Expressions for Temperley--Lieb Immanants",
+   "authors": [
+    "Chau Nguyen"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "14 pages, 3 figures",
+   "abstract": "Each noncrossing perfect matching defines a Temperley-Lieb immanant, a polynomial in the matrix entries. Although their expansions in matrix entries can have negative coefficients, we show that every Temperley--Lieb immanant of a generic $n\\times n$ matrix has a Laurent expansion with nonnegative integer coefficients in the $n^2$ initial minors. This answers Question 6.1 of Rhoades and Skandera. We apply the Rhoades--Skandera path formula to the Fomin--Zelevinsky planar network and express its edge weights as Laurent monomials in the initial minors. This gives an explicit expansion and a common monomial denominator for all diagrams of size $n$.",
+   "abs": "https://arxiv.org/abs/2612.03018",
+   "pdf": "https://arxiv.org/pdf/2612.03018"
+  },
+  {
+   "id": "2612.03583",
+   "type": "new",
+   "title": "A Complete Solution to a Conjecture on Almost Affinely Disjoint and Almost Sparse Families",
+   "authors": [
+    "Talha Arıkan",
+    "Kamil Otal",
+    "Ferruh Özbudak"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "A family of $k$-dimensional subspaces of $\\mathbb{F}_q^n$ with pairwise trivial intersection is called almost affinely disjoint (AAD) with parameter $L$ if each coset $v+U$ of a member $U$, with $v\\notin U$, meets at most $L$ members. We construct AAD families of size $q^{n-2k}$ for all $n>2k$ and all $q$, with a parameter $L$ which does not depend on $q$. This proves a conjecture of Liu, Polyanskii, Vorobyev and Wachter-Zeh. The construction uses only multiplication of polynomials. We also prove an inequality which contains the known upper bound on the size as a special case. If $n-2k$ divides $k$, then we determine the smallest possible value of $L$, and for this value of $L$ the largest possible size up to an additive constant. For $n=2k+1$ we obtain larger families from arcs. Finally we show that the analogous conjecture for almost sparse families follows from a theorem of Dvir, Kollár and Lovett on variety evasive sets.",
+   "abs": "https://arxiv.org/abs/2612.03583",
+   "pdf": "https://arxiv.org/pdf/2612.03583"
+  },
+  {
+   "id": "2612.03344",
+   "type": "new",
+   "title": "Improvements and barriers on the Bogolyubov--Ruzsa theorem",
+   "authors": [
+    "Kaave Hosseini",
+    "Zander Kelley",
+    "Shachar Lovett"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "15 pages",
+   "abstract": "We show that for any subset $A\\subset \\mathbb{F}_2^n$ of density $\\alpha>0$, there is a subspace $V\\subseteq4A$ of codimension $O(\\log^3(2/\\alpha))$, and a subspace $V\\subseteq 8A$ of codimension $O(\\log^2(2/\\alpha))$. This improves the previous bound of $O(\\log^4(1/\\alpha))$ due to Sanders (Analysis \\& PDE 2012). The proof develops a stronger analytic property of almost periods of convolutions in total variation distance. We also show that this formulation of almost periodicity cannot give codimension $O(\\log(1/\\alpha))$ for any fixed number of convolutions, so it cannot by itself prove the polynomial Bogolyubov--Ruzsa conjecture.",
+   "abs": "https://arxiv.org/abs/2612.03344",
+   "pdf": "https://arxiv.org/pdf/2612.03344"
+  },
+  {
+   "id": "2612.02875",
+   "type": "new",
+   "title": "An explicit example of a nonpolytopal Bier sphere",
+   "authors": [
+    "Arina Ferents",
+    "Ivan Limonchenko"
+   ],
+   "categories": [
+    "math.CO",
+    "math.AT"
+   ],
+   "primary": "math.CO",
+   "comments": "6 pages",
+   "abstract": "A Bier sphere over an abstract simplicial complex different from a full simplex is a deleted join of this complex and its combinatorial Alexander dual complex. Almost all Bier spheres are nonpolytopal, although no explicit example was known. We solve this problem by introducing a general construction, which leads to an infinite family of simplicial complexes whose Bier spheres are nonpolytopal.",
+   "abs": "https://arxiv.org/abs/2612.02875",
+   "pdf": "https://arxiv.org/pdf/2612.02875"
+  },
+  {
+   "id": "2612.04183",
+   "type": "cross",
+   "title": "An improved upper bound for acute sets",
+   "authors": [
+    "Balázs Gerencsér",
+    "Viktor Harangi"
+   ],
+   "categories": [
+    "math.MG",
+    "math.CO"
+   ],
+   "primary": "math.MG",
+   "comments": "",
+   "abstract": "What is the largest cardinality of a set of points in $\\mathbb R^d$ determining only acute angles? For $d\\ge4$, the upper bound $2^d-1$ following from Danzer and Grünbaum's 1962 theorem has remained unimproved for over sixty years. This paper proves the upper bound \\[ 2^d\\left(1-\\frac{c}{d \\log(d+1)} \\right) \\] for an absolute constant $c>0$. Our proof establishes a quantitative stability property of the original packing argument of Danzer and Grünbaum: sets that come sufficiently close to attaining their bound must be both approximately centrally symmetric and well spread in every direction. We show that these two properties are incompatible with strict acuteness. The proof was developed through a discussion with ChatGPT.",
+   "abs": "https://arxiv.org/abs/2612.04183",
+   "pdf": "https://arxiv.org/pdf/2612.04183"
+  },
+  {
+   "id": "2612.02806",
+   "type": "cross",
+   "title": "Persistence fibers of connected graphs can have arbitrarily high homology",
+   "authors": [
+    "Santiago Pineda Montoya",
+    "Edisson Gallego González",
+    "Jaiberth Porras Barrera",
+    "Johan Heriberto Rúa Muñoz"
+   ],
+   "categories": [
+    "math.AT",
+    "math.CO"
+   ],
+   "primary": "math.AT",
+   "comments": "21 pages, 6 figures. Code: this https URL",
+   "abstract": "Leygonie and Henselman-Petrusek conjectured, on the basis of computer experiments, that for a graph the fiber of the persistence map over any barcode has trivial homology above degree one. For every $r\\ge1$ we give a connected planar graph with $3r$ vertices and maximum degree at most three, and a barcode whose fiber is homeomorphic to the product of $r$ closed Möbius bands. The fiber is homotopy equivalent to the $r$-torus, so its integral homology in degree $r$ is $\\mathbb{Z}$; for $r=2$ the graph has six vertices. The barcode forces each connecting edge to enter the filtration at one prescribed time, and the fiber splits as a product of single-cycle fibers, which are identified combinatorially. Subdividing the connecting edges gives lower-star fibers homeomorphic to $r$-tori. For an explicit family of barcodes with pairwise distinct finite endpoints, the fiber over a tree $\\Gamma$ of $r$ cycles has exactly $c(\\Gamma)\\,r!$ connected components, each homotopy equivalent to the $r$-torus; the number $c(\\Gamma)$ counts the vertex orderings of $\\Gamma$ with connected initial segments and is given by a hook-length formula. For the barcode of their Conjecture 1, by contrast, the fiber over a connected graph is homotopy equivalent to the graph.",
+   "abs": "https://arxiv.org/abs/2612.02806",
+   "pdf": "https://arxiv.org/pdf/2612.02806"
+  },
+  {
+   "id": "2612.02473",
+   "type": "new",
+   "title": "White's conjecture, exchange defects and sharp Gröbner bounds for matroids",
+   "authors": [
+    "Eren Ercan"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "122 pages, 20 figures. Code and certificates: this https URL",
+   "abstract": "We prove White's conjecture on indexed basis exchange for regular and split matroids, all spikes, binary matroids with no $P_9$ or $P_9^*$ minor, and every matroid of rank or corank at most five. This includes every binary Rayleigh matroid. An enlarged construction class has both basis exchange and independent-set exchange and transfer under admissible one-basis changes, direct sums, minors and truncated free completions. The component and complete defect identifications hold over every commutative coefficient ring. For all $2^{64}$ circuit-hyperplane relaxations of Larson's matroid, we prove quadratic generation and identify the entire symmetric-exchange defect as one quadratic class annihilated by every variable. Every indexed fibre of length at least three is connected. The family contains at least $27799997699818$ isomorphism classes. Every proper nonempty relaxation is nonrepresentable over every field, and no member has a quadratic Gröbner basis. The construction disproves $3$-sum closure for indexed White. For every graded reverse lexicographic variable order, we prove the sharp degree bound $\\binom{d+1}{2}$, where $d=\\min\\{r(M),r(M^*)\\}\\ge2$, with class and component refinements. The sharp ordered-pair thresholds are rank or corank eight and polymatroid dimension sixteen. We obtain sharp retention under finite extensions and characterize regularity of a $3$-connected matroid by one prescribed Rayleigh difference. The independent-set conjecture of Boege--Petrović--Sturmfels is equivalent to quadratic White and holds for graphic matroids and the construction class. A cubic criterion controls the complete quadratic defect under one-basis changes. A first universal quadratic failure has degree four or an odd prime. Normal zero-one configurations exhibit exact quartic generation and unbounded nilpotence.",
+   "abs": "https://arxiv.org/abs/2612.02473",
+   "pdf": "https://arxiv.org/pdf/2612.02473"
+  },
+  {
+   "id": "2612.03637",
+   "type": "new",
+   "title": "A graph-theoretic proof of the strict log-concavity of chromatic coefficients",
+   "authors": [
+    "Meiqiao Zhang",
+    "Fengming Dong"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We give a graph-theoretic proof that the absolute values of the coefficients of the chromatic polynomial form a strictly log-concave sequence. This is Hoggar's conjecture, which strengthens Read's unimodality conjecture and was first proved by Huh using algebraic geometry. Fixing an edge order, we split the forests containing no broken circuit according to whether they contain the least edge. This reduces the problem to strict log-concavity of the counts of such forests that omit the least edge. We prove this by showing, by induction, that a quadratic form on the graph of single component mergers has at most one positive direction. The induction combines an edge-pair count on quotient graphs with a spanning-forest identity for an auxiliary graph, and a local perturbation makes the inequality strict.",
+   "abs": "https://arxiv.org/abs/2612.03637",
+   "pdf": "https://arxiv.org/pdf/2612.03637"
+  },
+  {
+   "id": "2612.02542",
+   "type": "cross",
+   "title": "A Covering Conjecture for the First Lee-Yang Zero of the Ferromagnetic Ising Model",
+   "authors": [
+    "Yusuke Watanabe"
+   ],
+   "categories": [
+    "math.PR",
+    "math.CO"
+   ],
+   "primary": "math.PR",
+   "comments": "183 pages",
+   "abstract": "For a finite connected graph with ferromagnetic couplings, the Lee-Yang theorem places the zeros of the Ising partition function in a uniform imaginary field $it$ on the real $t$-axis; let $t_G>0$ be the first one. We conjecture that passing to a finite cover never delays the first zero: if $H\\to G$ is a finite covering and the couplings are pulled back, then $t_H\\le t_G$, with equality only when $H$ is a disjoint union of copies of $G$. Equivalently, among all $m$-sheeted covers of $G$ the trivial one has the widest zero-free arc around the positive real axis in the activity plane. This is a counterpart, for the location of the first zero, of Ruozzi's inequality $Z_H\\le Z_G^m$ in real fields. We prove the conjecture for all two-sheeted covers and their towers, and for all finite covers when the zeros of $G$ lie in the closed left half-plane ($t_G\\ge\\pi/4$); in both cases the gap $t_G-t_H$ of the nontrivial covers is bounded below uniformly in the number of sheets. We also prove it for all covers of graphs of cycle rank at most four; for couplings in explicit weak and strong ranges; and, for the analogous inequality in a nonuniform field direction, when the field is supported on at most three vertices. The analogous statements for the hard-core model on simple graphs and for the matching polynomial, which arise as limits, are theorems. We show that the conjecture is equivalent to several restricted or apparently stronger statements, among them its restriction to simple bipartite cubic graphs with one fixed coupling. We also formulate three stronger conjectures and report computer searches, exact in part, that found no counterexample.",
+   "abs": "https://arxiv.org/abs/2612.02542",
+   "pdf": "https://arxiv.org/pdf/2612.02542"
+  },
+  {
+   "id": "2612.03970",
+   "type": "cross",
+   "title": "A Proof of the Inverse and Strong Littlewood Conjectures",
+   "authors": [
+    "Abdulaziz E. Alsalem"
+   ],
+   "categories": [
+    "math.NT",
+    "math.CA",
+    "math.CO"
+   ],
+   "primary": "math.NT",
+   "comments": "45 pages",
+   "abstract": "We prove the strong and inverse Littlewood conjectures as stated by Green. The former is: for $A\\subset\\mathbb{Z}$ of size $N$, $\\lVert \\widehat{1_A} \\rVert_1\\geq \\Bigl( \\frac{4}{\\pi^2}-o(1)\\Bigr) \\log N$, which improves the asymptotic $c$ in $\\lVert \\widehat{1_A} \\rVert_1\\geq c\\log N$ from its current literature bound of $0.1709\\dots$ to $4/\\pi^2\\approx0.405$. The latter is: if $\\lVert \\widehat{1_A} \\rVert_1\\leq K\\log N$, then $1_A$ is a signed combination of $O_{K}(1)$ indicators of progressions outside $o_K(N)$ points. In fact we prove stronger forms of both statements; in particular, for the former, we show that $\\lVert \\widehat{1_A} \\rVert_1\\geq \\lVert \\widehat{1_{[N]}} \\rVert_1$ for large $N$. We show that our inverse theorem is qualitatively best possible, with Petridis's stronger form of the conjecture proved false, and address a question of Wooley on exponential sums over Beatty sequences.",
+   "abs": "https://arxiv.org/abs/2612.03970",
+   "pdf": "https://arxiv.org/pdf/2612.03970"
+  },
+  {
+   "id": "2612.03689",
+   "type": "new",
+   "title": "Blowing up the Pósa-Seymour theorem",
+   "authors": [
+    "Zhilan Wang",
+    "Shuo Wei"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "The Pósa-Seymour theorem states that every sufficiently large $n$-vertex graph with minimum degree at least $rn/(r+1)$ contains the $r$th power of a Hamilton cycle. Lang and Sanhueza-Matamala (Bull. Lond. Math. Soc. 58 (2026)) proved a blow-up version of Dirac's theorem with clusters of order $\\log n$, and conjectured an analogous extension to all powers of cycles. We prove a stronger form of this conjecture: for every integer $r\\geq 1$ and every $\\varepsilon,\\eta>0$, there exist $c,M>0$ such that for every sufficiently large $n$-vertex graph $G$ with $\\delta(G)\\geq (r/(r+1)+\\varepsilon)n$ and every integer $\\ell\\in[n/(c\\log n),n/M]$, the graph $G$ contains a vertex-spanning complete blow-up of the $r$th power of a cycle of length $\\ell$ whose clusters all have size in $(1\\pm\\eta)n/\\ell$. The logarithmic order of the cluster sizes is best possible, and the error term $\\varepsilon n$ cannot be replaced by $o(n)$.",
+   "abs": "https://arxiv.org/abs/2612.03689",
+   "pdf": "https://arxiv.org/pdf/2612.03689"
+  },
+  {
+   "id": "2612.03094",
+   "type": "new",
+   "title": "Classification of 24-point spherical $5$-designs on $\\Sph^3$",
+   "authors": [
+    "Zhuo Cheng",
+    "Deyu Yu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We prove that every spherical $5$-design on $\\Sph^3$ has at least $24$ points and give a complete classification of the extremal configurations. Up to orthogonal transformation, every $24$-point spherical $5$-design is the union of four regular hexagons lying in the Hopf fibres over the vertices of a regular tetrahedron in $\\Sph^2$. As a consequence, no $24$-point spherical code on $\\Sph^3$ is universally optimal, proving a conjecture of Cohn, Conway, Elkies, and Kumar \\cite{CohnConwayElkiesKumar2007}.",
+   "abs": "https://arxiv.org/abs/2612.03094",
+   "pdf": "https://arxiv.org/pdf/2612.03094"
+  },
+  {
+   "id": "2612.02754",
+   "type": "new",
+   "title": "A Sylvester-Gallai theorem for unit circles",
+   "authors": [
+    "Sergey Kiselev",
+    "Alexander Polyanskii"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "19 pages, 16 figures",
+   "abstract": "We show that every finite family of unit circles in the plane with at least one intersection point and no tangent pair has an intersection point incident to at most $3$ circles. The number $3$ is the best possible. This confirms a conjecture of András Bezdek.",
+   "abs": "https://arxiv.org/abs/2612.02754",
+   "pdf": "https://arxiv.org/pdf/2612.02754"
+  },
+  {
+   "id": "2612.03436",
+   "type": "new",
+   "title": "On the structure and size of extremal graphs with a given number of perfect matchings",
+   "authors": [
+    "Fuliang Lu",
+    "Zixuan Yang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "13 pages",
+   "abstract": "For a graph $G$, let $n(G)$, $e(G)$, and $\\Phi(G)$ denote the number of vertices, the number of edges, and the number of perfect matchings, respectively. Let $c(G)=e(G)-n(G)^2/4$ and let $f(n, p)$ denote the maximum number of edges in a graph having $n$ vertices and exactly $p$ perfect matchings. Let $c_p=f(n,p)-n^2/4$. Hartke, Stolee, West, and Yancey conjectured that, for $p\\in\\mathbb N$, if integers $k$ and $t$ satisfy $k(2t-1)!!\\le p<(k+1)(2t-1)!!$ with $1\\le k\\le2t$, then $c_p\\le C_p$, where $C_p=t(t-1)+k-1$. Based on Lovász's Cathedral Theorem and the Kelmans transformation, we show that if $G$ is matchable and $c(G)\\ge0$, then $\\Phi(G)\\ge L(c(G))$, where $L\\bigl(C_p \\bigr)=k(2t-1)!!$. Therefore, we present a proof of the conjecture of Hartke et al., and answer two problems of Dudek and Schmitt. Moreover, Hartke et al. conjectured that $\\displaystyle\\lim_{p\\to\\infty}m_p=\\infty$, where $m_p=\\min\\{c_q:q\\ge p\\}$. We also present a proof of this conjecture.",
+   "abs": "https://arxiv.org/abs/2612.03436",
+   "pdf": "https://arxiv.org/pdf/2612.03436"
+  },
+  {
+   "id": "2612.04043",
+   "type": "new",
+   "title": "Ramsey numbers of degenerate graphs: a single-exponential bound",
+   "authors": [
+    "Wen Chen",
+    "Qizhong Lin"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "15 pages",
+   "abstract": "Burr and Erdős conjectured that for every \\(d\\) there is a constant \\(c_d\\) such that every \\(d\\)-degenerate graph \\(H\\) on \\(n\\) vertices satisfies \\(r(H)\\leq c_d n\\). Lee proved the conjecture and asked how the least such \\(c_d\\) grows with \\(d\\). His proof gives \\(c_d\\leq 2^{2^{O(d)}}\\), while an earlier conjecture of Sudakov predicts that \\(c_d\\leq 2^{O(d)}\\), which would match the known lower bound up to a constant factor in the exponent. We prove that every \\(d\\)-degenerate \\(q\\)-colourable graph \\(H\\) on \\(n\\) vertices satisfies \\(r(H)\\leq 2^{O(dq)}n\\). Since every \\(d\\)-degenerate graph is \\((d+1)\\)-colourable, it follows that \\(c_d\\leq 2^{O(d^2)}\\). Thus the double-exponential upper bound on \\(c_d\\) in Lee's proof can be replaced by a single-exponential bound.",
+   "abs": "https://arxiv.org/abs/2612.04043",
+   "pdf": "https://arxiv.org/pdf/2612.04043"
+  },
+  {
+   "id": "2612.03547",
+   "type": "new",
+   "title": "Resolutions of three conjectures on critically frustrated signed graphs",
+   "authors": [
+    "Zhiqian Wang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "A signed graph $(G,\\sigma)$ is a graph $G$ with a signature $\\sigma$ labeling each edge with a positive or negative sign. Two signatures of $G$ are switching equivalent if one is obtained from the other by sequentially changing the signs of all edges in an edge-cut. The frustration index of a signed graph $(G, \\sigma)$ is the minimum number of negative edges among all signatures switching equivalent to $\\sigma$. A signed graph is critically $k$-frustrated if it has frustration index $k$, and the removal of any edge decreases its frustration index. A critically frustrated signed graph is indecomposable if it cannot be decomposed into the union of two or more critically frustrated signed graphs. Steffen and Naserasr et al. proposed four conjectures on the structure of critically $k$-frustrated signed graphs for any integer $k\\geq 1$: (1) There are finitely many irreducible indecomposable critically $k$-frustrated signed graphs; (2) There are finitely many irreducible critically $k$-frustrated signed graphs with no pair of disjoint negative cycles; (3) Every indecomposable critically $k$-frustrated signed plane graph has exactly $2k$ facial cycles each of which is a negative cycle; (4) Every critically $k$-frustrated signed graph $(G,\\sigma)$ satisfies $\\Delta(G)\\leq 2k$, and $\\Delta(G)=2k$ if and only if $G$ consists of $k$ negative cycles pairwise edge-disjoint but all containing the same vertex. Conjecture (2) has been verified by Z. Wang in a previous paper, and in this one, Conjecture (1) is refuted by constructing an infinite family of irreducible indecomposable critically $k$-frustrated signed graphs for any integer $k\\geq 4$, whereas Conjecture (3) and (4) are verified.",
+   "abs": "https://arxiv.org/abs/2612.03547",
+   "pdf": "https://arxiv.org/pdf/2612.03547"
+  },
+  {
+   "id": "2612.02719",
+   "type": "cross",
+   "title": "The Number of Threshold Functions of Ten Variables: Exact Enumeration by Cofactor Recursion and Certificate-Guided Pruning",
+   "authors": [
+    "Tejaswi Gowda"
+   ],
+   "categories": [
+    "cs.DM",
+    "math.CO"
+   ],
+   "primary": "cs.DM",
+   "comments": "",
+   "abstract": "We compute the number of Boolean threshold functions of ten variables, A000609(10) = 4,728,660,917,276,019,846,718, the first new term of this sequence since 2006, together with 1,435,237,331,612 canonical threshold functions. The count rests on an exact cofactor recursion: a positive function $F = xA + B$ is threshold exactly when the weight cones of its cofactors intersect with a smaller threshold for A, a statement whose one direction dates to the min-max literal factor tree (MMLFT) synthesis method and whose weakest-variable form was published in 2023. Applied level by level, the recursion tests pairs of $(n-1)$-variable functions; every acceptance carries verified integer weights and every rejection a Farkas certificate. The key to n = 10 is certificate-guided pruning: each certificate learned for a cofactor A becomes a condition on B that cuts whole branches of an index trie, reducing about $1.9\\times10^{14}$ candidate pairs to $1.1\\times10^{13}$ and the computation from an estimated 4,750 A100-hours to 137 CPU node-hours. The result checks itself: the self-dual subtotal equals A000609(9) exactly. Along the way we release all 993,061,484 canonical threshold functions of nine variables with verified weights, reproduce every earlier term, independently confirm recent extensions of OEIS A109455 and library counts from the threshold-logic literature, and measure the original MMLFT rules and four LP-free extensions against this ground truth.",
+   "abs": "https://arxiv.org/abs/2612.02719",
+   "pdf": "https://arxiv.org/pdf/2612.02719"
+  },
+  {
+   "id": "2612.04128",
+   "type": "new",
+   "title": "Layered vanishing hypergraphs have zero codegree Turán density",
+   "authors": [
+    "Laihao Ding",
+    "Jie Han",
+    "Suyun Jiang",
+    "Ander Lamaison",
+    "Hong Liu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "For a $k$-uniform hypergraph (or simply $k$-graph) $F$, the codegree Turán density $\\pi_{\\rm co}(F)$ is the supremum over all $\\alpha$ such that there exist arbitrarily large $n$-vertex $F$-free $k$-graphs $H$ in which every $(k-1)$-subset of $V(H)$ is contained in at least $\\alpha n$ edges. In this paper, we study the problem of what $k$-graphs $F$ satisfy $\\pi_{\\rm co}(F)=0$. Introducing the so-called layered vanishing order, we prove that any $k$-graph $F$ with a layered vanishing order satisfies that $\\pi_{\\rm co}(F)=0$. This generalizes the result for $3$-graphs that any layered $3$-graph $F$ with vanishing uniform Turán density satisfies that $\\pi_{\\rm co}(F)=0$. Furthermore, using this result, we characterize tight subgraphs of a $k$-uniform tight cycle which have zero codegree Turán density. Our proof relies on a Ramsey-type theorem for $\\boldsymbol{v}$-partite $k$-graphs and an extension of the graph distribution approach.",
+   "abs": "https://arxiv.org/abs/2612.04128",
+   "pdf": "https://arxiv.org/pdf/2612.04128"
+  },
+  {
+   "id": "2612.02674",
+   "type": "new",
+   "title": "Polynomial systems with $\\binom{n+k}{n}$ positive solutions",
+   "authors": [
+    "Frédéric Bihan"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "17 pages, 2 figures",
+   "abstract": "For all positive integers $n$ and $k$, we construct systems of $n$ real polynomial equations in $n$ variables with the same support of $n+k+1$ monomials, which have $\\binom{n+k}{n}$ nondegenerate positive solutions. This is the best known lower bound for the maximal number of positive solutions of such systems for all $n$ and $k$, except for $n=k=2$, and it improves considerably the previous lower bounds, for instance from about $7^{n/2}$ to $\\binom{2n}{n}$ when $k=n$. We use Viro's patchworking method and construct mixed subdivisions with $\\binom{n+k}{n}$ alternating fully mixed cells, which are sums of segments joining consecutive points. We take heights depending linearly on the index of the points, so that the construction reduces to an interpolation problem in one variable, which we solve by induction on the dimension. The resulting systems have a Vandermonde exponent matrix, and their coefficient matrix is a Vandermonde matrix whose columns are multiplied by alternating signs. Moreover, we show that these systems have exactly $\\binom{n+k}{n}$ positive solutions.",
+   "abs": "https://arxiv.org/abs/2612.02674",
+   "pdf": "https://arxiv.org/pdf/2612.02674"
+  },
+  {
+   "id": "2612.04152",
+   "type": "cross",
+   "title": "Regularity Formula for Powers of Edge Ideals",
+   "authors": [
+    "Luis Alfredo Dupont García",
+    "José Martínez-Bernal"
+   ],
+   "categories": [
+    "math.AC",
+    "math.CO"
+   ],
+   "primary": "math.AC",
+   "comments": "29 pages",
+   "abstract": "Let $I$ be the edge ideal of a simple graph $G$ with at least one edge. We determine the regularity of its ordinary powers, their integral closures, and its symbolic powers by the formula $\\mathrm{reg}\\,I^q=\\mathrm{reg}\\,\\overline{I^q}=\\mathrm{reg}\\,I^{(q)}=\\max\\{q+\\rho_K(G),2q+\\sigma_K(G)\\}$ for all $q\\geq 1$, where $K$ denotes the base field, $\\rho_K(G):=\\mathrm{reg}\\,I(G)-1$ and $\\sigma_K(G):=\\max\\{\\rho_K(G\\setminus N[e]):e\\in E(G)\\}$. As one of the applications of this formula, it follows that $\\mathrm{reg}(I^n)$ has an asymptotic linear behavior with eventual constant $\\sigma_K(G)$ and stabilization threshold $\\rho_K(G)-\\sigma_K(G)$. In particular, it proves the conjectures of Minh and of Minh-Vu (gap-free case), the Banerjee-Beyarslan-Hà upper bound, and the Kumar-Kumar comparison question.",
+   "abs": "https://arxiv.org/abs/2612.04152",
+   "pdf": "https://arxiv.org/pdf/2612.04152"
+  },
+  {
+   "id": "2612.02903",
+   "type": "cross",
+   "title": "A super-polylogarithmic excess in the no-three-in-line problem",
+   "authors": [
+    "Dmitry Kamenetsky"
+   ],
+   "categories": [
+    "math.MG",
+    "math.CO",
+    "math.NT"
+   ],
+   "primary": "math.MG",
+   "comments": "22 pages, 4 figures",
+   "abstract": "The no-three-in-line problem asks how many points of an $n\\times n$ grid can be chosen so that no three lie on a straight line. The 1975 construction of Hall, Jackson, Sudbery and Wild (J. Combin. Theory Ser. A 18, 336-341) gives $(3/2-o(1))n$ points for all sufficiently large $n$. To exceed $3n/2$, we build a square ring and flip groups of its points. The flips change which lines are blocked without shrinking the ring, so that many opposite pairs can be added in the empty middle. Write $F_{\\mathrm{ht}}(n)$ for the maximum size when the chosen set must also be unchanged by a half-turn. For infinitely many primes $p\\equiv1\\pmod{840}$ we prove that $F_{\\mathrm{ht}}(4p+1) \\ge 6p+2+\\exp(\\log p/(114\\log\\log p))$. At side $n=4p+1$ this gives a super-polylogarithmic excess over $3n/2$: the guaranteed excess grows faster than every fixed power of $\\log n$ along these sides. It does not raise the leading coefficient $3/2$. Code and certificates are available at this https URL",
+   "abs": "https://arxiv.org/abs/2612.02903",
+   "pdf": "https://arxiv.org/pdf/2612.02903"
+  },
+  {
+   "id": "2612.03237",
+   "type": "cross",
+   "title": "Convex Polytopes with Regular 2-Faces: Infinite Families and Finitely Many Exceptions",
+   "authors": [
+    "Matthew Self"
+   ],
+   "categories": [
+    "math.MG",
+    "math.CO"
+   ],
+   "primary": "math.MG",
+   "comments": "33 pages, 10 figures. Ancillary files include the two-level polyhedra inventory and verification code",
+   "abstract": "Grünbaum and Johnson proved that a convex polyhedron with regular faces and a face of more than ten sides must be a prism or an antiprism. We extend this large-face theorem to every dimension $d\\ge3$. Let $Q$ be a convex $d$-polytope with regular 2-faces and choose any $p$-gonal face. If $p$ exceeds a bound depending only on $d$, then $Q$ is a polygon product or a two-level twisted polygon product over a $(d-2)$-face of $Q$, with the polygon factor parallel to the chosen face. Iterating these constructions gives finitely many infinite families in each dimension, with only finitely many exceptions up to similarity. In dimension 4 we give an independent geometric proof of the three-family result previously obtained by a computer-assisted argument. In dimension 5 we list the families explicitly.",
+   "abs": "https://arxiv.org/abs/2612.03237",
+   "pdf": "https://arxiv.org/pdf/2612.03237"
+  },
+  {
+   "id": "2612.03830",
+   "type": "new",
+   "title": "Vanishing $\\ell$-degree Turán densities: characterization and complexity",
+   "authors": [
+    "Hao Lin",
+    "Wenling Zhou"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "34 pages",
+   "abstract": "Let $k>\\ell\\ge 1$.The $\\ell$-degree Turán density $\\pi_\\ell(F)$ of a $k$-uniform hypergraph $F$ is the asymptotic threshold for the normalized minimum $\\ell$-degree that forces a copy of $F$. For $\\ell = 1$, a famous result of Erdős asserts that $\\pi_1(F)=0$ if and only if $F$ is $k$-partite, whereas for $\\ell\\ge 2$ the class of $k$-uniform hypergraphs $F$ with $\\pi_\\ell(F)=0$ is much broader. In this paper, we investigate the problem for their vanishing densities. We characterize the $k$-uniform hypergraphs $F$ for which $\\pi_\\ell(F)=0$, thereby resolving a problem posed by Ding, Lamaison, Liu, Wang and Yang. We show that these are precisely the hypergraphs admitting a $(k-\\ell)$-layered coloring, a new notion combining a vertex ordering, a layer structure and a pair coloring. This recovers the theorem of Erdős for $\\ell=1$ and extends the recent characterization for $(k,\\ell)=(3,2)$. Furthermore, the characterization can be extended to finite families of $k$-uniform hypergraphs. As applications, we show that for every $k\\ge 3$ and $1\\le\\ell<k$, deciding whether $\\pi_\\ell(F)=0$ is $\\mathrm{NP}$-complete, which is in contrast to the graph case. We also determine how many consecutive edges must be deleted from a $k$-uniform tight cycle to obtain vanishing $\\ell$-degree Turán density, extending results of Piga, Sales and Schülke.",
+   "abs": "https://arxiv.org/abs/2612.03830",
+   "pdf": "https://arxiv.org/pdf/2612.03830"
+  },
+  {
+   "id": "2612.03444",
+   "type": "new",
+   "title": "A four-color counterexample to Hedetniemi's conjecture for Borel graphs",
+   "authors": [
+    "Jialiang He"
+   ],
+   "categories": [
+    "math.CO",
+    "math.LO"
+   ],
+   "primary": "math.CO",
+   "comments": "9 pages",
+   "abstract": "We construct two Borel graphs of Borel chromatic numbers $\\aleph_0$ and four whose product has Borel chromatic number three. This answers questions of Kechris and Marks and of Carroy, Miller, Schrittesser, and Vidnyánszky. The construction of the first factor also gives a negative answer to a uniformization question of Todor\\v cević and Vidnyánszky.",
+   "abs": "https://arxiv.org/abs/2612.03444",
+   "pdf": "https://arxiv.org/pdf/2612.03444"
+  },
+  {
+   "id": "2612.04192",
+   "type": "cross",
+   "title": "The optimal lattice packing-covering in dimension six",
+   "authors": [
+    "Sven Ahrend",
+    "Achill Schürmann"
+   ],
+   "categories": [
+    "math.MG",
+    "math.CO"
+   ],
+   "primary": "math.MG",
+   "comments": "16 pages, 1 table. The certificates and the programs that check them are included as ancillary files",
+   "abstract": "We prove that the Schürmann-Vallentin lattice $L_6^{\\mathrm{pc}}$ is, up to similarity, the unique six-dimensional lattice with the smallest packing-covering ratio, $2\\sqrt{2\\sqrt{798}-56}=1.41108\\ldots$. The proof is computer-assisted. Following Garber's recent proof for the thinnest lattice covering, we show by rational linear inequalities that the Delone triangulation of any competing lattice refines the Delone subdivision of $E_6^*$. Among these refinements, inequalities at triangle centroids leave a single orbit of triangulations with ratio below $\\sqrt{2}$. On this orbit one Delone simplex gives the bound and the equality case. The certificates and the programs that check them are provided as ancillary files.",
+   "abs": "https://arxiv.org/abs/2612.04192",
+   "pdf": "https://arxiv.org/pdf/2612.04192"
+  },
+  {
+   "id": "2612.03591",
+   "type": "new",
+   "title": "Zero-Sum Free Subset Sums and Olson Constants",
+   "authors": [
+    "Dongchun Han",
+    "Qinghai Zhong"
+   ],
+   "categories": [
+    "math.CO",
+    "math.NT"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $A$ be a subset of a finite abelian group, and let $\\Sigma(A)$ denote its set of nonempty subset sums. We resolve an extremal problem introduced by Eggleton and Erdős: for every sufficiently large integer $d$, the minimum of $|\\Sigma(A)|$ is $\\lfloor d^2/2\\rfloor+1$, where $A$ runs over all $d$-element zero-sum free subsets of finite abelian groups. We also characterize all sets attaining this minimum. As a consequence of the exact minimum, every subset of cardinality at least $\\sqrt{2|G|}$ in a finite abelian group $G$ with sufficiently large order contains a nonempty zero-sum subset. Combining subset-sum estimates with structural arguments, we determine the Olson constant of every cyclic group with sufficiently large order and establish an accompanying inverse theorem for odd-order groups. These results also yield a proof of Subocz's conjecture that cyclic groups maximize the Olson constant among finite abelian groups of the same sufficiently large order.",
+   "abs": "https://arxiv.org/abs/2612.03591",
+   "pdf": "https://arxiv.org/pdf/2612.03591"
+  },
+  {
+   "id": "2612.03262",
+   "type": "new",
+   "title": "Every graph with no $K_7^-$ minor is $6$-colorable",
+   "authors": [
+    "Ken-ichi Kawarabayashi",
+    "Alexandre Simon"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "30 pages, 2 figures",
+   "abstract": "Let $K_7^-$ denote the graph obtained from the complete graph on seven vertices by deleting one edge. We prove that every graph with no $K_7^-$ minor is $6$-colorable, confirming a conjecture of Norin and Totschnig. Our main ingredient is a sharp density theorem: every $5$-connected graph on $n$ vertices with at least $4n-8$ edges contains a $K_7^-$ minor, with $K_{2,2,2,2}$ as the unique exception. This improves the $4n-2$ threshold conjectured by Dvořák, Norin and Rahman. We also extend the density theorem to $4$-bilight graphs on at least three vertices: the exceptional graphs have exactly $4n-8$ edges and contain an induced copy of $K_{2,2,2,2}$.",
+   "abs": "https://arxiv.org/abs/2612.03262",
+   "pdf": "https://arxiv.org/pdf/2612.03262"
+  },
+  {
+   "id": "2612.02788",
+   "type": "cross",
+   "title": "The Weisfeiler--Leman Dimension of Planar Graphs is Two",
+   "authors": [
+    "Alejandro García",
+    "Pedro Montealegre",
+    "Martín Ríos-Wilson",
+    "Jorge Valenzuela"
+   ],
+   "categories": [
+    "cs.DM",
+    "cs.LO",
+    "math.CO"
+   ],
+   "primary": "cs.DM",
+   "comments": "",
+   "abstract": "We prove that the Weisfeiler-Leman dimension of the class of planar graphs is exactly two, improving the upper bound of three established by Kiefer, Ponomarenko, and Schweitzer (LICS 2017). Our proof builds on the reduction to colored 3-connected planar graphs and the classification of edge-color supports established by Kiefer and Neuen (SIDMA 2022 and ICALP 2022, respectively). We develop a geometric reconstruction approach based on discrete harmonic extensions and the information encoded in stable pair colors. Our main tools are reconstruction from cyclic color words and low-dimensional geometric representations whose Gram matrices belong to the coherent algebra of the graph. By exploiting the geometry and symmetries of these representations, we establish that the 2-dimensional Weisfeiler-Leman algorithm identifies every vertex- and arc-colored 3-connected planar graph and determines its vertex orbits. Combined with the reduction to 3-connected graphs, this settles the question of the Weisfeiler-Leman dimension of planar graphs.",
+   "abs": "https://arxiv.org/abs/2612.02788",
+   "pdf": "https://arxiv.org/pdf/2612.02788"
+  },
+  {
+   "id": "2612.04015",
+   "type": "new",
+   "title": "The amplituhedron is a ball",
+   "authors": [
+    "Thomas Lam"
+   ],
+   "categories": [
+    "math.CO",
+    "math.GT"
+   ],
+   "primary": "math.CO",
+   "comments": "10 pages",
+   "abstract": "We show that the tree amplituhedron for the physical case m = 4 is a closed ball.",
+   "abs": "https://arxiv.org/abs/2612.04015",
+   "pdf": "https://arxiv.org/pdf/2612.04015"
+  }
+ ],
+ "surveys": [
+  {
+   "id": "2612.02906",
+   "type": "new",
+   "title": "The Saxl conjecture",
+   "authors": [
+    "Zachary Slonim"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "11 pages, 3 figures",
+   "abstract": "Recently, OpenAI proved the Saxl conjecture, which asserts that for $\\rho_m:=(m,m-1,\\ldots,1)$ and any $\\lambda\\vdash\\binom{m+1}{2}$, the Kronecker coefficient $g(\\rho_m,\\rho_m,\\lambda)$ is positive. We give an exposition of the proof to make the result more accessible. The main difference is that we put everything into the standard representation-theoretic language of tabloids. We construct a cyclic submodule of $S^{\\rho_m}\\otimes S^{\\rho_m}$ and induct on $m$ to show that it contains every $S^\\lambda$.",
+   "abs": "https://arxiv.org/abs/2612.02906",
+   "pdf": "https://arxiv.org/pdf/2612.02906"
+  }
+ ],
+ "listed_new": 56,
+ "listed_cross": 22
+}
