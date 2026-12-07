@@ -1,0 +1,537 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T04:51:07Z",
+ "status": "final",
+ "source": "https://arxiv.org/list/math.CO/new",
+ "screened": 73,
+ "screened_new": 50,
+ "screened_cross": 23,
+ "scored": 73,
+ "shown": 30,
+ "order": "random",
+ "papers": [
+  {
+   "id": "2612.07021",
+   "type": "new",
+   "title": "Density of Zeros of Genus Polynomials in the Complex Plane",
+   "authors": [
+    "Yichao Chen",
+    "Yan Yang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "26pages, 4 figures",
+   "abstract": "We show that there exists a finite simple outerplanar graph of maximum degree at most three whose genus polynomial has a zero with positive real part, thereby disproving Mohar's Stability Conjecture. We also obtain new counterexamples to the Gross-Robbins-Tucker Log-Concavity Conjecture within the same graph class. Finally, we establish that the union of the zero sets of the genus polynomials of graphs is dense in the complex plane.",
+   "abs": "https://arxiv.org/abs/2612.07021",
+   "pdf": "https://arxiv.org/pdf/2612.07021"
+  },
+  {
+   "id": "2612.06985",
+   "type": "new",
+   "title": "How many clues determine a unique Sudoku?",
+   "authors": [
+    "Jingqi Li"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "14 pages, 4 figures",
+   "abstract": "We confirm a conjecture of Mahdian and Mahmoodian by proving that every defining set for an $n$-Sudoku has size $\\Omega(n^4)$. We encode Sudoku completion as a hypergraph decomposition problem and apply Keevash's partite decomposition theorem to construct a second completion whenever there are too few clues.",
+   "abs": "https://arxiv.org/abs/2612.06985",
+   "pdf": "https://arxiv.org/pdf/2612.06985"
+  },
+  {
+   "id": "2612.06977",
+   "type": "new",
+   "title": "On some problems of subcube partitions",
+   "authors": [
+    "Manting Guo",
+    "Peiru Kuang",
+    "Yan Wang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "23 pages, 4 figures",
+   "abstract": "Let $f(d)$ denote the number of partitions of the $d$-dimensional hypercube into subcubes, and let $f_S(d)$ count those whose part dimensions belong to $S$. In this paper, we resolve several counting problems posed by Alon, Balogh, and Potapov concerning the subcube partitions. First, we determine the second-order asymptotics of $\\log f(d)$, proving that $\\log f(d)=2^{d-1}(\\log d-1+\\gamma)+O(2^d d^{-1/4})$, where $\\gamma=-\\log(\\sqrt{3}-1)-1+\\sqrt{3}/2$. The same asymptotic estimate holds for $f_{\\le 2}(d)$ and $f_{\\{1,2\\}}(d)$. Thus, allowing subcubes of dimension at least three increases the number of partitions by only a factor of $\\exp(o(2^d))$, thereby answering Problem 1.10 of Alon, Balogh, and Potapov in the affirmative. We further determine the typical structure of a uniformly random subcube partition, showing that the proportions of vertices covered by edges and squares (two-dimensional subcubes) converge in probability to $\\sqrt3-1$ and $2-\\sqrt3$, respectively. For every fixed $r\\ge2$, we also prove that $\\log f_r(d)=(r/2^r+o(1))2^d\\log d$, where $f_r(d)$ counts partitions into $r$-dimensional subcubes. This settles Problem 1.9 of Alon, Balogh, and Potapov. In the end, we also obtain asymptotic estimates for subcube partitions of $q$-ary hypercubes.",
+   "abs": "https://arxiv.org/abs/2612.06977",
+   "pdf": "https://arxiv.org/pdf/2612.06977"
+  },
+  {
+   "id": "2612.07715",
+   "type": "new",
+   "title": "The lower envelope of the graph Grothendieck constant",
+   "authors": [
+    "Jinsong Wu",
+    "Fulin Yang"
+   ],
+   "categories": [
+    "math.CO",
+    "math.FA",
+    "math.GR"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We determine the least asymptotic value of the graph Grothendieck constant as the Lovász number of the complement tends to infinity. It equals the classical real Grothendieck constant, answering a question of Alon, Makarychev, Makarychev and Naor. The lower bound follows from convergence on bipartite graphs of growing average degree. Matching examples are vertex-transitive, with chromatic number equal to the Lovász number of the complement and arbitrarily large odd girth.",
+   "abs": "https://arxiv.org/abs/2612.07715",
+   "pdf": "https://arxiv.org/pdf/2612.07715"
+  },
+  {
+   "id": "2612.07556",
+   "type": "cross",
+   "title": "Linear Rank Cones Are Not Polyhedral",
+   "authors": [
+    "Hua Sun"
+   ],
+   "categories": [
+    "cs.IT",
+    "math.CO"
+   ],
+   "primary": "cs.IT",
+   "comments": "",
+   "abstract": "For every $N\\ge20$, no finite list of linear rank inequalities implies all the others. This holds over every nonempty collection of fields, in particular over every fixed field. Equivalently, the linear rank cone, the closure of the conic hull of the rank vectors of $N$ subspaces, is not polyhedral. We prove the stronger result that this cone is not semialgebraic: no finite list of polynomial inequalities describes it either. As a byproduct, the conic hull itself is not closed.",
+   "abs": "https://arxiv.org/abs/2612.07556",
+   "pdf": "https://arxiv.org/pdf/2612.07556"
+  },
+  {
+   "id": "2612.06618",
+   "type": "new",
+   "title": "Connected ray graphs for all ends",
+   "authors": [
+    "Max Pitz",
+    "Jan Tietgen"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "13 pages, 6 figures",
+   "abstract": "Given a set of disjoint rays $\\mathcal{R}$ in a graph $G$, the ray graph $K(\\mathcal{R})$ has vertex set $\\mathcal{R}$, two rays being adjacent if they are joined by infinitely many disjoint paths that meet no other ray of $\\mathcal{R}$. Halin, who introduced ray graphs in the proof of his 1965 grid theorem, conjectured in 2000 that every end $\\varepsilon$ contains $°(\\varepsilon)$ disjoint rays whose ray graph is connected in a strong sense: the path families witnessing distinct adjacencies are independent, all their paths being internally disjoint from each other and from the rays. For ends of finite degree this is straightforward, and for ends of degree $\\aleph_0$ it follows from the grid theorem. But in 2023, Geschke, Kurkofka, Melcher and Pitz refuted the conjecture for an end of degree $\\aleph_1$. In this paper we establish a more modest version of Halin's conjecture by showing that every uncountable set $\\mathcal{R}$ of disjoint rays in an end has a subset of size $|\\mathcal{R}|$ whose ray graph is complete.",
+   "abs": "https://arxiv.org/abs/2612.06618",
+   "pdf": "https://arxiv.org/pdf/2612.06618"
+  },
+  {
+   "id": "2612.07708",
+   "type": "new",
+   "title": "The Triangle Case of the Balogh--Kostochka--Treglown Conjecture and a Directed Extension",
+   "authors": [
+    "Mingkai Li",
+    "Lin-Peng Zhang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We settle the triangle case of a conjecture of Balogh, Kostochka and Treglown on degree sequences that guarantee a partition of a graph into cliques of a given order. This is the first case beyond perfect matchings. More precisely, let \\(m\\) be a positive integer and let \\(G\\) be a graph on \\(3m\\) vertices with degree sequence \\(d_1\\le\\cdots\\le d_{3m}\\). We prove that \\(G\\) contains a triangle factor if \\(d_i\\ge m+i\\) for every \\(1\\le i<m\\) and \\(d_{m+1}\\ge2m\\). These bounds are sharp. We establish a stronger result for digraphs. The same bounds on the nondecreasing sequence of dominant degrees \\(d^*(v)=\\max\\{d^+(v),d^-(v)\\}\\) guarantee a factor of transitive triangles. Our proof is purely combinatorial. We develop an exchange argument for near-perfect tilings in which the first exchange can be prescribed. By extending this exchange to a rank-increasing chain and comparing the resulting tiling with an extremal one, we obtain the exact degree-sequence bounds for every \\(m\\ge1\\).",
+   "abs": "https://arxiv.org/abs/2612.07708",
+   "pdf": "https://arxiv.org/pdf/2612.07708"
+  },
+  {
+   "id": "2612.06641",
+   "type": "new",
+   "title": "Full asymptotic enumeration of tree-child networks via and Airy semigroup",
+   "authors": [
+    "Víctor J. Maciá",
+    "Benedikt Stufler"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We develop a framework for the precise asymptotic enumeration of combinatorial structures satisfying specific recurrence relations. Our main result establishes an asymptotic expansion to arbitrary order $$TC_n = \\frac{\\sqrt{e}\\pi\\operatorname{Ai}'(\\alpha_1)}{3^{2/3}} n^{-2/3} e^{\\alpha_1(3n)^{1/3}} \\left(\\frac{12}{e^2}\\right)^n n^{2n} \\left(1 + \\sum_{k=1}^K e_k n^{-k/3} + O_K(n^{-(K+1)/3})\\right)$$ for the number $TC_n$ of tree-child networks with $n$ labelled leaves, for every fixed integer $K\\ge 1$. Here $\\alpha_1$ is the largest zero of the Airy function $\\operatorname{Ai}$. This resolves a problem posed by Fuchs, Yu and Zhang (2021) in an exceptionally strong form and addresses a question by McDiarmid, Semple and Welsh (2015).",
+   "abs": "https://arxiv.org/abs/2612.06641",
+   "pdf": "https://arxiv.org/pdf/2612.06641"
+  },
+  {
+   "id": "2612.07164",
+   "type": "new",
+   "title": "The restricted connectivity of strongly regular graphs",
+   "authors": [
+    "Wenqian Zhang",
+    "Guang Li"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "A non-complete graph $G$ is called a strongly regular graph with parameters $(v,k,\\lambda,\\mu)$, if $G$ is $k$-regular of order $v$, and two distinct vertices have $\\lambda$ or $\\mu$ common neighbours depending on whether they are adjacent or not. Clearly, the external neighbourhood of an edge in $G$ has $\\xi=2k-\\lambda-2$ vertices. Related to a question of Brouwer~\\cite{brouwer95,brouwer96}, Cioabă, Kim and Koolen \\cite{ckk} suggested that $\\xi$ should be a lower bound for every cut of $G$ leaving only non-singleton components when $\\lambda<\\frac{k}{2}$. In this paper, we answer this question. We prove that if $\\lambda<\\frac{k}{2}$, then each such cut has size at least $\\xi-1$. Moreover, for any $L>0$ we construct infinitely many examples attaining $\\xi-1$ with $\\lambda<\\frac{k}{2}-\\frac{L}{2}\\sqrt{k}$.",
+   "abs": "https://arxiv.org/abs/2612.07164",
+   "pdf": "https://arxiv.org/pdf/2612.07164"
+  },
+  {
+   "id": "2612.07140",
+   "type": "new",
+   "title": "Equiangular lines in dimension 19 and the lattice of a Seidel matrix",
+   "authors": [
+    "Gary Greaves",
+    "Huu An Phan",
+    "Haoran Zhu"
+   ],
+   "categories": [
+    "math.CO",
+    "math.MG"
+   ],
+   "primary": "math.CO",
+   "comments": "30 pages + 30 pages of appendices",
+   "abstract": "We prove that the maximum cardinality of an equiangular line system in $\\mathbb R^{19}$ is $72$. We introduce the notion of the lattice of a Seidel matrix, an even lattice whose signature and determinant depend on the characteristic polynomial of the matrix. Our proof includes a novel application of a congruence of Martinet to this lattice.",
+   "abs": "https://arxiv.org/abs/2612.07140",
+   "pdf": "https://arxiv.org/pdf/2612.07140"
+  },
+  {
+   "id": "2612.06685",
+   "type": "new",
+   "title": "Every flow-admissible signed graph has a nowhere-zero 8-flow",
+   "authors": [
+    "Henry Echeverría",
+    "Owen Henderschedt"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "25 pages, 9 figures",
+   "abstract": "In 1983, Bouchet conjectured that every flow-admissible signed graph admits a nowhere-zero integer $6$-flow. The previous best bound of $9$ is due to Han, Li, Luo, and Zhou. We prove that every flow-admissible signed graph admits a nowhere-zero integer $8$-flow. Our proof uses Tutte's factor theorem to lift $\\mathbb{Z}_6$-flows on auxiliary signed graphs to integer flows with prescribed values on certain cut edges. This lifting argument may be of independent interest.",
+   "abs": "https://arxiv.org/abs/2612.06685",
+   "pdf": "https://arxiv.org/pdf/2612.06685"
+  },
+  {
+   "id": "2612.07294",
+   "type": "new",
+   "title": "Every $K_{t+1}$-minor-free graph is $200t$-colourable",
+   "authors": [
+    "Luke Postle",
+    "David R. Wood"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.DM"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Norin and Steiner recently proved the Linear Hadwiger Conjecture, which states that every graph with no $K_{t+1}$ minor is $ct$-colourable, for some absolute constant $c$ estimated to be about $10^{100}$. Shortly afterwards OpenAI proved the Linear List Hadwiger Theorem, which states that every graph with no $K_{t+1}$ minor is $ct$-choosable, for some absolute constant $c$. No bound on $c$ was given. This paper proves that every graph with no $K_{t+1}$ minor is $200t$-colourable and $219t$-choosable.",
+   "abs": "https://arxiv.org/abs/2612.07294",
+   "pdf": "https://arxiv.org/pdf/2612.07294"
+  },
+  {
+   "id": "2612.06842",
+   "type": "new",
+   "title": "Backbite reconfiguration of Hamiltonian paths under Ore's condition",
+   "authors": [
+    "Albi Kazazi"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "27 pages, 14 figures, 1 table",
+   "abstract": "A backbite on a Hamiltonian path adds an edge at an endpoint and deletes an edge of the path so that the result is again a Hamiltonian path. Let R(G) be the graph on the Hamiltonian paths of a graph G in which two paths are adjacent when one backbite takes one to the other. We prove that if G has n vertices and satisfies Ore's condition, then R(G) is connected and has diameter at most 174n + 6. This proves the author's conjecture that R(G) is connected at minimum degree at least n/2. The connectivity was first proved by Estereg, with a computer-assisted proof that gives no polynomial bound on the diameter. Our proof needs no computer. We also prove that any two Hamiltonian cycles of G are joined by at most 174m switches, each replacing at most 4 edges of the cycle, where m is the number of edges of one cycle that are not edges of the other. Kleer, Patel and Stroh proved such a bound with 10 in place of 4 for minimum degree at least n/2 + 7 and asked for the smallest such number. Their counterexamples exclude 2, so the answer is 3 or 4.",
+   "abs": "https://arxiv.org/abs/2612.06842",
+   "pdf": "https://arxiv.org/pdf/2612.06842"
+  },
+  {
+   "id": "2612.07169",
+   "type": "new",
+   "title": "Quantitative bounds for graph Grothendieck constants",
+   "authors": [
+    "Jinsong Wu",
+    "Fulin Yang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We construct families of triangle-free graphs and abelian Cayley graphs that give counterexamples to Alon's proposed logarithmic lower bound for the graph Grothendieck constant. We also identify sufficient structural conditions under which such a logarithmic bound does hold. Moreover, we establish a logarithmic lower bound and sharpen the general upper bound for the Grothendieck constant of an arbitrary finite simple graph. As applications, we obtain quantitative estimates for random and pseudorandom graphs and determine the sharp uniform bound for edge subdivisions.",
+   "abs": "https://arxiv.org/abs/2612.07169",
+   "pdf": "https://arxiv.org/pdf/2612.07169"
+  },
+  {
+   "id": "2612.07842",
+   "type": "new",
+   "title": "Permutahedral Classes and the Hodge-Riemann Relations for Matroids",
+   "authors": [
+    "Spencer Backman"
+   ],
+   "categories": [
+    "math.CO",
+    "math.AG"
+   ],
+   "primary": "math.CO",
+   "comments": "43 pages, 1 figure",
+   "abstract": "Let $\\Pi(v)$ be the permutahedron which is the convex hull of the $S_n$-orbit of the vector $v$ in $\\mathbb{R}^n$, and let $L_M^{\\Pi(v)}$ denote the restriction of the support function of $\\Pi(v)$ to the Bergman fan of a matroid $M$ with $n$ elements. We demonstrate that, along a one-parameter family of vectors $v$, the Hodge-Riemann forms for $L_M^{\\Pi(v)}$, after diagonal changes of basis, converge to a direct sum of Hodge-Riemann forms for products of projective spaces. The nondegeneracy and signatures of the limiting forms, together with Poincaré duality, imply Hard Lefschetz and the Hodge-Riemann relations for classes $L_M^{\\Pi(v)}$ sufficiently near the limit. By a standard argument, this implies the Kähler package for the full ample cone in the Chow ring of a matroid. The proof uses the simplicial generators, the local pullback and Gysin formulas for a flat, and a monomial basis coming from the $\\alpha$-decomposition of a matroid, which is closely related to the nested monomial basis. A novel feature of this proof of the Kähler package is that it does not involve any toric modifications; the entire proof takes place within a single Bergman fan.",
+   "abs": "https://arxiv.org/abs/2612.07842",
+   "pdf": "https://arxiv.org/pdf/2612.07842"
+  },
+  {
+   "id": "2612.07611",
+   "type": "new",
+   "title": "Sparse arc-disjoint spanning strong subdigraphs in dense digraphs",
+   "authors": [
+    "Jia Zhou",
+    "Jørgen Bang-Jensen",
+    "Yunshu Gao"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "18pages",
+   "abstract": "Kelly conjectured in 1968 that the arc-set of every regular tournament decomposes into arc-disjoint hamiltonian cycles. The conjecture, famously known as the Kelly Conjecture, has been verified by Kühn and Osthus for sufficiently large regular tournaments but remains open in general. Generalizing the Kelly conjecture Bang-Jensen and Yeo conjectured that every $k$-arc-strong tournament contains $k$ pairwise arc-disjoint spanning strong subdigraphs, and proved this under the additional assumption that the minimum semidegree $\\delta^0(T)$ satisfies that $\\delta^0(T)\\ge37k$. In this paper, we prove the latter conjecture for all sufficiently large $k$-arc-strong tournaments. We further study the corresponding arc-decomposition problem for dense digraphs where we further require each of the $k$ subdigraphs to be sparse. We prove that for every choice of fixed integers $k\\ge2$ and $\\ell\\ge0$, every sufficiently large $k$-arc-strong digraph $D$ of order $n$ (depending on $k,\\ell$) with minimum degree $\\delta(D)\\ge |V(D)|-\\ell-1$ and $\\delta^0(D)\\ge2k+\\ell$ admits $k$ pairwise arc-disjoint spanning strong subdigraphs $H_1,\\dots,H_k$ such that $|A(H_i)|\\le n+8k+2\\ell-10$ for all $i\\in[k]$. Moreover, if $D$ is an oriented graph, the $k$-arc-strong condition alone suffices to guarantee the same conclusion for all sufficiently large $D$, without the extra minimum semidegree assumption. Our proof relies on vertex splitting-off, the construction of a bounded-size $k$-arc-strong subdigraph, the packing theorem for bibranchings, and a sparsity estimate for each constructed subdigraph.",
+   "abs": "https://arxiv.org/abs/2612.07611",
+   "pdf": "https://arxiv.org/pdf/2612.07611"
+  },
+  {
+   "id": "2612.06475",
+   "type": "cross",
+   "title": "Harnack polynomials and Descartes' rule of signs",
+   "authors": [
+    "Mounir Nisse"
+   ],
+   "categories": [
+    "math.AG",
+    "math.CO"
+   ],
+   "primary": "math.AG",
+   "comments": "55 pages, comments are welcome",
+   "abstract": "A real polynomial in one variable whose roots are real and of one sign has full support and alternating or constant signs, the equality case of Descartes' rule of signs. We prove a two variable counterpart: if the real zero locus of a real polynomial $f$ with Newton polygon $\\Delta$ is a non singular Harnack curve, then $\\supp(f)=\\Delta\\cap\\mathbb{Z}^2$ and $\\sgn(a_\\alpha)=s\\chi(\\alpha)(-1)^{\\alpha_1\\alpha_2}$ for a sign $s$ and a character $\\chi$. For Harnack curves with isolated real double points the sign rule holds at every non zero coefficient, and the support is full for the triangles $d\\Sigma$, for all polygons of lattice width at most three, and in lattice width four outside one configuration. For non singular curves the theorem follows from the realization of Harnack curves by dimer models, the sign formula of Kenyon, Okounkov and Sheffield, and a theorem of Ibeas Martín according to which every lattice point of the Newton polygon of a doubly periodic bipartite graph is the height change of a perfect matching, for which we give a short new proof. Without dimers we prove the theorem in lattice width two, and the support statement and the reality of the line polynomials in lattice width at most four, and we prove a two dimensional Rolle principle for the faces orthogonal to a direction of lattice width two, and of lattice width three under a unimodularity assumption. We show that the signs can be read over the holes of the amoeba, and we characterize the coefficients of Harnack polynomials, in the spirit of the theorem of Aissen, Schoenberg, Whitney and Edrei, for polygons of lattice width one, for polygons with one interior lattice point and for polygons of lattice width two.",
+   "abs": "https://arxiv.org/abs/2612.06475",
+   "pdf": "https://arxiv.org/pdf/2612.06475"
+  },
+  {
+   "id": "2612.07561",
+   "type": "cross",
+   "title": "A Simple 3-Query Locally Correctable Linear Code Over Arbitrary Fields",
+   "authors": [
+    "Jack Stade"
+   ],
+   "categories": [
+    "cs.CC",
+    "math.CO"
+   ],
+   "primary": "cs.CC",
+   "comments": "4 pages",
+   "abstract": "We show the existence of constant-query locally-correctable linear codes with super-constant dimension over arbitrary fields. For an arbitrary abelian group $G$ and integer $n$, we show that the homogeneous degree-one code consisting of maps $\\{0, \\dots, 5n-1\\}^n\\rightarrow G$ is $(3, \\frac{1}{60})$-locally correctable. When $G$ is the additive group of a field $\\mathbb{F}$, this code is linear over $\\mathbb{F}$. Barak, Dvir, Yehudayoff, and Wigderson [STOC '11] have shown that $(2, \\Omega(1))$-locally correctable linear codes with super-constant dimension do no exist over $\\mathbb{R}$, so the upper bound of $3$ queries is tight.",
+   "abs": "https://arxiv.org/abs/2612.07561",
+   "pdf": "https://arxiv.org/pdf/2612.07561"
+  },
+  {
+   "id": "2612.07532",
+   "type": "new",
+   "title": "Large seven-connected graphs with no $K_7$ minor are two-apex",
+   "authors": [
+    "Cavit Erginsoy"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We prove that there exists an absolute constant $N_7$ such that every seven-connected graph on at least $N_7$ vertices with no $K_7$ minor becomes planar upon deleting at most two vertices. This establishes the seven-clique case of the large-graph structural theorem announced by Norin and Thomas, and Conjecture 8.12 of Kawarabayashi and Mohar, without well-quasi-ordering. Consequently, every such large graph has at least twelve degree-$7$ vertices adjacent to a common planarising pair (so only finitely many seven-connected $K_7$-minor-free graphs have minimum degree at least eight); has at most $5n-15$ edges, with equality only for joins $K_2\\vee H$ with a five-connected planar triangulation $H$; and, by the Four Colour Theorem, is six-colourable, giving a well-quasi-ordering-free order bound for minor-minimal counterexamples to Hadwiger's conjecture at $t=7$. The proof splits at a constant treewidth threshold $3\\Theta$. For high-order tangles, we exclude non-spherical arrangements on the Klein bottle and projective plane, dispose of dispersed apices on the sphere, and use a deletion-robust Euler degree-surplus argument to pack local configurations sharing a single apex pair that planarises the graph via the pinwheel theorem of Norin and Thomas. For bounded treewidth, we extract a long linked chain from a lean tree-decomposition, normalise bridges across stationary vertices, and reduce advancing components to cylindrical and planar configurations with an explicit bound $N_0(w)$. The main theorem, all three corollaries, and their literature dependencies are unconditionally formalised in Lean 4.",
+   "abs": "https://arxiv.org/abs/2612.07532",
+   "pdf": "https://arxiv.org/pdf/2612.07532"
+  },
+  {
+   "id": "2612.06440",
+   "type": "new",
+   "title": "The maximum size of a blackout that keeps every lattice rectangle identifiable",
+   "authors": [
+    "Arjun Pemmasani"
+   ],
+   "categories": [
+    "math.CO",
+    "math.NT"
+   ],
+   "primary": "math.CO",
+   "comments": "29 pages. A supplement of 10 pages is an ancillary file. Code, certificates and Lean proofs are archived at this https URL",
+   "abstract": "Suppose we black out some points of an $h\\times m$ grid so that every rectangle with corners in the grid, tilted or not, can be recognized from those of its corners that are not blacked out. Kagey asked for the largest number $f(h,m)$ of such points. For axis-aligned rectangles alone the answer is $m+q_h$ with $q_h=\\lfloor h^2/4\\rfloor$ once $m\\ge q_h$, by a theorem of Neuwirth on bipartite graphs of girth eight. The tilted rectangles also see the order of the columns, and we ask from which width on they cost nothing. We prove that $f(h,m)=m+q_h$ for every $h\\ge3$ and every $m\\ge C\\,h^2(\\log h)^{15}$, where $C$ is an absolute constant. This width is within a power of $\\log h$ of the width $q_h$ that is necessary for $h\\ge4$, while an explicit construction needs about $h^4/16$ columns. We place the columns with 2 black points at random and use the local lemma, and the number of columns that we need is governed by mean values of the divisor function. In the other direction, a certified computation shows that for $5\\le h\\le12$ the tilted rectangles need more than $q_h$ columns.",
+   "abs": "https://arxiv.org/abs/2612.06440",
+   "pdf": "https://arxiv.org/pdf/2612.06440"
+  },
+  {
+   "id": "2612.07047",
+   "type": "new",
+   "title": "Pentagon supersaturation beyond the Mubayi_Solymosi bound",
+   "authors": [
+    "Liping Zhang",
+    "Buze Guo",
+    "Qinghai Liu",
+    "Jinze Hu",
+    "Menghan Ma",
+    "Yanmei Hong"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $F(n,m)$ be the minimum number of loose pentagons in an $n$-vertex linear triple system with $m$ edges. Mubayi and Solymosi proved that $F(n,m)\\ge m^6/n^7$ when $m>100n^{3/2}$ and conjectured that this bound has the correct order for $n^{3/2}\\ll m\\ll n^2$, where $\\ll$ denotes the little-$o$ relation. We show that $F(n,m)=\\omega(m^6/n^7)$ whenever $n^{3/2}\\ll m\\ll n^2$. This disproves their conjectured order in this asymptotic subrange. Our proof uses a rooted auxiliary graph and a finite partition argument. We also give an upper construction based on generalized hexagons. Writing $R=n^2/m$, it gives $F(n,m)\\le C(m/n)^5R^{-3/5}\\exp(C\\sqrt{\\log R})$ for $n^{3/2}\\le m\\le n^2/100$.",
+   "abs": "https://arxiv.org/abs/2612.07047",
+   "pdf": "https://arxiv.org/pdf/2612.07047"
+  },
+  {
+   "id": "2612.06621",
+   "type": "new",
+   "title": "Counterexamples to the Alon--Friedland--Kalai conjecture",
+   "authors": [
+    "Bo Ning"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "8 pages: this is only a draft, and I shall add many new results soon",
+   "abstract": "Alon, Friedland and Kalai conjectured that for each positive integer $k$, every loopless multigraph of order $n\\geq 3$ with more than $(k-1)n$ edges contains a subgraph with at least one edge and all degrees divisible by $k$. For $k=6$, we give a loopless multigraph counterexample with $265$ vertices and $1326$ edges, as well as explicit simple bipartite counterexamples. For each fixed $k\\geq 3$, a zero-sumfree sequence of length greater than $r(k-1)$ in $(\\Z/k\\Z)^r$ yields a simple bipartite counterexample. Recently, Gao, Geroldinger, Wang and Zeng disproved the van Emde Boas--Kruyswijk conjecture on the Davenport constant. Our examples use zero-sumfree sequence in $(\\Z/6\\Z)^{15}$ obtained by specializing their construction.",
+   "abs": "https://arxiv.org/abs/2612.06621",
+   "pdf": "https://arxiv.org/pdf/2612.06621"
+  },
+  {
+   "id": "2612.07227",
+   "type": "new",
+   "title": "The Maximum Size of Simple Solid Bricks",
+   "authors": [
+    "Tong Zhang",
+    "Wei Li"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "27 pages, 1 figure",
+   "abstract": "A brick is a nonbipartite matching covered graph in which every tight cut is trivial, and a brick is solid if every separating cut is tight. Solid bricks form an important subclass of matching covered graphs and play a central role in structural graph theory. While it is known that every simple planar solid brick is an odd wheel, the structural properties of general solid bricks remain open. Specifically, Murty conjectured that there exists a constant $k$ such that every simple solid brick on $n$ vertices has at most $kn$ edges. Moreover, motivated by the fact that no odd wheel is 4-connected, Lucchesi and Murty asked whether there exists a 4-connected solid brick. In this paper, we resolve these questions. We prove Murty's conjecture by showing that, for every even $n \\geq 4$, the maximum number of edges in a simple solid brick on $n$ vertices is $2n - 2$, and this bound is tight. Furthermore, we show that no solid brick is 4-connected, and every simple solid brick has at least four vertices of degree three.",
+   "abs": "https://arxiv.org/abs/2612.07227",
+   "pdf": "https://arxiv.org/pdf/2612.07227"
+  },
+  {
+   "id": "2612.07536",
+   "type": "new",
+   "title": "Linking Graphs and Unique Tensor Factorization of Matroids",
+   "authors": [
+    "Zihao Huang",
+    "Weikang Liang",
+    "Miao Wang",
+    "Suijie Wang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We establish a connection between tensor products of matroids and Cartesian products of graphs through a new invariant of nonempty simple matroids, called the linking graph. The linking graph of an abstract tensor product of connected simple matroids depends only on the factors and is given by the Cartesian product of their linking graphs. Using this invariant, we prove that every connected simple matroid of rank at least two admits a unique tensor-prime factorization up to isomorphism and reordering. We further show that every representation of a connected simple matroid over a field $\\mathbb F$ is projectively equivalent to a Kronecker product of $\\mathbb F$-representations of the factors in any given tensor factorization.",
+   "abs": "https://arxiv.org/abs/2612.07536",
+   "pdf": "https://arxiv.org/pdf/2612.07536"
+  },
+  {
+   "id": "2612.07914",
+   "type": "new",
+   "title": "Containers meets Park--Pham",
+   "authors": [
+    "Marcelo Campos",
+    "Xinbu Cheng"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "23 pages",
+   "abstract": "We prove a hypergraph container lemma with logarithmic dependence on the parameters, which has significant applications in probabilistic combinatorics. In particular, it has been used by Campos, Dahia, Marciano and Mota to improve the best known bounds on the size Ramsey numbers of graphs with bounded maximum degree, and by Campos, Morris, Morris and Riordan to show that with high probability $G(n,p)$ is universal for spanning graphs of maximum degree $\\Delta$ for all $p\\geq n^{-\\frac{2}{\\Delta+2}+o(1)}$. The key tool in the proof is a container lemma of Campos and Samotij.",
+   "abs": "https://arxiv.org/abs/2612.07914",
+   "pdf": "https://arxiv.org/pdf/2612.07914"
+  },
+  {
+   "id": "2612.06912",
+   "type": "new",
+   "title": "Existence of Folkman graphs arrowing triangles",
+   "authors": [
+    "Richard M. Low",
+    "Stanisław Radziszowski",
+    "William J. Wesley"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "4 pages",
+   "abstract": "Using the girth Ramsey theorem of Reiher and Rödl, we show that for every graph $H$ of treewidth at least three and every positive integer $k$, there exists an $H$-free graph such that every $k$-coloring of its edges contains a monochromatic triangle. In particular, this resolves the existence question for the edge Folkman number $F_e(K_3,K_3;\\overline{P_2\\cup P_3})$, completing the classification of the existence of $F_e(K_3,K_3;H)$ for graphs $H$ on at most five vertices. We also announce a complete classification for arbitrary forbidden graphs.",
+   "abs": "https://arxiv.org/abs/2612.06912",
+   "pdf": "https://arxiv.org/pdf/2612.06912"
+  },
+  {
+   "id": "2612.06932",
+   "type": "new",
+   "title": "Decagon pairs and an improved upper bound for thrackleable graphs",
+   "authors": [
+    "Xidan Song"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.CG"
+   ],
+   "primary": "math.CO",
+   "comments": "11 pages, 0 figures. Computational certificates and verification guide at this https URL",
+   "abstract": "In a thrackle drawing, every pair of edges meets exactly once, at a common endpoint or at a proper crossing. We prove that a thrackleable graph with $n\\ge6$ vertices has at most $\\lfloor(87n-90)/70\\rfloor$ edges. For bipartite graphs with $n\\ge11$ vertices the bound is $\\lfloor(87n-180)/70\\rfloor$. The leading coefficient improves Filković's $5/4$ by $1/140$. To prove the bound, we count copies of $T=\\Theta(2,8,8)$, the union of three internally disjoint paths of lengths $2,8,8$ between the same two vertices. In a connected core with the even-face embedding and $16$-vertex sparsity property used by Filković, the number of copies is at least $70m-87n+90\\chi$, where $m$ is the number of edges and $\\chi$ is the Euler characteristic of the surface. The proof weights corners at vertices of degree two and uses the excess degree at vertices of degree at least four. A subdivided truncated octahedron attains equality under the embedding and sparsity hypotheses. Finally, a SAT computation with seven LRAT refutations excludes $T$ from thrackleable graphs.",
+   "abs": "https://arxiv.org/abs/2612.06932",
+   "pdf": "https://arxiv.org/pdf/2612.06932"
+  },
+  {
+   "id": "2612.07619",
+   "type": "new",
+   "title": "Planar $r$-divisions with boundary control and applications",
+   "authors": [
+    "Andrew Suk",
+    "Su Zhou"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.CG"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We prove the following multicolor extension of the planar $r$-division theorem. Let $G$ be a 2-connected plane multigraph on $N\\geq 3$ vertices such that every face has size at most $3$, and let $Q_1,\\ldots,Q_k\\subseteq V(G)$. For any $\\rho_1,\\ldots,\\rho_k\\geq 1$ and every sufficiently large $r\\le N$, there is a division of $G$ into $ O_k\\!\\left(N/r+\\sum_{i=1}^k(|Q_i|/\\rho_i)\\right)$ regions, each with $O_k(r)$ vertices, $O_k(\\sqrt r)$ boundary vertices, and $O_k(1)$ holes. Moreover, every region contains $O_k(\\rho_i)$ vertices of $Q_i$, at most $O_k(\\sqrt{\\rho_i})$ of which lie on its boundary, for every $i\\in\\{1,\\ldots,k\\}$. The main ingredient is a simple-cycle separator theorem in which the separating cycle has length $O_k(\\sqrt N)$ and contains only $O_k(\\sqrt{|Q_i|})$ vertices from each prescribed set $Q_i$. We give several applications of our $r$-division theorem in discrete and computational geometry. In particular, we establish an intersection-sensitive cutting lemma for general curves in the plane, with additional control over prescribed point sets. We also establish a generalized crossing lemma for multigraphs under a local sparsity condition, extending the results of Pach, Spencer, and Tóth and of Chen and Ma. We give a new proof of the Pach--Sharir incidence bound. We also show that $n$ pseudo-circles or pseudo-parabolas with $X$ crossings can be cut into $O(n+\\sqrt{nX})$ pseudo-segments, answering a question of Marcus and Tardos and yielding new intersection-sensitive incidence bounds for points and pseudo-circles.",
+   "abs": "https://arxiv.org/abs/2612.07619",
+   "pdf": "https://arxiv.org/pdf/2612.07619"
+  },
+  {
+   "id": "2612.07668",
+   "type": "new",
+   "title": "A new family of abelian difference sets disproving the multiplier conjecture",
+   "authors": [
+    "Lukas Kölsch"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "11 pages",
+   "abstract": "We construct an infinite family of difference sets in abelian groups with new parameters $(v,k,\\lambda)$. This is the first infinite family with new parameters since 1997. The ambient group of our construction is the direct product of an elementary abelian $p$-group with a cyclic group. All members of this family have the property that there exists a prime $\\ell$ satisfying $\\ell\\mid(k-\\lambda)$ and $\\ell \\nmid v$ which is not a multiplier of the difference set. This disproves the multiplier conjecture for abelian difference sets going back to the work of Hall and Ryser in 1951. Our new construction can be seen as a combination of a McFarland difference set with a classical cyclic relative difference set.",
+   "abs": "https://arxiv.org/abs/2612.07668",
+   "pdf": "https://arxiv.org/pdf/2612.07668"
+  },
+  {
+   "id": "2612.07936",
+   "type": "cross",
+   "title": "Restricted sums in the prime affine plane and rank-two Property D",
+   "authors": [
+    "Mingchang Liu"
+   ],
+   "categories": [
+    "math.NT",
+    "math.CO"
+   ],
+   "primary": "math.NT",
+   "comments": "17 pages",
+   "abstract": "We prove Gao's rank-two Property D conjecture for every $n\\ge2$. A sequence of $4n-4$ elements of $(\\mathbb Z/n\\mathbb Z)^2$ with no $n$-term zero sum consists of four distinct elements, each repeated $n-1$ times. For primes $p\\ge5$, interpolation shows that a $4p-4$-term sequence represents every vector in $\\mathbb F_p^2$ as a $p$-term sum under concentration bounds on points, lines, and unions of two lines.",
+   "abs": "https://arxiv.org/abs/2612.07936",
+   "pdf": "https://arxiv.org/pdf/2612.07936"
+  }
+ ],
+ "surveys": [],
+ "listed_new": 50,
+ "listed_cross": 23
+}
