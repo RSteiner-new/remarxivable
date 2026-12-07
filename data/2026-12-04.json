@@ -1,0 +1,562 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T07:03:16Z",
+ "status": "final",
+ "source": "https://arxiv.org/list/math.CO/new",
+ "screened": 69,
+ "screened_new": 43,
+ "screened_cross": 26,
+ "scored": 69,
+ "shown": 30,
+ "order": "random",
+ "papers": [
+  {
+   "id": "2612.05838",
+   "type": "new",
+   "title": "Sharp Leaf Bounds and Intrinsic Distances for Merge Trees",
+   "authors": [
+    "Santiago Pineda Montoya",
+    "Edisson Gallego González",
+    "Jaiberth Porras Barrera",
+    "Johan Heriberto Rúa Muñoz"
+   ],
+   "categories": [
+    "math.CO",
+    "math.AT",
+    "math.MG"
+   ],
+   "primary": "math.CO",
+   "comments": "36 pages, 1 figure, 3 tables. Code and data: this https URL",
+   "abstract": "The interleaving distance $d_I$ on merge trees is intrinsic, but the paths that realize it may pass through trees with many more leaves than their endpoints. For finite merge trees $T,S$ and an integer $k$ at least the number of leaves of either endpoint, let $d_k(T,S)$ be the infimum of the $d_I$-lengths of paths from $T$ to $S$ through trees with at most $k$ leaves. Every rectifiable path through trees with at most $k$ leaves can be replaced, without increasing its length or exceeding that capacity, by an explicit path with piecewise affine matrix entries determined by where an interleaving sends the leaves; consequently $d_k$ is an attained minimum of finitely many explicit thresholds, and a half-integer when all leaf and branching heights are integers. If $T$ and $S$ have $n$ and $m$ leaves, they are joined by a $d_I$-geodesic through trees with at most $n+m-1$ leaves, and $n+m-1$ cannot be lowered for any $n,m$; below this capacity $d_I\\le d_k\\le2d_I$, and the factor two is attained at every $k\\ge2$. These results settle Conjectures 24 and 25 of Beers and Grindstaff, for the interleaving and for the bottleneck length. For canonical combs the whole capacity profile has a closed formula in terms of partial matchings of bars, which bounds $d_k$ from below for all trees with these barcodes; for strictly nested barcodes with distinct births and at least two finite bars, the closest-pair separation of the set of trees with that barcode is determined at every admissible capacity.",
+   "abs": "https://arxiv.org/abs/2612.05838",
+   "pdf": "https://arxiv.org/pdf/2612.05838"
+  },
+  {
+   "id": "2612.06061",
+   "type": "new",
+   "title": "An elementary proof of the Garsia--Haiman formula for the $(q,t)$-Catalan polynomial",
+   "authors": [
+    "Jineon Baek",
+    "Byung-Hak Hwang",
+    "Joonhyun La",
+    "Hongseok Yang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "24 pages, 2 figures",
+   "abstract": "The Garsia--Haiman formula expresses the $(q,t)$-Catalan polynomial $C_n(q,t)$, the generating function of Dyck paths by area and dinv, as a sum of rational functions over the partitions of $n$. Garsia and Haglund proved it using Macdonald polynomials. We give a proof by partial fractions in one auxiliary variable and two symmetrization identities, without Macdonald polynomials or plethystic calculus. The formula implies $C_n(q,t)=C_n(t,q)$. The auxiliary variable gives a refinement of $C_n(q,t)$ with the same symmetry. We relate this refinement by a bijection to a formula of D'Adderio, Iraci and Vanden Wyngaerd for Dyck paths with a set of marked valleys, called zero valleys. We also describe the refinement by partitions with selected corners.",
+   "abs": "https://arxiv.org/abs/2612.06061",
+   "pdf": "https://arxiv.org/pdf/2612.06061"
+  },
+  {
+   "id": "2612.05392",
+   "type": "cross",
+   "title": "Optimal Balanced Separators for Mixed Ball and Sphere Graphs",
+   "authors": [
+    "Jack Spalding-Jamieson",
+    "Frederick Stock"
+   ],
+   "categories": [
+    "cs.CG",
+    "cs.DM",
+    "cs.DS",
+    "math.CO"
+   ],
+   "primary": "cs.CG",
+   "comments": "12 pages, 5 figures",
+   "abstract": "For any dimension $d$, we show that the intersection graph of a set of balls and spheres in $\\mathbb{R}^d$ admits a $2/3$-balanced vertex separator of size $O(\\sqrt{d}m^{1/d}n^{1-2/d})$, and that such a separator can be found in expected linear time when the adjacency lists are given together with the geometric representation. The size of these separators is optimal up to a constant factor, even for non-constant $d$. This improves the dependence on $d$ in a very recent result of Fox and Tidor from exponential to $\\sqrt d$, and gives a single algorithm for balls, spheres, and mixtures of both.",
+   "abs": "https://arxiv.org/abs/2612.05392",
+   "pdf": "https://arxiv.org/pdf/2612.05392"
+  },
+  {
+   "id": "2612.06069",
+   "type": "new",
+   "title": "An area--dinv bijection for the $(q,t)$-Catalan polynomial",
+   "authors": [
+    "Jineon Baek",
+    "Byung-Hak Hwang",
+    "Joonhyun La",
+    "Hongseok Yang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "34 pages, 2 figures, 1 table",
+   "abstract": "We construct an explicit bijection on Dyck paths of semilength $n$ that exchanges the area and dinv statistics. This gives a bijective proof of the symmetry $C_n(q,t)=C_n(t,q)$ of the $(q,t)$-Catalan polynomial. The bijection is obtained by the Garsia--Milne involution principle from two sign-reversing involutions on the labelled terms of the Garsia--Haiman formula. Both follow a recursion in the size of the path, refined by the number of returns to the diagonal. More generally, the same construction gives a bijection exchanging the two statistics on Dyck paths with a set of marked valleys, called zero valleys. It also proves the Garsia--Haiman formula by sign-reversing involutions.",
+   "abs": "https://arxiv.org/abs/2612.06069",
+   "pdf": "https://arxiv.org/pdf/2612.06069"
+  },
+  {
+   "id": "2612.05732",
+   "type": "cross",
+   "title": "Crossing Numbers in the Annulus Revisited",
+   "authors": [
+    "Grzegorz Gutowski",
+    "Dominik Jilg",
+    "Ignaz Rutter",
+    "Alexander Wolff"
+   ],
+   "categories": [
+    "cs.CG",
+    "math.CO"
+   ],
+   "primary": "cs.CG",
+   "comments": "",
+   "abstract": "Given a drawing of a graph in the plane, one can count the number of crossings in different ways: the crossing number counts the total number of crossings, the pair crossing number counts the number of pairs of edges that cross, and the odd crossing number counts the number of pairs of edges that cross an odd number of times. For a graph, the corresponding numbers are defined to be the minima, over all drawings. Pelsmajer, Schaefer, and Štefankovič [GD 2005, DCG 2008] investigated the three crossing numbers in the annulus setting, where the vertices of a bipartite graph are placed on two concentric circles according to prescribed cyclic orders, and the edges are drawn in the annulus formed by the circles. In this setting, they constructed a family of instances whose crossing number exceeds their odd crossing number by an arbitrarily large additive amount. In the annulus setting they further showed that the crossing number can be computed in polynomial time (by solving a linear program) and conjectured that crossing number and pair crossing number are equal. We resolve this twenty-year-old conjecture in the affirmative: by a surprisingly simple averaging argument, we show that the two crossing numbers coincide in the annulus setting. Moreover, we show that computing the crossing number (and the pair crossing number) in the annulus setting can be reduced to computing a single minimum $s$--$t$ cut in a network. Next, we prove that computing the odd crossing number is weakly NP-hard in the weighted case. Finally, we discuss extensions from the annulus (which is homeomorphic to the sphere with two disjoint holes) to the sphere with three holes and propose the first polynomial-time algorithm for computing the crossing number in this setting, thereby settling a long-standing open problem by Schaefer [Electron. J. Combin., 2013].",
+   "abs": "https://arxiv.org/abs/2612.05732",
+   "pdf": "https://arxiv.org/pdf/2612.05732"
+  },
+  {
+   "id": "2612.04558",
+   "type": "cross",
+   "title": "Constant-Factor Hardness of Treewidth and Related Parameters",
+   "authors": [
+    "Édouard Bonnet"
+   ],
+   "categories": [
+    "cs.CC",
+    "cs.DM",
+    "cs.DS",
+    "math.CO"
+   ],
+   "primary": "cs.CC",
+   "comments": "12 pages, 3 figures",
+   "abstract": "We show that for every fixed $r>1$, it is NP-hard to distinguish cubic bipartite graphs with treedepth and cutwidth at most $k$ from those with treewidth greater than $rk$. With a single reduction, we thus rule out a polynomial-time approximation algorithm within any constant factor for treewidth, pathwidth, treedepth, cutwidth, clique-width, rank-width, mim-width, sim-width, Minimum Linear Arrangement and Minimum Bisection, under P $\\neq$ NP alone. The proof leverages OpenAI's hardness result for Uniform Sparsest Cut.",
+   "abs": "https://arxiv.org/abs/2612.04558",
+   "pdf": "https://arxiv.org/pdf/2612.04558"
+  },
+  {
+   "id": "2612.04427",
+   "type": "cross",
+   "title": "Deterministic Exact Matching in Subexponential Time",
+   "authors": [
+    "Dave Goel"
+   ],
+   "categories": [
+    "cs.DS",
+    "cs.DM",
+    "math.CO"
+   ],
+   "primary": "cs.DS",
+   "comments": "13 pages, 3 figures; Lean 4 formalization at this https URL",
+   "abstract": "In 1982 Papadimitriou and Yannakakis posed the Exact Matching problem: given a graph with red and blue edges and an integer $k$, decide whether it has a perfect matching with exactly $k$ red edges. Mulmuley, Vazirani, and Vazirani (1987) placed Exact Matching in $\\mathrm{RNC} \\subseteq \\mathrm{RP}$, yet on general $n$-vertex graphs no deterministic $2^{o(n)}$-time algorithm was known before the November 2026 permanent lower bounds. On such graphs ($n \\ge 2$) we give a deterministic algorithm running in time $2^{2^{K'(\\log_2 n)^{3/4}}} = 2^{n^{o(1)}}$ ($K'>0$) for Exact Matching (with witness recovery), and likewise (with $K'$ depending on $C$) for prescribed total weight with edge weights in $[-n^C, n^C]$ or prescribed label sum in any finite abelian group of order at most $n^C$ ($C>0$). For low-degree integer polynomial identity testing (PIT) on arithmetic circuits over $\\mathbb{Z}$ of encoding length at most $s \\ge 2$ computing polynomials of total degree and coefficient bit-length at most $s$, the same method runs in deterministic time $2^{2^{K(\\log_2 s)^{3/4}}} = 2^{s^{o(1)}}$ ($K>0$). These bounds are based on the November 2026 permanent lower bound of Anthropic (formalized in Lean 4), or independently OpenAI; OpenAI's stronger bound sharpens the Exact Matching time to $2^{2^{O((\\log_2 n)^{1/2}\\log_2\\log_2(n+2))}}$. Whereas Kabanets and Impagliazzo (2004) with division-free Pfaffians give deterministic time $2^{n^\\varepsilon}$ per fixed $\\varepsilon>0$ from any superpolynomial permanent lower bound, our quantitative tradeoff and integral group-ring Pfaffian circuit sharpen this uniformly to $2^{n^{o(1)}}$ and extend it to arbitrary polynomial-order finite abelian groups. Taking the cited permanent lower bounds as input, Lean verifies test correctness, the matching reductions, witness recovery and the evaluation count; the running-time bounds are outside this verification.",
+   "abs": "https://arxiv.org/abs/2612.04427",
+   "pdf": "https://arxiv.org/pdf/2612.04427"
+  },
+  {
+   "id": "2612.06271",
+   "type": "cross",
+   "title": "Regularity of intermediate ideals between powers of edge ideals",
+   "authors": [
+    "L. A. Dupont García",
+    "J. Martínez-Bernal"
+   ],
+   "categories": [
+    "math.AC",
+    "math.CO"
+   ],
+   "primary": "math.AC",
+   "comments": "20 pages, 1 figure, 1 table",
+   "abstract": "Minh and Vu conjectured that adjoining minimal generators of the symbolic power $I^{(q)}$ to the power $I^q$ of an edge ideal $I$ does not change the Castelnuovo--Mumford regularity. We disprove this conjecture: the regularity can increase by an unbounded amount, even on a fixed graph with six vertices, the fewest possible. The examples come from a transfer formula: on a family of graphs for which $I^q$, $\\overline{I^q}$ and $I^{(q)}$ all have regularity $2q$, it expresses the regularity of an intermediate ideal through that of an arbitrary equigenerated monomial ideal in the leaf variables. This yields a counterexample with $q=5$ on eight vertices, and one that fails only in characteristic two. For a second family of graphs we compute the regularity of every ideal obtained by adjoining minimal generators of $\\overline{I^q}$ to $I^q$, which shows that the range $q\\le4$ in the rigidity theorem of Minh and Vu for integral closures is sharp. In contrast, we prove rigidity for disjoint unions of cliques.",
+   "abs": "https://arxiv.org/abs/2612.06271",
+   "pdf": "https://arxiv.org/pdf/2612.06271"
+  },
+  {
+   "id": "2612.05310",
+   "type": "new",
+   "title": "The Takagi Function and the Maximum Span of Interval Edge-Colorings",
+   "authors": [
+    "Yu-Chia Lin"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.DM",
+    "cs.DS",
+    "math.CA"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $T$ denote the Takagi function and set $D(n) = \\lceil nT(1/n)\\rceil$. We prove that every interval-colorable simple graph $G$ on $n \\geq 2$ vertices with at least one edge has maximum span $W(G) \\leq W^*(n) := 2n-2-D(n)$, improving the classical bound $2n-4$ by an unbounded logarithmic term. At every even order $n$, equality is attained by $K_n$, resolving the complete-graph problem posed in 1990; at $n=2^q$, the maximum span is $2n-2-q$ and $K_n$ is the unique extremizer, with forced color multiplicities along the event path. At odd orders, the $n$-vertex maximum $M(n)$ satisfies $W^*(n)-1 \\leq M(n) \\leq W^*(n)$, and both values occur: $M(n)=W^*(n)$ for $n=2^j+1$ and $n=3\\cdot 2^j+1$ ($j \\geq 1$), while $M(11)=15=W^*(11)-1$. Our constructive proof packs regular prefix subdigraphs into a strict half-digraph via a two-pass vertex scan, yielding deterministic output-optimal $O(n^2)$-time constructions both for $K_n$ at even orders and for constant-zero-diagonal Latin squares attaining the maximum number $n-1-D(n)$ of nonzero symbols preserving a nonempty proper initial segment at every order $n \\geq 1$. Finally, a periodic Takagi refinement determines the exact $K_{r+1}$-free maximum $(2-2/r)n-D(r)$ whenever $r \\geq 2$, $n$ is even, and $r \\mid 2n$, as well as the exact span $2(r-1)a-D(r)$ of every interval-colorable balanced complete $r$-partite graph $K_{a,\\ldots,a}$.",
+   "abs": "https://arxiv.org/abs/2612.05310",
+   "pdf": "https://arxiv.org/pdf/2612.05310"
+  },
+  {
+   "id": "2612.05519",
+   "type": "new",
+   "title": "Sums of several linear transformations",
+   "authors": [
+    "Xiao-Hui Yan"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $\\mathcal L_1,\\ldots,\\mathcal L_k$ be irreducible and coprime linear transformations from $\\mathbb Z^d$ to $\\mathbb Z^d$. We prove that, for every finite nonempty set $A\\subseteq\\mathbb Z^d$, \\[ |\\mathcal L_1A+\\cdots+\\mathcal L_kA| \\ge \\left(\\sum_{i=1}^k|\\det\\mathcal L_i|^{1/d}\\right)^d|A| -O\\bigl(|A|^{1-1/d}\\bigr), \\] where the implied constant depends only on the transformations. This confirms the conjecture of Conlon and Lim on the error term for sums of several linear transformations. The exponent $1-1/d$ is best possible in general.",
+   "abs": "https://arxiv.org/abs/2612.05519",
+   "pdf": "https://arxiv.org/pdf/2612.05519"
+  },
+  {
+   "id": "2612.06264",
+   "type": "new",
+   "title": "Lexicographic amplification for directed hypergraphs",
+   "authors": [
+    "Sepehr Hajebi"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "An $r$-digraph consists of finitely many vertices and arcs, where each arc is an ordered $r$-tuple of pairwise distinct vertices. We prove an amplification theorem for $r$-digraphs, asserting (roughly) that for every integer $r\\geq 3$, there are arbitrarily large $r$-digraphs with subpolynomial independence number that agree with lexicographic powers of a single arc on every small subdigraph (whereas each such power as a whole has polynomial-size independent sets -- hence the \"amplification\"). This innocent-looking theorem, applied as a black box, resolves a number of open problems concerning polynomial growth of variants of Ramsey numbers; namely, it yields: (1) A proof of a conjecture due to Conlon, Fox, Gunby, He, Mubayi, Suk, Verstraëte, and Yu that characterizes, for each $r\\geq 3$, the $r$-uniform hypergraphs $H$ for which the off-diagonal Ramsey number $R(H,n)$ is polynomial in $n$, and in fact a proof of a stronger conjecture due to He and Nie that characterizes polynomial growth of hypergraph Erdős-Rogers functions for all uniformities $r\\geq 3$; (2) A disproof of the multicolor Erdős-Hajnal conjecture for every number of colors at least three, along with a characterization of all true instances for every number of colors at least four; and (3) A disproof of the directed Erdős-Hajnal conjecture due to Harutyunyan, McDiarmid, and Puig i Surroca (already for the cyclic triangle), and of a stronger conjecture due to Harutyunyan, Le, Newman, and Thomassé, that the dichromatic number of digraphs with no cyclic triangle is polynomially bounded by their independence number.",
+   "abs": "https://arxiv.org/abs/2612.06264",
+   "pdf": "https://arxiv.org/pdf/2612.06264"
+  },
+  {
+   "id": "2612.05174",
+   "type": "new",
+   "title": "Ehrhart-equivalent lattice polytopes are $\\mathrm{GL}_d(\\mathbb{Z})$-equidecomposable",
+   "authors": [
+    "Feihu Liu",
+    "Jinlong Tang",
+    "Sihao Tao"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $P,Q\\subset \\mathbb{R}^d$ be lattice polytopes with $d\\geq1$. We prove that $P$ and $Q$ are Ehrhart equivalent if and only if they are $\\mathrm{GL}_d(\\mathbb{Z})$-equidecomposable. That is, $P$ and $Q$ have the same Ehrhart polynomial if and only if they admit finite partitions into relatively open rational simplices such that corresponding pieces are affinely unimodularly equivalent. This resolves a well-known open problem raised by Haase and McAllister and subsequently reformulated by Erbe, Haase, and Santos.",
+   "abs": "https://arxiv.org/abs/2612.05174",
+   "pdf": "https://arxiv.org/pdf/2612.05174"
+  },
+  {
+   "id": "2612.05761",
+   "type": "new",
+   "title": "Sharp quadratic and cubic Turan thresholds for regular partitions",
+   "authors": [
+    "Qi-Yang Zheng"
+   ],
+   "categories": [
+    "math.CO",
+    "math.NT"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We determine the sharp log-concavity threshold for $k$-regular partitions for every $k\\ge10$, and the sharp third-order Turán threshold for every $k\\ge6$. Together with earlier work this gives both thresholds for every $k\\ge2$. They agree permanently with the ordinary partition thresholds $26$ and $95$ starting at $k=30$ and $k=56$, respectively. At the same two cutoffs the entire sets of failures agree as well. This proves the conjecture of Heim and Neuhauser. The same method gives qualitative stabilization in every fixed degree, as suggested by Craig and Pun. A single saddle-point estimate gives three distinct negative zeros for the cubic Jensen polynomial uniformly in $k$. Rolle's theorem gives strict log-concavity on the same range.",
+   "abs": "https://arxiv.org/abs/2612.05761",
+   "pdf": "https://arxiv.org/pdf/2612.05761"
+  },
+  {
+   "id": "2612.05315",
+   "type": "new",
+   "title": "A proof of the Ota-Sanka conjecture on Hamilton cycles",
+   "authors": [
+    "Ao Fan",
+    "Ruifang Liu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "17 pages, 0 figures",
+   "abstract": "For $2K_2$-free graphs of order at least three, Broersma, Patel and Pyatkin [J. Graph Theory, 2014] proved that $25$-toughness guarantees a Hamilton cycle. Shan [J. Graph Theory, 2020] lowered the toughness bound to $3$. Ota and Sanka [J. Graph Theory, 2022] further reduced the toughness bound from $3$ to $2.$ For each integer $\\ell\\ge1$, Chvátal constructed a split graph $G_\\ell$ with toughness $\\frac{3\\ell}{2\\ell+1}$ and no Hamilton cycle, implying that the toughness bound is at least $3/2.$ Therefore, Ota and Sanka [J. Graph Theory, 2022] conjectured that every $3/2$-tough $2K_2$-free graph of order at least three has a Hamilton cycle. In this paper, we completely confirm the Ota-Sanka conjecture.",
+   "abs": "https://arxiv.org/abs/2612.05315",
+   "pdf": "https://arxiv.org/pdf/2612.05315"
+  },
+  {
+   "id": "2612.04745",
+   "type": "new",
+   "title": "A cubic counterexample to the minimum-diameter conjecture for the Wiener index of regular graphs",
+   "authors": [
+    "Mark Vladimir Prizmic"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "11 pages. SAT encodings, logs, code and all graphs are included as ancillary files and at this https URL",
+   "abstract": "Knor, Škrekovski and Tepeh conjectured in 2016 that, among all $r$-regular graphs on $n$ vertices, the minimum Wiener index is attained by a graph of minimum possible diameter. We show that the conjecture is false for cubic graphs on 36 vertices. Cubic graphs on 36 vertices have diameter at least 4, and diameter 4 occurs. We prove that the minimum Wiener index of cubic graphs on 36 vertices is exactly 1928 and is attained only by graphs of diameter at least 5; every cubic graph on 36 vertices of diameter 4 has Wiener index at least 1929. An explicit cubic graph of girth 7 and diameter 5 attains 1928. The proof combines a Moore-type counting argument, which reduces the question to the existence of certain cubic graphs of girth at least 7, with a symmetry-reduced satisfiability computation that splits into 169 cases and was carried out with two independently written encodings. We also show that cubic graphs of girth at least 7 and diameter 4 exist on exactly 24, 26, 28, 30, 32, 34 and 38 vertices. As consequences we determine the minimum Wiener index of cubic graphs on 28 to 38 vertices and of quartic graphs on 19 to 41 vertices, extending OEIS A395986 and A395988, and we verify a related conjecture of the same authors on chemical graphs for all orders $5\\le n\\le 41$.",
+   "abs": "https://arxiv.org/abs/2612.04745",
+   "pdf": "https://arxiv.org/pdf/2612.04745"
+  },
+  {
+   "id": "2612.04889",
+   "type": "cross",
+   "title": "Sharp Asymptotics for an Extremal Problem of Erdős on Lagrange Interpolation",
+   "authors": [
+    "Karam Gill",
+    "Bryan Bu",
+    "Hyunjun Yi"
+   ],
+   "categories": [
+    "math.CA",
+    "math.CO"
+   ],
+   "primary": "math.CA",
+   "comments": "168 pages. Ancillary files contain the programs that reproduce the numerical claims",
+   "abstract": "For nodes $-1\\le x_1<\\dots<x_n\\le 1$ let $\\ell_1,\\dots,\\ell_n$ be the fundamental polynomials of Lagrange interpolation and $I=\\int_{-1}^1\\sum_k\\ell_k^2\\,dx$. Erdős, Szabados, Varma and Vértesi proved $2-O((\\log n)^2/n)\\le\\min I\\le 2-2/(2n-1)$ and asked whether $\\min I=2-(1+o(1))/n$ (Erdős Problem #1131). We show that the answer is negative and determine the second term: $\\min I=2-(c_*+o(1))/n$ with $c_*=\\Gamma(1/4)^4/(16\\pi^2)=1.0942\\ldots$, the constant that Brutman and Toledano obtained by numerical extrapolation. Moreover $\\min I>2-5/n$ for every $n\\ge3$. The upper bound comes from the Gauss-Lobatto nodes of the weight $(1-x^2)^{1/4}$. More generally, the Gauss and Gauss-Lobatto nodes of every generalized Jacobi weight $w$ with a $C^2$ factor satisfy $I=2-\\Lambda[w]/n+o(1/n)$ for an explicit functional $\\Lambda$ whose maximum $c_*$ is attained only at $w=(1-x^2)^{1/4}$. For the lower bound we express the deficit of an arbitrary node system through its Prüfer phases and a comparison with Gauss-Jacobi nodes, and pass to the limit in exact identities for the Legendre coefficients of the polynomials whose squared norms make up the deficit. The reversed node polynomials converge to an outer function, which selects a lift of the limit phase, and an exact formula for the resulting quadratic functional gives $\\limsup n(2-I)\\le c_*-D\\le c_*$, where $D\\ge0$ is an explicit double integral that vanishes only for the extremal phase. Hence the phases of all asymptotic minimizers converge to those of the nodes of $(1-x^2)^{1/4}$.",
+   "abs": "https://arxiv.org/abs/2612.04889",
+   "pdf": "https://arxiv.org/pdf/2612.04889"
+  },
+  {
+   "id": "2612.05794",
+   "type": "new",
+   "title": "Packing sufficiently large graphs with one bounded maximum degree",
+   "authors": [
+    "Jifu Lin",
+    "Heng Yang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "25 pages",
+   "abstract": "Two graphs of the same order pack if one can relabel their vertices so that their edge sets are disjoint. For each fixed positive integer $k$, we prove that two graphs $G_1,G_2$ of sufficiently large order $n$ pack whenever $\\Delta(G_1)\\le k$ and $(\\Delta(G_1)+1)(\\Delta(G_2)+1)\\le n+1$. The bound $n+1$ is best possible even when $G_1$ is a perfect matching.",
+   "abs": "https://arxiv.org/abs/2612.05794",
+   "pdf": "https://arxiv.org/pdf/2612.05794"
+  },
+  {
+   "id": "2612.05259",
+   "type": "new",
+   "title": "Three new families of distance-regular graphs with unbounded diameter",
+   "authors": [
+    "Zhi Qiao",
+    "Zheng-Jiang Xia",
+    "Hong-Jun Ge",
+    "Jack H. Koolen"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "14 pages",
+   "abstract": "For each even prime power $q$, we construct three new families of non-vertex-transitive distance-regular graphs with unbounded diameter, which have the same intersection arrays as the dual polar graphs $D_n(q)$, half dual polar graphs $D_{n,n}(q)$, and alternating forms graphs $Alt_n(q)$, respectively. We also determine their two vertex orbits.",
+   "abs": "https://arxiv.org/abs/2612.05259",
+   "pdf": "https://arxiv.org/pdf/2612.05259"
+  },
+  {
+   "id": "2612.04536",
+   "type": "cross",
+   "title": "From Fractional 3-Edge-Connectivity to 2-Edge-Connectivity",
+   "authors": [
+    "Cheng-Hao Fu",
+    "Nathan Klein",
+    "Zhuan Khye Koh"
+   ],
+   "categories": [
+    "cs.DS",
+    "math.CO"
+   ],
+   "primary": "cs.DS",
+   "comments": "",
+   "abstract": "We give an algorithm that produces a 2-edge-connected graph of cost no greater than the cheapest fractionally 3-edge-connected graph. As a byproduct of our result, we show that every fractionally 3-edge-connected graph is a convex combination of 2-edge-connected graphs. This proves the first non-trivial case of the conjecture that every fractionally $k$-edge-connected graph is a convex combination of integral $(k-1)$-edge-connected graphs.",
+   "abs": "https://arxiv.org/abs/2612.04536",
+   "pdf": "https://arxiv.org/pdf/2612.04536"
+  },
+  {
+   "id": "2612.04627",
+   "type": "cross",
+   "title": "Symbolic powers of binomial edge ideals via $d$-sequences",
+   "authors": [
+    "Marie Amalore Nambi",
+    "S Selvaraja"
+   ],
+   "categories": [
+    "math.AC",
+    "math.CO"
+   ],
+   "primary": "math.AC",
+   "comments": "34 Pages. Comments are welcome",
+   "abstract": "Let $J_G$ be the binomial edge ideal of a finite simple graph $G$. We study the question of when the symbolic powers of $J_G$ coincide with its ordinary powers and, more generally, the containment problem $J_G^{(s)}\\subseteq J_G^r$. Our first tool is a general description of the associated primes of the powers of an ideal generated by a $d$-sequence in terms of finitely many explicit colon ideals. For almost complete intersections in Cohen--Macaulay rings we determine the asymptotic set of associated primes and show that, in the Gorenstein case, it is already attained by the second power. To apply this to binomial edge ideals we classify all graphs whose edge binomials form a $d$-sequence in some order, answering a question of Amalore Nambi and Kumar: besides the known trees and unicyclic graphs, exactly one family of bicyclic graphs occurs, and $J_G$ is of linear type for all of them. We then prove that symbolic and ordinary powers of $J_G$ agree, with constant depth, for all $d$-sequence forests and cycles of length at least four. For graphs that become a disjoint union of paths after deleting one edge, we establish equality of these powers and a lower bound for their depth. These results settle a conjecture of Jayanthan, Kumar and Sarkar. Finally we show that, locally at suitable primes, a binomial edge ideal is the sum of a complete intersection and a monomial edge ideal. This transfers the theory of symbolic powers of edge ideals to binomial edge ideals: it yields lower bounds for the resurgence of $J_G$ and shows that the whisker graph of an odd cycle of length $2k+1\\ge5$ is net-free but has $J_G^{(s)}\\ne J_G^s$ for all $s\\ge k+1$, which answers a question of Ene, Rinaldo and Terai in the negative. For the whisker graph of the $5$-cycle one has $J_G^{(2)}=J_G^2$ but $J_G^{(3)}\\ne J_G^3$, so the equality of the second powers does not propagate to higher powers in general.",
+   "abs": "https://arxiv.org/abs/2612.04627",
+   "pdf": "https://arxiv.org/pdf/2612.04627"
+  },
+  {
+   "id": "2612.04436",
+   "type": "new",
+   "title": "A proof of the Dasgupta--Károlyi--Serra--Szegedy conjecture",
+   "authors": [
+    "Yueyang Hao",
+    "Bo Ning"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "In 2001, Dasgupta, Károlyi, Serra and Szegedy conjectured that if $Z$ is a nontrivial finite abelian group and $1 \\le k < p(Z)$, where $p(Z)$ is the least prime divisor of $|Z|$, then for any $k$ distinct elements $a_1,\\ldots,a_k$ of $Z$ and any sequence $b_1,\\ldots,b_k$ in $Z$, there is a permutation $\\sigma$ of $\\{1,\\ldots,k\\}$ such that the sums $a_i+b_{\\sigma(i)}$ are pairwise distinct. This conjecture extends Alon's theorem (2000) and strengthens Snevily's conjecture (1999) in the range $k<p(Z)$. We prove this conjecture.",
+   "abs": "https://arxiv.org/abs/2612.04436",
+   "pdf": "https://arxiv.org/pdf/2612.04436"
+  },
+  {
+   "id": "2612.05747",
+   "type": "new",
+   "title": "A Counterexample to the Unimodality of the Shifted Vertex-Nullity Interlace Polynomial",
+   "authors": [
+    "Qingying Deng",
+    "Chaoyang Zhang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "6 pages",
+   "abstract": "Let $q_G(x)$ be the vertex-nullity interlace polynomial of a graph $G$. We disprove Arratia, Bollobás and Sorkin's conjecture that $xq_G(1+x)$ has a unimodal coefficient sequence. We give an explicit connected graph on $2976$ vertices and show, by a separate probabilistic argument, that a connected counterexample exists on $84$ vertices. In each case the coefficient of $x^4$ in $q_G(1+x)$ is smaller than both adjacent coefficients. The numerical inequalities in the proofs are verified by integer arithmetic.",
+   "abs": "https://arxiv.org/abs/2612.05747",
+   "pdf": "https://arxiv.org/pdf/2612.05747"
+  },
+  {
+   "id": "2612.04894",
+   "type": "new",
+   "title": "A new upper bound for diagonal Ramsey numbers $R(n, n)$",
+   "authors": [
+    "Guantao Chen",
+    "Qiong Fan",
+    "Chunxiang Wang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "30pages",
+   "abstract": "We give a computer-assisted proof that the diagonal Ramsey number \\(R(n,n)\\) is at most \\(3.4451^n\\) for all sufficiently large \\(n\\), improving the bound \\(R(n,n)\\le 3.4986238^n\\) of Zhao, Booth-Clibborn, and Schwahn. Earlier, Conlon and Sah obtained subexponential improvements to the classical bound of Erdős and Szekeres, while Campos, Griffiths, Morris, and Sahasrabudhe were the first to reduce the exponential base below \\(4\\). More recently, Gupta, Ndiaye, Norin, and Wei established the bound \\( R(n,n)\\le (3.7992\\ldots)^{n+o(n)}. \\) Our proof combines a structural density argument with a semi-random construction. Consider a red--blue coloring of \\(K_N\\), where \\(N=\\lceil 3.4451^n\\rceil\\), and assume that at least half of its edges are red. We find disjoint sets \\(X,Y\\subseteq V(K_N)\\) with \\(|X|\\ge\\gamma N\\) and \\(|Y|\\ge N/3\\) for some constant \\(\\gamma>0\\), such that every vertex of \\(X\\) has at least \\(d|Y|\\) red neighbors in \\(Y\\) for a constant \\(d\\) just below \\(1/2\\). Keeping \\(Y\\) fixed, we build a blue clique in \\(X\\) by choosing a vertex at each step and retaining its blue neighbors in the current set. We then exploit this high red density between \\(X\\) and \\(Y\\) through a semi-random process. Unless a red \\(K_n\\) is produced, the process forces a blue \\(K_n\\) entirely within \\(X\\) or entirely within \\(Y\\), yielding the desired contradiction.",
+   "abs": "https://arxiv.org/abs/2612.04894",
+   "pdf": "https://arxiv.org/pdf/2612.04894"
+  },
+  {
+   "id": "2612.05586",
+   "type": "new",
+   "title": "The structure of Gem-induced-minor-free graphs",
+   "authors": [
+    "Clément Dallard",
+    "Cindy Schnyder"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.DM"
+   ],
+   "primary": "math.CO",
+   "comments": "An extended abstract of this paper appears in the proceedings of ISAAC 2026",
+   "abstract": "The Gem is the graph obtained from an induced path on four vertices by adding a vertex adjacent to all vertices of the path. We study graphs excluding the Gem as an induced minor. This class is a natural boundary case in the theory of induced minors: it appears in the known classifications for well-quasi-ordering, bounded clique-width, and the complexity of Graph Isomorphism on $H$-induced-minor-free graphs. We give a complete structural characterization of this class. Our characterization reduces the general case to the blocks of the graph and shows that every $2$-connected, Gem-induced-minor-free graph is a cograph, is isomorphic to the $6$-vertex prism, or admits a $2$-separator whose components are either cograph components complete to the separator or path-like components. In particular, every $3$-connected, Gem-induced-minor-free graph other than the Prism is a cograph. As an algorithmic consequence, we obtain a practical linear-time recognition algorithm for Gem-induced-minor-free graphs. Finally, we prove that Gem-induced-minor-free graphs have clique-width at most $5$ and that this bound is tight.",
+   "abs": "https://arxiv.org/abs/2612.05586",
+   "pdf": "https://arxiv.org/pdf/2612.05586"
+  },
+  {
+   "id": "2612.05473",
+   "type": "new",
+   "title": "Exchange distance of basis sequences in split matroids",
+   "authors": [
+    "Yuhang Bai",
+    "Shenggui Zhang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "White~[\\textit{Linear Algebra Appl. 31 (1980) 81--91}] conjectured that any two basis sequences of a matroid with the same length and multiset union can be transformed into each other by symmetric exchanges. In this work, we verify White's conjecture for split matroids, extending the basis pair case established by Bérczi and Schwarcz~[\\textit{SIAM J. Discrete Math. 38(1) (2024) 132--147}] and the paving matroid case established by Yu and Yuen~[\\textit{ arXiv:2510.04163 (2025)}]. More precisely, we prove that any two such basis sequences of length $k\\geq2$ in a rank-$r$ split matroid can be transformed into each other by at most $r+3(k-2)(r+1)$ symmetric exchanges. Moreover, an exchange sequence satisfying such a bound can be constructed in polynomial time.",
+   "abs": "https://arxiv.org/abs/2612.05473",
+   "pdf": "https://arxiv.org/pdf/2612.05473"
+  },
+  {
+   "id": "2612.04413",
+   "type": "new",
+   "title": "Clique-free partitions of square-free and diamond-free graphs",
+   "authors": [
+    "Kamal Santra"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.DM"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "How many parts are needed to partition a graph into induced subgraphs with no $r$-clique? We answer this question up to a linear bound for square- and diamond-free graphs with finitely many additional forbidden induced subgraphs. Such a bound exists exactly when one of the forbidden graphs is a block graph of clique number at most $r$. Chaniotis established the necessary condition. We prove sufficiency for lists by embedding a prescribed block graph or finding a vertex that can be colored last. If each vertex of the forbidden block graph belongs to at most two blocks, the list bound exceeds $\\lceil\\omega/(r-1)\\rceil$ by at most a constant. For $r\\ge3$, forbidding an induced chain of four $r$-cliques gives equality. We also allow diamonds by excluding a fixed book and a fixed induced $K_{2,t}$. When the book has at least three pages and $t\\ge3$, a forbidden block graph gives a linear list bound precisely when its complement is a forest. Finally, we show that the Pollyanna question of Chudnovsky et al. for square- and diamond-free graphs reduces to prime graphs of radius two and vertex-connectivity at least $c\\sqrt{|V(G)|}$ for any fixed $0<c<1/\\sqrt{2}$.",
+   "abs": "https://arxiv.org/abs/2612.04413",
+   "pdf": "https://arxiv.org/pdf/2612.04413"
+  },
+  {
+   "id": "2612.04784",
+   "type": "new",
+   "title": "Iterated Treewidth",
+   "authors": [
+    "Freddie Illingworth",
+    "Nikolai Karol",
+    "Chun-Hung Liu",
+    "Piotr Micek",
+    "Bojan Mohar",
+    "Sergey Norin",
+    "Raphael Steiner",
+    "David R. Wood"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.DM"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We introduce and study a recursive variant of treewidth called `iterated treewidth'. A graph has iterated treewidth at most $k$ if it is a complete graph on at most $k$ vertices, or has a tree-decomposition in which every bag induces a subgraph of iterated treewidth at most $k-1$. In a variant in which complete graphs have value $0$, the graphs of value at most $1$ are exactly the chordal graphs, so iterated treewidth measures how far a graph is from being chordal. We also consider iterated pathwidth, and iterated parameters based on layerings and BFS layerings. We bound these parameters for many graph classes, including graphs with given chromatic number, graphs with given maximum degree, graphs with given treewidth, graphs excluding a minor, and random graphs. We also determine, for most pairs of these parameters, whether they are tied or separated.",
+   "abs": "https://arxiv.org/abs/2612.04784",
+   "pdf": "https://arxiv.org/pdf/2612.04784"
+  },
+  {
+   "id": "2612.05091",
+   "type": "cross",
+   "title": "Resolution Proofs of Hamiltonian-type Problems in Expanders",
+   "authors": [
+    "Alexander Shekhovtsov",
+    "Dmitry Sokolov",
+    "Georgii Zakharov"
+   ],
+   "categories": [
+    "cs.CC",
+    "math.CO"
+   ],
+   "primary": "cs.CC",
+   "comments": "",
+   "abstract": "We prove that resolution requires size $2^{n / \\operatorname{polylog}(n)}$ to refute both the existence of a cycle of length $n + 1$ in expander graphs with $n$ vertices and the existence of a cycle of even length $n$ in unbalanced bipartite expander graphs with $n$ vertices. Our technique for proving this lower bound requires a new tool for graph embeddings. We generalise the Friedman--Pippenger embedding technique with rollbacks from recent paper of Draganić, Krivelevich, and Nenadov (Trans. Amer. Math. Soc., 2022) (based on results of Friedman and Pippenger (Combinatorica, 1987), and Aggarwal et al. (J. ACM, 1996)) and we equip it with additional operation: add any specified vertex to the image of the embedding.",
+   "abs": "https://arxiv.org/abs/2612.05091",
+   "pdf": "https://arxiv.org/pdf/2612.05091"
+  },
+  {
+   "id": "2612.05941",
+   "type": "cross",
+   "title": "Proving the Spielman-Teng bound for Rademacher matrices",
+   "authors": [
+    "Shuyang Gong"
+   ],
+   "categories": [
+    "math.PR",
+    "math.CO"
+   ],
+   "primary": "math.PR",
+   "comments": "",
+   "abstract": "Let $\\sB$ be an $n\\times n$ matrix whose entries are independent and uniformly distributed on $\\{-1,1\\}$, and let $\\smin(\\sB)$ be its least singular value. We prove that $\\Prob(\\sqrt n\\,\\smin(\\sB)\\le x)\\le x+e^{-cn}$ for all $n\\ge1$ and $x\\ge0$, where $c>0$ is an absolute constant. This is the bound conjectured by Spielman and Teng.",
+   "abs": "https://arxiv.org/abs/2612.05941",
+   "pdf": "https://arxiv.org/pdf/2612.05941"
+  },
+  {
+   "id": "2612.06173",
+   "type": "new",
+   "title": "Asymptotically Tight Bound for Traceability Codes of General Strength",
+   "authors": [
+    "Hong-Bin Chen"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "A $t$-traceability code identifies a member of any coalition of at most $t$ users by comparing its codewords with a descendant of the coalition. Blackburn, Etzion and Ng asked whether a $q$-ary code of this kind, of fixed length $n$, has size $O_{n,t}(q^{\\lceil n/t^2\\rceil})$. We prove this bound for every $n$ and $t$ by applying the Erdős--Rado sunflower bound.",
+   "abs": "https://arxiv.org/abs/2612.06173",
+   "pdf": "https://arxiv.org/pdf/2612.06173"
+  }
+ ],
+ "surveys": [],
+ "listed_new": 43,
+ "listed_cross": 26
+}
