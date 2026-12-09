@@ -1,0 +1,575 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T09:44:43Z",
+ "status": "final",
+ "source": "https://arxiv.org/list/math.CO/new",
+ "screened": 156,
+ "screened_new": 116,
+ "screened_cross": 40,
+ "scored": 156,
+ "shown": 30,
+ "order": "random",
+ "papers": [
+  {
+   "id": "2612.10042",
+   "type": "new",
+   "title": "2-quasi-bisections of subcubic graphs",
+   "authors": [
+    "Rong-Xia Hao",
+    "Yilun Luo",
+    "Edita Máčajová"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "A $2$-quasi-bisection of a graph is a vertex $2$-colouring in which the colour classes differ in size by at most two and every monochromatic component has at most two vertices. We prove that every subcubic graph admits a $2$-quasi-bisection, thereby establishing a conjecture of Ban and Linial for cubic graphs.",
+   "abs": "https://arxiv.org/abs/2612.10042",
+   "pdf": "https://arxiv.org/pdf/2612.10042"
+  },
+  {
+   "id": "2612.11595",
+   "type": "new",
+   "title": "Universality in random graphs via containers",
+   "authors": [
+    "Marcelo Campos",
+    "Patrick Morris",
+    "Robert Morris",
+    "Oliver Riordan"
+   ],
+   "categories": [
+    "math.CO",
+    "math.PR"
+   ],
+   "primary": "math.CO",
+   "comments": "39 pages",
+   "abstract": "In this paper we prove universality in $G(n,p)$ for spanning bounded-degree graphs down to the $2$-density threshold. In particular, it follows from our main result that, for every fixed $\\Delta \\geq 2$ and $\\varepsilon > 0$, if $$p \\geq n^{-2/(\\Delta+2)+\\varepsilon},$$ then with high probability $G(n,p)$ contains every graph with $n$ vertices and $\\Delta(H) \\leq \\Delta$.",
+   "abs": "https://arxiv.org/abs/2612.11595",
+   "pdf": "https://arxiv.org/pdf/2612.11595"
+  },
+  {
+   "id": "2612.08871",
+   "type": "new",
+   "title": "Maximum diversity of intersecting families",
+   "authors": [
+    "Leilei Zhang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "15 pages. Comments are welcome",
+   "abstract": "A family $F$ of $k$-subsets of $[n]$ is intersecting if any two of its members have a nonempty intersection. Its diversity, $\\gamma(F)$, is the minimum number of members that must be deleted so that all remaining members contain a common point. Katona asked how large the diversity of an intersecting family can be. Lemons and Palmer proved that $\\gamma(F)\\le\\binom{n-3}{k-2}$ whenever $n\\ge6k^3$. The sufficient condition was subsequently improved to $n\\ge6k^2$ by Frankl, to $n>Ck$ by Kupavskii, to $n>72k$ by Frankl, and then to $n>36k$ and $n>10k$ by Frankl and Wang. These results raise a natural question about the optimal threshold for $n$. Frankl conjectured that the same bound holds whenever $n>3k$. Huang gave counterexamples. Later, Frankl and Wang conjectured that $n>4k$ suffices. For $n\\ge6000$, we prove their conjecture and show that the same bound holds at $n=4k$. We also characterize all families attaining equality.",
+   "abs": "https://arxiv.org/abs/2612.08871",
+   "pdf": "https://arxiv.org/pdf/2612.08871"
+  },
+  {
+   "id": "2612.10756",
+   "type": "new",
+   "title": "Chow rings and Hodge theory of Bruhat intervals",
+   "authors": [
+    "Yibo Gao",
+    "Tao Gui",
+    "Shixuan Zeng",
+    "Shanwei Zhang"
+   ],
+   "categories": [
+    "math.CO",
+    "math.AG",
+    "math.RT"
+   ],
+   "primary": "math.CO",
+   "comments": "33 pages",
+   "abstract": "We compute an explicit presentation for the equivariant cohomology of the Chow quotient of a closed Richardson variety by the principal one-parameter subgroup. The divisor generators are indexed by the elements of the corresponding open Bruhat interval. We then introduce the equivariant Chow ring of a Bruhat interval in an arbitrary Coxeter system and prove that it is Cohen--Macaulay by constructing a homogeneous basis indexed by paths in the Bruhat graph. The Hilbert series of its Artinian reduction, which we call the Chow ring of a Bruhat interval, is the Coxeter Chow polynomial introduced by Ferroni, Matherne, and Vecchi. As a byproduct, we deduce the combinatorial invariance of the Coxeter Chow polynomials of Bruhat intervals, or equivalently, the combinatorial invariance of the Kazhdan--Lusztig polynomials. Furthermore, we prove that the Chow ring of a Bruhat interval in an arbitrary Coxeter system satisfies Poincaré duality, the hard Lefschetz theorem, and the Hodge--Riemann relations.",
+   "abs": "https://arxiv.org/abs/2612.10756",
+   "pdf": "https://arxiv.org/pdf/2612.10756"
+  },
+  {
+   "id": "2612.10346",
+   "type": "new",
+   "title": "The Bollobás-Eldridge-Catlin conjecture holds asymptotically",
+   "authors": [
+    "Jaehoon Kim",
+    "Hong Liu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "58 pages",
+   "abstract": "We prove that for every $\\varepsilon>0$ and all sufficiently large $n$, two graphs $H$ and $F$ on $n$ vertices pack whenever $(\\Delta(H)+1)(\\Delta(F)+1)\\leq(1-\\varepsilon)n$. This settles the conjecture of Bollobás, Eldridge and Catlin asymptotically. When one of the two graphs has bounded maximum degree, we prove the exact conjectured bound $(\\Delta(H)+1)(\\Delta(F)+1)\\leq n+1$ for all sufficiently large $n$. This extends the theorem of Hajnal and Szemerédi from clique factors to all graphs of bounded maximum degree. For these graphs, we use a random homomorphism balanced by a fixed point argument. For graphs of large maximum degree, we fix the images of most vertices in random rounds. In each round, every remaining vertex has its image fixed with the same probability, and we analyze the rounds by matrix concentration. We also prove, for large $n$, the Ore-type strengthening conjectured by Kostochka and Yu when $H$ has bounded maximum degree, and a conjecture of Csaba.",
+   "abs": "https://arxiv.org/abs/2612.10346",
+   "pdf": "https://arxiv.org/pdf/2612.10346"
+  },
+  {
+   "id": "2612.11695",
+   "type": "new",
+   "title": "The planar Hadwiger-Debrunner (4,3) number equals 4",
+   "authors": [
+    "Dohyeon Lee"
+   ],
+   "categories": [
+    "math.CO",
+    "math.MG"
+   ],
+   "primary": "math.CO",
+   "comments": "21 pages, 13 figures",
+   "abstract": "We show that the planar Hadwiger--Debrunner (4,3) number equals 4: every finite family of convex sets in the plane in which some three of any four intersect can be pierced by four points, and there is such a family that cannot be pierced by three points.",
+   "abs": "https://arxiv.org/abs/2612.11695",
+   "pdf": "https://arxiv.org/pdf/2612.11695"
+  },
+  {
+   "id": "2612.11136",
+   "type": "new",
+   "title": "Rota's basis conjecture in dimension and characteristic $p$",
+   "authors": [
+    "Eren Ercan"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "65 pages, 19 figures",
+   "abstract": "We prove Rota's basis conjecture in dimension $p$ over every field of characteristic $p$. Given $p-1$ bases with one marked vector each and distinct prescribed columns, a single placement respects the marks and accepts every last basis over every extension field. In rank $n\\ge2$, independent column normals ensure completion in every rank-preserving matroid extension after adjoining at most $n-2$ projective points. This bound is sharp over every infinite field. Let $q$ be the first prime above the rank $r$. In characteristic zero or $q$, fixed incidence graphs give online rainbow partitions of vector bases at every width $m\\ge q-1$. The gcd of signed $1$-factorization counts on connected simple $r$-regular bipartite graphs stabilizes with width. For $m>(r-1)^2$, a prime $\\ell$ divides it exactly when $r\\ge2\\ell-1$, and $\\ell^2$ divides it exactly when $r\\ge3\\ell-2$ or $(\\ell,r)=(2,3)$. The Gram content of an integral Specht lattice is bounded in terms of its height alone. With rank queries alone, $\\lfloor n/2\\rfloor+1$ whole rows are optimal in every odd rank $n$ and through rank thirteen. For regular matroids, at least $s-1$ rows can be placed, where $s$ is the largest prime at most $n+1$. If the counts of even and odd Latin squares of order $n$ differ, a regular prefix of $n-1$ bases can be placed online to accept every last basis in every characteristic-zero representable extension of the same rank. In arbitrary matroids, $n-1$ bases adapted to a common flag with rank increments one or two can be placed online to accept every last basis in every rank-preserving extension.",
+   "abs": "https://arxiv.org/abs/2612.11136",
+   "pdf": "https://arxiv.org/pdf/2612.11136"
+  },
+  {
+   "id": "2612.09792",
+   "type": "new",
+   "title": "Solution of the Erdos-Kleitman problem for large matchings",
+   "authors": [
+    "Cheng Chi",
+    "Andrey Kupavskii",
+    "Georgy Sokolov",
+    "Yan Wang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "34 pages",
+   "abstract": "In 1968, Kleitman studied the maximum size $e(n,s)$ of a family of subsets of an $n$-element set with no $s$ pairwise disjoint members, a problem suggested by Erdős. This Erdős--Kleitman matching problem is the non-uniform analogue of the well-known Erdős matching conjecture. We determine $e(n,s)$ for all $n$, provided $s$ is sufficiently large in terms of $n/s$. Writing $n=ms+c$ with $0\\le c<s$, we show that the maximum is attained by one of $m+2$ explicit families, each defined by a two-valued weight function, and that up to relabelling these are the only extremal families. In particular, this confirms the Frankl--Kupavskii meta-conjecture in a strong sense and proves a conjecture of Chi and Wang.",
+   "abs": "https://arxiv.org/abs/2612.09792",
+   "pdf": "https://arxiv.org/pdf/2612.09792"
+  },
+  {
+   "id": "2612.08300",
+   "type": "new",
+   "title": "Cutting Circles and Parabolas into Fewer Pseudosegments",
+   "authors": [
+    "Timothy M. Chan",
+    "Da Wei Zheng"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.CG"
+   ],
+   "primary": "math.CO",
+   "comments": "17 pages, 1 figure",
+   "abstract": "We prove that any arrangement of $n$ circles or of $n$ parabolas in the plane can be cut into $O(n^{13/9+\\varepsilon})$ pseudosegments for any constant $\\varepsilon>0$, improving the previous bound of $O(n^{3/2})$. This leads to improved results for a number of problems in combinatorial geometry (e.g., point--curve incidences for parabolas/circles, multiple faces in arrangements of parabolas/circles, $k$-levels of parabolas/circular arcs, kinetic Euclidean minimum spanning trees, etc.), as well as improved data structures for circular range stabbing.",
+   "abs": "https://arxiv.org/abs/2612.08300",
+   "pdf": "https://arxiv.org/pdf/2612.08300"
+  },
+  {
+   "id": "2612.11535",
+   "type": "new",
+   "title": "Universal graphs for spanning trees",
+   "authors": [
+    "Zhen He",
+    "Nika Salia",
+    "Casey Tompkins"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Chung and Graham asked for the minimum number $s(n)$ of edges in a graph on $n$ vertices containing every tree on $n$ vertices as a subgraph. We prove \\[ s(n)= (1+o(1)) \\mkern1mu n\\ln n. \\]",
+   "abs": "https://arxiv.org/abs/2612.11535",
+   "pdf": "https://arxiv.org/pdf/2612.11535"
+  },
+  {
+   "id": "2612.09658",
+   "type": "new",
+   "title": "The Minimum Degree of Four-wise Union Families",
+   "authors": [
+    "Peter Frankl",
+    "Jian Wang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "6 pages",
+   "abstract": "Let $n$ be a positive integer and let $\\mathcal F$ be a family of subsets of an $n$-element set. We prove that if no four members of $\\mathcal F$ cover the ground set, then some vertex belongs to at most $2^{n-5}$ members of $\\mathcal F$. This proves one of the two open cases of Daykin's minimum degree conjecture from 1978. The bound is sharp for every $n\\ge5$.",
+   "abs": "https://arxiv.org/abs/2612.09658",
+   "pdf": "https://arxiv.org/pdf/2612.09658"
+  },
+  {
+   "id": "2612.09852",
+   "type": "new",
+   "title": "On a problem of Erdős and Tuza concerning hypergraph transversals",
+   "authors": [
+    "John M. Campbell"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "Submitted for publication",
+   "abstract": "Erdős and Tuza [Graph theory, combinatorics, and algorithms, Vol. 1, 2 (Kalamazoo, MI, 1992)] asked whether every connected 4-uniform hypergraph with $n$ vertices and $m$ edges has a transversal of size at most $\\frac{3}{14}(n + m) + o(n + m)$, with the error term uniform over all such hypergraphs. A construction Erdős and Tuza introduced shows that no smaller leading coefficient is possible, and they left open the question as to whether or not the connected asymptotic transversal constant $q(4)$ equals $\\frac{3}{14}$. This problem was also given as an open problem by Bujtás et al. in 2012 [European J. Combin.], and this problem seems to have remained open. We succeed in solving this problem in the affirmative. Moreover, we prove the stronger result whereby $$ 14 \\tau(H) \\leq 3 \\big( n(H) + m(H) \\big) + 1 $$ for each finite and connected 4-uniform hypergraph $H$, with equality holding for infinitely many such hypergraphs.",
+   "abs": "https://arxiv.org/abs/2612.09852",
+   "pdf": "https://arxiv.org/pdf/2612.09852"
+  },
+  {
+   "id": "2612.08869",
+   "type": "new",
+   "title": "Minimal Cayley graphs with vanishing independence ratio and large girth",
+   "authors": [
+    "Igor Balla",
+    "Jędrzej Hodor",
+    "Bartłomiej Kielak",
+    "Krzysztof Kosiorowski",
+    "Daniel Král'"
+   ],
+   "categories": [
+    "math.CO",
+    "math.GR"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "A Cayley graph is called minimal if it is connected but removing any generator yields a disconnected graph. In the 1990s, Babai conjectured that for any $\\varepsilon > 0$, there exists a minimal Cayley graph on $n$ vertices with independence number at most $\\varepsilon n$. We present a construction of such graphs, which in addition have large girth. We use a semidirect product arising from the action of $\\operatorname{SL}(\\mathbb F_q^2)$ on $\\mathbb F_q^2$ to construct, for infinitely many $d$, a minimal Cayley graph of degree $d$ whose eigenvalues are all greater than $-4d^{7/8}$. To obtain large girth, we combine this construction with a Ramanujan Cayley graph of large girth. The original construction of such graphs, which was based on the semidirect product arising from the action of $\\operatorname{GL}(\\mathbb F_2^r)$ on $\\mathbb F_2^r$, was produced by ChatGPT-6 Astra. We streamlined the produced construction, which led to an improvement of its spectral properties and a more accessible presentation.",
+   "abs": "https://arxiv.org/abs/2612.08869",
+   "pdf": "https://arxiv.org/pdf/2612.08869"
+  },
+  {
+   "id": "2612.11453",
+   "type": "new",
+   "title": "A Schubert Sandwich: $\\#\\mathrm P$-Hardness and Conditional Completeness",
+   "authors": [
+    "Reuven Hodges",
+    "Hanzhang Yin"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.CC",
+    "math.AG"
+   ],
+   "primary": "math.CO",
+   "comments": "51 pages",
+   "abstract": "We give a polynomial-time metric reduction from $\\#\\mathrm{SAT}$ to Schubert, proving Pak and Robichaux's conjecture that computing type A Schubert structure constants is $\\#\\mathrm{P}$-hard. Given a $3$-CNF formula $F$ and a positive integer $s$ in unary, we construct explicit permutations $u,v,w$ such that $u^{-1}w$ has exactly one nontrivial cycle and $c^w_{u,v}\\equiv\\#\\mathrm{SAT}(F)\\pmod{2^s}$. We use this reduction to show that deciding whether a Schubert coefficient is odd is $\\oplus\\mathrm{P}$-complete under polynomial-time many-one reductions. For arbitrary permutation triples, a randomized counting argument places Schubert in $\\mathrm{BP}\\cdot\\#\\mathrm{P}$ using two polynomial-time predicates with a common witness format. Their counts bound the coefficient from below and above, respectively, for every seed, and the expected gap is at most $2^{-s}$ for a unary parameter $s\\ge 1$. Compressing the seeds on which the bounds disagree gives $\\mathrm{Schubert}\\in\\#\\mathrm{P}^{\\mathrm{NP}}$, so $\\mathrm{Schubert}\\notin\\#\\mathrm{P}$ would imply $\\mathrm{P}\\ne\\mathrm{NP}$. Zimand's circuit hardness hypothesis asserts that some language decidable in deterministic time $2^{O(k)}$ requires exponential-size circuits at every sufficiently large input length $k$, even with gates for a fixed $\\mathrm{PSPACE}$-complete language; assuming this hypothesis, we show that Schubert belongs to $\\#\\mathrm{P}$ and hence, by our unconditional hardness result, is $\\#\\mathrm{P}$-complete under polynomial-time metric reductions.",
+   "abs": "https://arxiv.org/abs/2612.11453",
+   "pdf": "https://arxiv.org/pdf/2612.11453"
+  },
+  {
+   "id": "2612.09406",
+   "type": "new",
+   "title": "An elementary proof of Thomassé's directed path conjecture",
+   "authors": [
+    "Jake Brukhman"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "9 pages, 1 figure, 1 table",
+   "abstract": "We give a self-contained, elementary combinatorial proof of Thomassé's 2005 conjecture that every finite oriented graph of minimum outdegree $d\\ge 1$ contains a directed path of length $2d$. Regular tournaments on $2d+1$ vertices show that the bound is sharp. Cheng and Keevash published a proof of the $3d/2$ bound, and Ren, Xue and Yang obtained $2d-O(d\\log\\log d/\\log d)$ for sufficiently large $d$. We vary the end of a path while keeping fixed the set of vertices covered by the path and a collection of disjoint cycles. An arc from the end can join a cycle to the path or cut off a suffix as a cycle. If every path were shorter than $2d$, these moves would force more missing arcs along the remaining cycles than the minimum outdegree allows.",
+   "abs": "https://arxiv.org/abs/2612.09406",
+   "pdf": "https://arxiv.org/pdf/2612.09406"
+  },
+  {
+   "id": "2612.09665",
+   "type": "new",
+   "title": "Five infinite families of counterexamples to the multiplier conjecture",
+   "authors": [
+    "Tao Feng",
+    "Lihong Kang",
+    "Bernhard Schmidt",
+    "Qing Xiang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "The multiplier conjecture, which goes back to Hall and Ryser (1951), asserts that every prime divisor of the order $n=k-\\lambda$ of an abelian $(v,k,\\lambda)$ difference set that is coprime to the group order $v$ is a numerical multiplier. We disprove it by constructing five infinite families of counterexamples. All the groups are abelian but noncyclic and the parameters of the difference sets satisfy $\\gcd(v,n)>1$. The construction combines base difference sets with relative difference sets obtained from trace-one elements of finite fields. It produces the parameters \\[\\Bigl(v_0\\,\\frac{Q^m-1}{Q-1},\\ k_0Q^{m-1},\\ \\lambda_0Q^{m-1}\\Bigr),\\qquad Q=\\frac{k_0^2}{k_0-\\lambda_0},\\] of Ionin's symmetric designs, where $Q$ is a prime power and $m\\ge2$ is coprime to $k_0-\\lambda_0$. The bases are McFarland difference sets with $q$ an odd prime, Spence difference sets, their complements, and Hadamard difference sets of order $9^\\alpha$ with $\\alpha\\ge2$. The smallest example has parameters $(765,192,48)$ in $\\mathbb{Z}_3^2\\times \\mathbb{Z}_{85}$, for which $2$ is not a multiplier. To our knowledge, these are the first new infinite parameter families of abelian difference sets since those of Davis and Jedwab and of Chen in 1997.",
+   "abs": "https://arxiv.org/abs/2612.09665",
+   "pdf": "https://arxiv.org/pdf/2612.09665"
+  },
+  {
+   "id": "2612.09149",
+   "type": "new",
+   "title": "Subpolynomial Coloring of Rectangle Delaunay Graphs",
+   "authors": [
+    "Chaya Keller"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.CG"
+   ],
+   "primary": "math.CO",
+   "comments": "18 pages",
+   "abstract": "The rectangle Delaunay graph of a planar point set joins two points if some axis-parallel rectangle contains exactly those two points. We show that its chromatic number is at most $\\exp(O(\\log n/\\log\\log n))$ for every $n$-point set. This subpolynomial bound improves the best known $O(n^{0.368})$ upper bound obtained by Chan (2012) and narrows the gap to the best known lower bound of $\\exp(\\Omega(\\sqrt{\\log n}))$, obtained recently by Tomon. Our result also shows that the independence number of the Delaunay graph of any planar set of $n$ points is $\\Omega(n^{1-o(1)})$, proving a conjecture of Chen, Pach, Szegedy and Tardos (2009).",
+   "abs": "https://arxiv.org/abs/2612.09149",
+   "pdf": "https://arxiv.org/pdf/2612.09149"
+  },
+  {
+   "id": "2612.10727",
+   "type": "cross",
+   "title": "A Proof of Minh's Conjecture: The Regularity of Symbolic Powers of Edge Ideals",
+   "authors": [
+    "Luis Alfredo Dupont García"
+   ],
+   "categories": [
+    "math.AC",
+    "math.CO"
+   ],
+   "primary": "math.AC",
+   "comments": "27 pages, 38 references",
+   "abstract": "Minh's conjecture predicts that ordinary and symbolic powers of an edge ideal have the same Castelnuovo--Mumford regularity. We prove this equality for every finite simple graph, every positive exponent and every field, and show that the integral closures of the ordinary powers have the same regularity. Our approach determines the regularities of the successive quotient modules between these three families of ideals. The symbolic--integral defect is governed by induced odd cycles, while the integral--ordinary defect is governed by pairs of vertex-disjoint induced odd cycles with no edges between them, subject to length bounds determined by the exponent. In each formula, the remaining contribution is the regularity of the edge-ideal quotient outside the closed neighborhood of the corresponding cycle configuration. The total symbolic--ordinary defect has the same regularity as the symbolic--integral defect, and each nonzero defect has regularity strictly below that of both ideals it compares. The proof combines relative degree complexes with a weighted crown reduction, the Tutte--Berge formula and a filtration that separates positive weights from the topology of their exterior. We also determine annihilators of explicit witness classes and exact stabilization indices for the defect regularities.",
+   "abs": "https://arxiv.org/abs/2612.10727",
+   "pdf": "https://arxiv.org/pdf/2612.10727"
+  },
+  {
+   "id": "2612.10804",
+   "type": "cross",
+   "title": "An excess of cycles in the random $d$-process",
+   "authors": [
+    "Viktor Harangi",
+    "Kristóf Márton"
+   ],
+   "categories": [
+    "math.PR",
+    "math.CO"
+   ],
+   "primary": "math.PR",
+   "comments": "",
+   "abstract": "During the random $d$-process, we start from the empty graph and add edges uniformly at random subject to the restriction that every vertex degree remains at most $d$, stopping when no further edge can be added. We call the final graph the degree-restricted random graph. Wormald conjectured that its law is similar to that of the uniform random $d$-regular graph, in the sense of mutual contiguity. In this paper we refute this conjecture for every fixed $d\\ge31$. In fact, the two models are asymptotically singular. The distinguishing statistic is the number of cycles of a suitably chosen length. In the degree-restricted model, the arrival times of two incident edges are positively correlated. This correlation propagates along paths and decays slowly enough to give rise to an excess of cycles that dominates the fluctuations of the cycle count in the uniform model. The proof was developed through a discussion with ChatGPT.",
+   "abs": "https://arxiv.org/abs/2612.10804",
+   "pdf": "https://arxiv.org/pdf/2612.10804"
+  },
+  {
+   "id": "2612.08810",
+   "type": "new",
+   "title": "A polynomial time algorithm for the minimum period of an Ehrhart quasi-polynomial",
+   "authors": [
+    "Feihu Liu",
+    "Jinlong Tang",
+    "Sihao Tao"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "For each fixed dimension, we give an algorithm that computes the minimum period of the Ehrhart quasi-polynomial of a rational polytope in time polynomial in the binary encoding length of its inequality description. This confirms a conjecture proposed by Woods in 2005.",
+   "abs": "https://arxiv.org/abs/2612.08810",
+   "pdf": "https://arxiv.org/pdf/2612.08810"
+  },
+  {
+   "id": "2612.09330",
+   "type": "new",
+   "title": "A solution to the Erdős-Evans-Welsh problem",
+   "authors": [
+    "G Conant",
+    "J Freitag",
+    "D Mubayi",
+    "C Terry"
+   ],
+   "categories": [
+    "math.CO",
+    "math.LO",
+    "math.RA"
+   ],
+   "primary": "math.CO",
+   "comments": "12 pages",
+   "abstract": "We prove that any finite partial plane embeds in a finite projective plane. This answers a question asked by Evans in 1960, Welsh in 1976, and Erdős in 1979. The proof also confirms a stronger conjecture of Moorhouse and Williford from 2009. Via work of the first author and Kruckman, we obtain a prime model for the theory of existentially closed projective planes. The proof of the main result was found with ChatGPT and uses a semifield construction due to Kantor and Williams.",
+   "abs": "https://arxiv.org/abs/2612.09330",
+   "pdf": "https://arxiv.org/pdf/2612.09330"
+  },
+  {
+   "id": "2612.08238",
+   "type": "new",
+   "title": "A proof of the Conformability Conjecture",
+   "authors": [
+    "Guantao Chen",
+    "Frederic Folz",
+    "Songling Shan"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "The main results of this paper have been formally verified in Lean 4 (v4.12.0). The complete formalization is available on GitHub at this https URL",
+   "abstract": "A graph $H$ of maximum degree $\\Delta$ is conformable if it has a proper $(\\Delta+1)$-vertex-coloring in which at most $\\sum_{v\\in V(H)}(\\Delta-d_H(v))$ classes have parity opposite to $|V(H)|$, counting empty classes. We prove the corrected Conformability Conjecture for all sufficiently large graphs. Specifically, let $G$ have sufficiently large order $n$ and maximum degree $\\Delta\\ge(n+1)/2$. Then $G$ has a total $(\\Delta+1)$-coloring if and only if every subgraph $H\\subseteq G$ with $\\Delta(H)=\\Delta$ is conformable and, when $\\Delta$ is even, $G$ contains no subgraph obtained from $K_{\\Delta+1}$ by subdividing one edge once. The degree bound is sharp. As a consequence, every sufficiently large graph of order $n$ and maximum degree $\\Delta\\ge(n-1)/2$ satisfies the Total Coloring Conjecture, namely $\\chi''(G)\\le\\Delta+2$.",
+   "abs": "https://arxiv.org/abs/2612.08238",
+   "pdf": "https://arxiv.org/pdf/2612.08238"
+  },
+  {
+   "id": "2612.09053",
+   "type": "new",
+   "title": "The maximum degree of H-free process",
+   "authors": [
+    "Changxiang He"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "The $H$-free process, for some fixed graph $H$, is the random graph process defined by starting with an empty graph on $n$ vertices and then adding edges one at a time, chosen uniformly at random subject to the constraint that no $H$ subgraph is formed. Let $G$ be the random maximal $H$-free graph obtained at the end of the process. When $H$ is strictly $2$ -balanced, (\\textit{ Invent. Math.} 181(2010), 291- 336 ) showed that for some $c> 0$, with high probability as $n\\to\\infty$, the minimum degree in $G$ is at least $cn^{1-\\frac{v_H-2}{e_H-1}}(\\log n)^{\\frac{1}{e_H-1}}$, and conjectured that the maximum degree $\\Delta(G)\\leq c_Hn^{1-\\frac{v_H-2}{e_H-1}}(\\log n)^{\\frac{1}{e_H-1}}$, where $c_H$ is a constant depending only on $H$. In this paper, we verify this conjecture.",
+   "abs": "https://arxiv.org/abs/2612.09053",
+   "pdf": "https://arxiv.org/pdf/2612.09053"
+  },
+  {
+   "id": "2612.08455",
+   "type": "new",
+   "title": "Proof of the MMS conjecture",
+   "authors": [
+    "Elizaveta Iarovikova",
+    "Andrey Kupavskii",
+    "Anyuan Tian"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Manickam, Miklós and Singhi conjectured that, among $n\\ge4k$ real numbers with nonnegative sum, at least ${n-1 \\choose k-1}$ of the $k$-sums are nonnegative. We prove this conjecture.",
+   "abs": "https://arxiv.org/abs/2612.08455",
+   "pdf": "https://arxiv.org/pdf/2612.08455"
+  },
+  {
+   "id": "2612.09849",
+   "type": "new",
+   "title": "Pancyclicity of graphs containing a triangle under the Chvátal-Erdős condition",
+   "authors": [
+    "Zhen Liu",
+    "Caihong Yang",
+    "Qinghou Zeng"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "18 pages, 3 figures",
+   "abstract": "A classic theorem of Chvátal and Erdős (1972) states that every graph $G$ on at least three vertices satisfying $\\kappa(G) \\ge \\alpha(G)$ is Hamiltonian, where $\\kappa(G)$ and $\\alpha(G)$ denote the vertex-connectivity and independence number of $G$, respectively. We prove that every sufficiently large graph $G$ containing a triangle and satisfying $\\kappa(G) \\ge \\alpha(G)$ is pancyclic, that is, it contains cycles of every length from $3$ to $|G|$. This establishes, for all sufficiently large graphs, the strengthening of the Jackson-Ordaz conjecture suggested by Letzter in her concluding remarks. Together with Lou's theorem (1996), our result implies that every sufficiently large graph $G$ satisfying $\\kappa(G) \\ge \\alpha(G)$ is either a balanced complete bipartite graph or contains cycles of every length from $4$ to $|G|$. This also confirms the conjecture of Amar, Fournier, and Germa (1991) for all sufficiently large graphs.",
+   "abs": "https://arxiv.org/abs/2612.09849",
+   "pdf": "https://arxiv.org/pdf/2612.09849"
+  },
+  {
+   "id": "2612.08697",
+   "type": "cross",
+   "title": "Bounded-degree graphs with nonnegative Ollivier-Ricci curvature have polynomial volume growth",
+   "authors": [
+    "Shuliang Bai",
+    "Haoxuan Cheng",
+    "Bobo Hua"
+   ],
+   "categories": [
+    "math.DG",
+    "math.CO",
+    "math.MG"
+   ],
+   "primary": "math.DG",
+   "comments": "13 pages, 1 figure. Comments are welcome",
+   "abstract": "We prove polynomial volume growth for unweighted bounded-degree graphs with nonnegative Lin-Lu-Yau curvature (and hence nonnegative Ollivier-Ricci curvature). More precisely, if the maximum degree is at most d, then every ball of radius r contains at most $C r^{\\lfloor 3d/2\\rfloor-2}$ vertices, where $C$ depends only on $d$. For bipartite graphs, we obtain the improved bound $C r^{\\lfloor d/2\\rfloor}$, which is sharp. This resolves the polynomial growth conjecture proposed by Benson, Ralli, and Tetali [3].",
+   "abs": "https://arxiv.org/abs/2612.08697",
+   "pdf": "https://arxiv.org/pdf/2612.08697"
+  },
+  {
+   "id": "2612.11180",
+   "type": "new",
+   "title": "Linear saturation for Rota's basis conjecture in every rank, and two copies in almost every even rank",
+   "authors": [
+    "Eren Ercan"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "120 pages, 22 figures; includes ancillary files",
+   "abstract": "For every $k\\ge\\lceil n/2\\rceil$, any $n$ bases of an $n$-dimensional vector space over a field of characteristic zero can be arranged into $kn$ transversal bases that use each input vector exactly $k$ times. More generally each basis may be replaced by $k$ independently chosen bases, and every arriving basis is placed irrevocably, in any adaptive order, in a prescribed cyclic interval of $n$ outputs. The same holds, on destinations fixed in advance, in every positive characteristic outside a finite set of primes depending only on $n$. In characteristic zero, multiplicity two suffices, again online, in almost every even rank and in every rank from $p-2$ to $p+4$ around each odd prime $p$. In the covered odd ranks $n\\ge3$, two is the least online multiplicity over $\\mathbb C$. For regular matroids, a nonzero Alon-Tarsi count in even order $m$ gives Rota's basis conjecture in ranks $m$ and $m+1$. Hence the Alon-Tarsi conjecture implies Rota's basis conjecture for every regular matroid, including all graphic and cographic matroids. Known counts give every rank through $121$, and ranks $q$ and $q+2$ for every odd prime $q$. Regular matroids also have balanced twofold arrangements in almost every rank of either parity, and in rank $n\\ge3$ one transversal basis through any prescribed element can be used $k$ times in a balanced arrangement for every $k\\ge\\lceil(n-1)/2\\rceil$. In every rank $n$ in characteristic zero, let $P$ be the largest prime at most $n+1$. After any $P-1$ vectors of each basis are prescribed, there are $n$ transversal bases that contain all of them, use each input vector at most twice and cover at least $n^2-(n-1)(n+1-P)$ of the $n^2$ input vectors.",
+   "abs": "https://arxiv.org/abs/2612.11180",
+   "pdf": "https://arxiv.org/pdf/2612.11180"
+  },
+  {
+   "id": "2612.11149",
+   "type": "new",
+   "title": "An exact formula for the density of sets without $\\{n,2n,3n\\}$",
+   "authors": [
+    "Jianbo Li",
+    "Shisheng Li",
+    "Xicheng Yang"
+   ],
+   "categories": [
+    "math.CO",
+    "math.NT"
+   ],
+   "primary": "math.CO",
+   "comments": "28 pages, 10 figures. Lean 4 formalization: this https URL (release v1.0)",
+   "abstract": "Let $F(N)$ be the largest size of a subset of $\\{1,\\dots,N\\}$ containing no triple $\\{n,2n,3n\\}$. Graham, Spencer and Witsenhausen showed in 1977 that $F(N)/N$ converges to a limit $\\rho$, given by a series over the $3$-smooth numbers whose terms involve $\\tau(t)$, the least number of points meeting every corner $\\{(a,b),(a+1,b),(a,b+1)\\}$ of the staircase $\\{(a,b)\\in\\mathbb{N}^2: 2^a3^b\\le t\\}$. Chung, Erdős and Graham proposed a three-colour formula for $\\tau(t)$ and asked whether it always holds; it fails first at $t=1536$. We prove a corrected formula: for every real $t\\ge0$, $\\tau(t)=\\min_{c\\in\\{0,1,2\\}}(N_c(t)-\\gamma_c(t))$, where $N_c(t)$ is the number of points with $a+2b\\equiv c \\pmod 3$ and $\\gamma_c(t)\\in\\{0,1\\}$ is a correction determined by the first four row lengths of the staircase. Consequently the limit in the first part of Erdős Problem 168 is given by an explicit series, $\\rho=0.80096575500655898909\\ldots$. Geometrically, some minimum cover is a colour class modified by at most one of two local changes at the right boundary. The proof is an induction on $t$; its main new ingredient is an elementary packing of disjoint corners that bounds covers containing a full colour class of the bottom row. The results, including the finite base of the induction, are formalized in Lean 4 with Mathlib. The irrationality of $\\rho$, asked in the second part of the problem, remains open.",
+   "abs": "https://arxiv.org/abs/2612.11149",
+   "pdf": "https://arxiv.org/pdf/2612.11149"
+  },
+  {
+   "id": "2612.11128",
+   "type": "new",
+   "title": "Proof of a Conjecture of Tokushige on Cross-2-intersecting Families",
+   "authors": [
+    "Jingjun Bao",
+    "Lijun Ji",
+    "Qing Xiang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Two families \\(\\mathcal{A}\\) and \\(\\mathcal{B}\\) of sets are called \\emph{cross-\\(t\\)-intersecting} if \\(|A \\cap B| \\geq t\\) for all \\(A \\in \\mathcal{A}\\) and \\(B \\in \\mathcal{B}\\). A central problem in extremal set theory is to determine the maximum possible product \\(|\\mathcal{A}||\\mathcal{B}|\\) under such cross-\\(t\\)-intersecting conditions. In this paper, we prove the following result in the case when \\(t=2\\): Let $m,n\\ge 2$ be integers, and let \\(k\\geq \\ell \\geq 2\\). If \\(\\mathcal{A}\\subseteq \\binom{[n]}{k}\\) and \\(\\mathcal{B} \\subseteq \\binom{[m]}{\\ell}\\) are cross-\\(2\\)-intersecting families and \\(\\min\\{m,n\\} \\geq 3(k-1)\\), then \\[|\\mathcal{A}||\\mathcal{B}|\\leq \\binom{n-2}{k-2}\\binom{m-2}{\\ell-2}.\\] Furthermore, we provide a complete characterization of the extremal families that attain this bound. Tokushige's conjecture was previously proved for all \\(t\\geq 3\\). The only remaining unsettled case is when \\(t=2\\). Our result confirms a more general form of the conjecture in the case when \\(t=2\\); and thus completes the proof of Tokushige's conjecture on cross-\\(t\\)-intersecting uniform families.",
+   "abs": "https://arxiv.org/abs/2612.11128",
+   "pdf": "https://arxiv.org/pdf/2612.11128"
+  },
+  {
+   "id": "2612.08385",
+   "type": "new",
+   "title": "Erdős Matching Theorem for vector spaces",
+   "authors": [
+    "Elizaveta Iarovikova",
+    "Andrey Kupavskii"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $\\mathcal{F}$ be a family of $k$-dimensional subspaces of $\\mathbb{F}_q^n$ that does not contain $s+1$ subspaces, whose sum is direct. For all values of $n,k,s,q$, we prove a vector space analogue of the Erdős Matching Conjecture: the largest such $\\mathcal{F}$ is isomorphic to either a family of all $k$-subspaces of a fixed $((s+1)k-1)$-dimensional space or to a family of all $k$-subspaces that intersect a fixed $s$-dimensional space. This confirms a conjecture recently proposed by Feng, Shangguan, Yang and Zhang.",
+   "abs": "https://arxiv.org/abs/2612.08385",
+   "pdf": "https://arxiv.org/pdf/2612.08385"
+  }
+ ],
+ "surveys": [
+  {
+   "id": "2612.11340",
+   "type": "new",
+   "title": "Techniques for taming temporal graphs",
+   "authors": [
+    "Kitty Meeks"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.CC",
+    "cs.DM"
+   ],
+   "primary": "math.CO",
+   "comments": "This survey was written to accompany an invited talk at the 31st British Combinatorial Conference, Cardiff, UK in July 2026. It is the Author Accepted Manuscript associated with a chapter of Surveys in Combinatorics 2026, edited by by Gagarin, Behrend, Lettington and Aliev and published by Cambridge University Press",
+   "abstract": "Temporal graphs, in which the vertex-set remains fixed but the edge-set is subject to discrete changes over time, provide a useful formalism for modelling many real-world datasets, from social networks to transport networks. However, many fundamental concepts and results in graph theory do not transfer in a natural way to the temporal setting, and, in particular, even basic algorithmic questions become much more computationally challenging. In this article, we provide an overview of recent attempts to identify tractable cases for computational problems on temporal graphs, via the framework of parameterised complexity, and reflect on the major challenges in addressing this goal.",
+   "abs": "https://arxiv.org/abs/2612.11340",
+   "pdf": "https://arxiv.org/pdf/2612.11340"
+  }
+ ],
+ "listed_new": 116,
+ "listed_cross": 40
+}
