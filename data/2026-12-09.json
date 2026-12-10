@@ -1,0 +1,572 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T07:02:53Z",
+ "status": "final",
+ "source": "https://arxiv.org/list/math.CO/new",
+ "screened": 75,
+ "screened_new": 53,
+ "screened_cross": 22,
+ "scored": 75,
+ "shown": 30,
+ "order": "random",
+ "papers": [
+  {
+   "id": "2612.13245",
+   "type": "new",
+   "title": "Colouring graphs with a forbidden three-colourable subgraph",
+   "authors": [
+    "Zijian Deng",
+    "Qinfei Tang",
+    "Caihong Yang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "14 pages",
+   "abstract": "Let $F$ be a fixed three-colourable graph. Dhawan, Janzer and Methuku proved that every $F$-free graph $G$ of maximum degree $\\Delta$ satisfies $\\chi(G)=O_F(\\Delta/\\log\\Delta)$. We prove their conjecture that $\\chi(G)\\le (1+o(1))\\Delta/\\log\\Delta$ as $\\Delta\\to\\infty$. Using a weighted triangle bound, we construct a local rule for sampling an independent set of large expected weight in a $K_{t,t,t}$-free graph. A fixed-point argument gives a family of such rules for which every vertex has a large inclusion probability on average over the rules. By sampling from these rules in successive colouring rounds, we reduce the maximum degree of the uncoloured graph.",
+   "abs": "https://arxiv.org/abs/2612.13245",
+   "pdf": "https://arxiv.org/pdf/2612.13245"
+  },
+  {
+   "id": "2612.13221",
+   "type": "new",
+   "title": "What are the Possible Values of the Conductance of a Graph?",
+   "authors": [
+    "Michal Bassan",
+    "Dániel G. Simon",
+    "Fiona Skerman",
+    "Sam Spiro"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.DM"
+   ],
+   "primary": "math.CO",
+   "comments": "31 pages+11 page appendix; comments welcome!",
+   "abstract": "The conductance $h_G$ of a graph $G$ (also known as its Cheeger constant) is a well-studied parameter of a graph in mathematics and computer science. We study the previously unexplored problem of determining the possible values that $h_G$ can achieve. We show that every rational in $[0,\\frac{5}{9}]$ is achievable as a conductance and that for any $\\varepsilon>0$, only finitely many rationals in $(\\frac{5}{9}+\\varepsilon,1]$ are achievable. We further show that every large graph with conductance close to $\\frac{5}{9}$ must be close in edit distance to $K_{3,n-3}$, and that no graph has conductance in $(\\frac{3}{4},1)$, which is best possible by considering $h_{K_3}=1$ and $h_{K_5}=\\frac{3}{4}$.",
+   "abs": "https://arxiv.org/abs/2612.13221",
+   "pdf": "https://arxiv.org/pdf/2612.13221"
+  },
+  {
+   "id": "2612.12271",
+   "type": "new",
+   "title": "Characters of $k$-bounded modules are $k$-Schur positive",
+   "authors": [
+    "Haojun Bai",
+    "Peter L. Guo",
+    "Changjian Su",
+    "Rui Xiong"
+   ],
+   "categories": [
+    "math.CO",
+    "math.RT"
+   ],
+   "primary": "math.CO",
+   "comments": "36 pages, 3 figures. Comments are welcome",
+   "abstract": "We establish that the Frobenius character of every module in the category of $k$-bounded modules over $\\mathbb{C}[x_1,\\ldots,x_m]\\rtimes \\mathbb{C}[S_m]$ is $k$-Schur positive, as predicted in Chen's PhD thesis. This yields a range of applications and byproducts. Notably, we prove the $k$-Schur positivity of Catalan functions associated with certain root ideals and of Macdonald polynomials indexed by $k$-bounded partitions. The former confirms a conjecture of Blasiak, Morse, Pun and Summers, while the latter provides the first known realization of the $k$-Schur program proposed by Lapointe, Lascoux and Morse in 2003.",
+   "abs": "https://arxiv.org/abs/2612.12271",
+   "pdf": "https://arxiv.org/pdf/2612.12271"
+  },
+  {
+   "id": "2612.13484",
+   "type": "new",
+   "title": "Mixing Time of a Random Transpositions Chain on Dyck Paths",
+   "authors": [
+    "Gabriel Najmias",
+    "Prasad Tetali"
+   ],
+   "categories": [
+    "math.CO",
+    "math.PR"
+   ],
+   "primary": "math.CO",
+   "comments": "28 pages, 4 figures. Lean 4 formalization: this https URL",
+   "abstract": "We prove that the lazy version of the random-transposition chain on Dyck paths of length $2n$ mixes in $\\Theta(n\\log n)$ steps in total variation. At each step the chain chooses an unordered pair of positions uniformly and swaps the two steps, rejecting the swap if the path would go below the horizontal axis, hence the term \"lazy.\" This answers a question of Cohen, Tetali and Yeliussizov, who proved an $O(n^2\\log n)$ upper bound for this chain. The upper bound comes from revealing the path from both ends. Legal swaps control the entropy left after revealing either end, while a count of the possible middle segments bounds the dependence between them. The resulting entropy estimate reduces the problem to mixing from a warm start; the spectral-gap bound then completes the mixing argument. Tracking the midpoint height shows that at least $(1/2-o(1))n\\log n$ steps are needed to mix to distance $1/4$. The bounds on the spectral gap of the unnormalized exchange Laplacian $L_n$ are as follows: $(n+6)/3 \\le \\mathrm{gap}(L_n) \\le n$ for $n\\ge3$. An explicit eigenfunction gives the upper bound, and we conjecture that $\\mathrm{gap}(L_n)=n$ for every $n\\ge2$.",
+   "abs": "https://arxiv.org/abs/2612.13484",
+   "pdf": "https://arxiv.org/pdf/2612.13484"
+  },
+  {
+   "id": "2612.12595",
+   "type": "new",
+   "title": "Vertex-disjoint rainbow odd cycles of prescribed lengths",
+   "authors": [
+    "Shuyan Chen",
+    "Luyi Li"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "The main results are formally verified in Lean 4. Source code: this https URL",
+   "abstract": "Let $\\ell_1,\\ldots,\\ell_k$ be fixed odd integers at least three. We prove that every sufficiently large edge-colored graph of order $n$ with minimum color-degree at least $\\lceil(n+k)/2\\rceil$ contains vertex-disjoint rainbow cycles of lengths $\\ell_1,\\ldots,\\ell_k$. If the union of the cycles is required to be rainbow, it suffices to assume that the minimum color-degree is at least $\\lfloor n/2\\rfloor+k$. Both thresholds are sharp, as shown by two constructions based on a balanced complete bipartite graph. For the upper bounds, we first find a packing of triangles with the required color property and then replace them by cycles of the prescribed lengths.",
+   "abs": "https://arxiv.org/abs/2612.12595",
+   "pdf": "https://arxiv.org/pdf/2612.12595"
+  },
+  {
+   "id": "2612.11866",
+   "type": "new",
+   "title": "A Proof of Tomescu's Generalized Coloring Conjecture",
+   "authors": [
+    "Shuang Sun",
+    "Yan Wang",
+    "Jiasheng Zeng"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "19 pages, 1 figure",
+   "abstract": "In 1971, Tomescu conjectured that every connected graph $G$ on $n$ vertices with chromatic number $k\\ge4$ has at most $k!(k-1)^{n-k}$ proper $k$-colorings, with equality attained only by graphs obtained from $K_k$ by attaching trees to its vertices. In 1990, he proposed the more general conjecture that every connected $k$-chromatic graph on $n$ vertices has at most $\\fall qk(q-1)^{n-k}$ proper $q$-colorings for every integer $q\\ge k$, with the same extremal graphs. Fox, He, and Manners proved the original conjecture for every $k\\ge4$, while Knox and Mohar proved the generalized conjecture for $k=4$ and $k=5$. In this paper, we completely prove Tomescu's generalized conjecture for all $q\\ge k\\ge4$, and show that equality occurs if and only if $G$ is obtained from $K_k$ by attaching trees to its vertices.",
+   "abs": "https://arxiv.org/abs/2612.11866",
+   "pdf": "https://arxiv.org/pdf/2612.11866"
+  },
+  {
+   "id": "2612.13111",
+   "type": "new",
+   "title": "Excluding a forest vertex-minor",
+   "authors": [
+    "Mujin Choi",
+    "Sang-il Oum"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.DM"
+   ],
+   "primary": "math.CO",
+   "comments": "43 pages, 10 figures",
+   "abstract": "We prove that every graph with sufficiently large linear rank-width has a vertex-minor isomorphic to a fixed tree. This resolves a conjecture of Kanté and Kwon (2018). Therefore, a class of graphs closed under taking vertex-minors has bounded linear rank-width if and only if it does not contain some distance-hereditary graph.",
+   "abs": "https://arxiv.org/abs/2612.13111",
+   "pdf": "https://arxiv.org/pdf/2612.13111"
+  },
+  {
+   "id": "2612.12239",
+   "type": "new",
+   "title": "A Sharp Threshold for Reconfiguring $k$-Edge-Connected Orientations by Single-Edge Flips",
+   "authors": [
+    "Yusuke Kobayashi"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.DM"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "An orientation of an undirected graph $G$ is $k$-edge-connected if every nonempty proper vertex set has at least $k$ outgoing edges. In the edge-flip graph, two $k$-edge-connected orientations of $G$ are adjacent if one is obtained from the other by reversing a single edge. We prove that this graph is nonempty and connected if and only if $G$ is $(2k+1)$-edge-connected. This answers a question of Ito et al., who proved sufficiency for $(2k+2)$-edge-connected graphs. To prove the new bound, we introduce a rooted version of the problem and apply a sequence of contractions. For the graphs that remain, we prove an analogue of Nash-Williams' orientation theorem. It gives an orientation with at least $k+1$ edges in each direction across every cut with at least two vertices on each side. We use its outdegrees as a common target when transforming one orientation into another.",
+   "abs": "https://arxiv.org/abs/2612.12239",
+   "pdf": "https://arxiv.org/pdf/2612.12239"
+  },
+  {
+   "id": "2612.12411",
+   "type": "cross",
+   "title": "Sharp $Λ(4)$ for squares",
+   "authors": [
+    "Ciprian Demeter"
+   ],
+   "categories": [
+    "math.CA",
+    "math.CO",
+    "math.NT"
+   ],
+   "primary": "math.CA",
+   "comments": "",
+   "abstract": "We prove that the truncated squares $S_N=\\{1, 2^2,\\ldots,N^2\\}$ have $\\Lambda(4)$ constant of order $\\sim (\\log N)^{1/4}$.",
+   "abs": "https://arxiv.org/abs/2612.12411",
+   "pdf": "https://arxiv.org/pdf/2612.12411"
+  },
+  {
+   "id": "2612.12601",
+   "type": "new",
+   "title": "Every planar grid graph admits a prime labeling",
+   "authors": [
+    "Karim Serraj"
+   ],
+   "categories": [
+    "math.CO",
+    "math.NT"
+   ],
+   "primary": "math.CO",
+   "comments": "55 pages, 3 figures. Complete Lean 4 (Mathlib) formalization and independent Python checkers are included as ancillary files and permanently archived at this https URL",
+   "abstract": "A prime labeling of a graph with $N$ vertices is a bijection from its vertex set onto $\\{1,\\dots,N\\}$ under which adjacent vertices receive coprime labels. In 2006 Sundaram, Ponraj and Somasundaram conjectured that every grid graph $P_m \\square P_n$ has a prime labeling. We prove this conjecture for all $m$ and $n$. Ladders ($m=2$) are labeled by an explicit construction. For $3 \\le m \\le n$ we distinguish three ranges of $N=mn$. For $N<25{,}000$ we give explicit labelings, almost all of them arranged so that horizontally adjacent labels sum to a prime. In the other two ranges we place the even labels on one color class of the grid and obtain the odd labels from Hall's theorem. For $25{,}000 \\le N \\le 2^{84}$ the even labels are placed deterministically and Hall's condition is reduced to finitely many numerical inequalities, which are verified by exact integer arithmetic. For $N \\ge 10^{25}$ the even labels are placed at random inside residue classes modulo $210$, and Hall's condition is established by a truncated sieve, a moment bound and a second-moment estimate. The complete proof has been formalized in Lean 4 with Mathlib; the formal statement, the formal proof and independent checkers for all finite computations accompany the paper.",
+   "abs": "https://arxiv.org/abs/2612.12601",
+   "pdf": "https://arxiv.org/pdf/2612.12601"
+  },
+  {
+   "id": "2612.11800",
+   "type": "new",
+   "title": "A subpolynomial bound for the odd-Ramsey numbers of cliques",
+   "authors": [
+    "Yixuan Zhang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "7 pages",
+   "abstract": "In the clique case of Alon's edge-coloring problem, one asks for the least number of colors needed to color the edges of $K_n$ so that every copy of $K_p$ has a color appearing on an odd number of its edges. For every fixed integer $p\\geq 4$, we construct such a coloring with at most $\\exp(O_p((\\log n)^{(p-1)/p}))$ colors. This extends the subpolynomial bounds known for $K_4$, $K_5$, and $K_8$ to every fixed $K_p$ with $p\\geq 4$ and $\\binom{p}{2}$ even.",
+   "abs": "https://arxiv.org/abs/2612.11800",
+   "pdf": "https://arxiv.org/pdf/2612.11800"
+  },
+  {
+   "id": "2612.13314",
+   "type": "new",
+   "title": "Preorder-Filter Polytopes: Lattice-Point Enumeration, Magic Positivity, and Beyond",
+   "authors": [
+    "Warut Thawinrak"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "27 pages",
+   "abstract": "We introduce preorder-filter polytopes as a generalization of the preorder polytopes originally defined by Athanasiadis and Chapoton, and investigate their lattice-point enumeration. Building on the author's previous work on type B generalized permutohedra, we establish a lattice-point counting formula that allows us to deduce magic positivity for a subfamily encompassing several important classes of polytopes, including preorder polytopes and Pitman-Stanley polytopes. As a consequence, we obtain the real-rootedness of the $h^*$-polynomials of all polytopes in this subfamily. Moreover, our formula gives rise to a descent interpretation of the $h^*$-polynomials of preorder polytopes, and enables us to settle three conjectures of Athanasiadis and Chapoton. We further demonstrate how this descent interpretation unifies and establishes the real-rootedness of several descent polynomials, including Eulerian polynomials and descent polynomials of parking functions and some generalized parking functions. Finally, we formulate two conjectures on the real-rootedness of $h^*$-polynomials for broader classes of polytopes.",
+   "abs": "https://arxiv.org/abs/2612.13314",
+   "pdf": "https://arxiv.org/pdf/2612.13314"
+  },
+  {
+   "id": "2612.12629",
+   "type": "new",
+   "title": "A discrete wavefront construction for the no-three-in-line problem",
+   "authors": [
+    "Thomas Prellberg"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "8 pages, including the C++17 verification program",
+   "abstract": "I give a computer-assisted proof that the $n\\times n$ integer grid contains $(1.5050371-o(1))n$ points with no three collinear. A sweep with at most one trial per site reduces the problem to two inequalities. I verify them for a suitably scaled $6\\times6$ array of integers.",
+   "abs": "https://arxiv.org/abs/2612.12629",
+   "pdf": "https://arxiv.org/pdf/2612.12629"
+  },
+  {
+   "id": "2612.12879",
+   "type": "new",
+   "title": "The asymptotic diagonal Ramsey number of fans",
+   "authors": [
+    "Shaonan Mi",
+    "Ye Wang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "22 pages",
+   "abstract": "Let $F_n$ be the fan consisting of $n$ triangles sharing a single vertex. DeBiasio and Wimbish proved that $(3+\\sqrt{3})n-8 < r(F_n)\\le(5+\\varepsilon)n$ for every $\\varepsilon>0$ and $n\\ge 384/\\varepsilon^2$. In this paper, we show that $r(F_n)=(3+\\sqrt{3}+o(1))n$.",
+   "abs": "https://arxiv.org/abs/2612.12879",
+   "pdf": "https://arxiv.org/pdf/2612.12879"
+  },
+  {
+   "id": "2612.13204",
+   "type": "new",
+   "title": "Gamma-positivity of inverse descent polynomials with a fixed pinnacle set",
+   "authors": [
+    "Hongyue Tang",
+    "Xue Yan"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "An inverse descent polynomial enumerates permutations by the number of descents of their inverses. Gessel and Zhuang conjectured that these polynomials are $\\gamma$-positive for permutations with a fixed number of peaks and for permutations with a fixed pinnacle set. We prove the second conjecture using decreasing binary trees and compatible polynomials, and deduce the first as a corollary.",
+   "abs": "https://arxiv.org/abs/2612.13204",
+   "pdf": "https://arxiv.org/pdf/2612.13204"
+  },
+  {
+   "id": "2612.12759",
+   "type": "new",
+   "title": "Minimum $d$-degree thresholds for colour-biased Hamilton $\\ell$-cycles in hypergraphs",
+   "authors": [
+    "Lin Sun"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We prove that, for $k\\ge3$ and $1\\le\\ell\\le d<k$, the asymptotic minimum $d$-degree threshold for a Hamilton $\\ell$-cycle with linear colour discrepancy in red--blue $k$-graphs coincides with the corresponding uncoloured threshold. More precisely, let $\\tau_{k,d,\\ell}$ denote the uncoloured threshold. For every $\\alpha>0$ and all sufficiently large $n$ with $(k-\\ell)\\mid n$, every red--blue $k$-graph $H$ on $n$ vertices with $\\delta_d(H)\\ge(\\tau_{k,d,\\ell}+\\alpha)\\binom{n-d}{k-d}$ contains a Hamilton $\\ell$-cycle with at least $n/(2(k-\\ell))+c_{k,\\ell}\\alpha n$ edges of one colour, where $c_{k,\\ell}>0$ depends only on $k$ and $\\ell$. For loose Hamilton cycles, this answers a question of Gishboliner, Glock and Sgueglia on the minimum codegree threshold. It also confirms the conjecture of Behague, Clemen, Hyde and Morrison that the asymptotic relative minimum vertex-degree threshold for colour-biased loose Hamilton cycles in $3$-graphs is $7/16$. The two thresholds can differ when $d<\\ell$. For Hamilton $2$-cycles in $4$-graphs, we show that the uncoloured relative minimum vertex-degree threshold is at most $3/5$, while the red--blue threshold is at least $175/256$.",
+   "abs": "https://arxiv.org/abs/2612.12759",
+   "pdf": "https://arxiv.org/pdf/2612.12759"
+  },
+  {
+   "id": "2612.12470",
+   "type": "new",
+   "title": "A power improvement of the Hammersley--Welsh bound for square-lattice self-avoiding walks",
+   "authors": [
+    "ZeHua Lu"
+   ],
+   "categories": [
+    "math.CO",
+    "math.PR"
+   ],
+   "primary": "math.CO",
+   "comments": "12 pages",
+   "abstract": "Let $c_n$ count nearest-neighbour self-avoiding walks of length $n$ from the origin of the square lattice, and let $\\mu$ be the connective constant. We prove that $\\log(c_n/\\mu^n)=o(n^{1/3})$ as $n\\to\\infty$ through all positive integers. The main estimate bounds the logarithm of the walk susceptibility by a constant times the square root of the expected height accumulated by a killed critical bridge renewal process. At an opened junction in the Hammersley--Welsh decomposition, neighbouring branches preserve their horizontal order at common renewal levels strictly below both remote ends, measured from the junction. The probability of satisfying this order constraint offsets a renewal factor in the count of middle bridges. An exponential tilt in the bridge height and qualitative sub-ballisticity then give the counting bound.",
+   "abs": "https://arxiv.org/abs/2612.12470",
+   "pdf": "https://arxiv.org/pdf/2612.12470"
+  },
+  {
+   "id": "2612.12817",
+   "type": "new",
+   "title": "Extremal problems for nonbacktracking Kemeny's constant",
+   "authors": [
+    "Wei Li",
+    "Wensheng Sun",
+    "Yujun Yang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $G$ be a connected simple undirected graph of order $n$ and size $m$ such that $\\delta(G)\\ge 2$ and $G$ is not a cycle. A nonbacktracking random walk on $G$ is a random walk in which, at each step, the walker is not permitted to return to the vertex occupied one step earlier. We study two Kemeny constants associated with this walk: the directed-edge constant $\\KV(G)$ and the vertex first-hitting-time constant $\\KV(G)$. The former is the expected time to first reach a uniformly chosen target directed edge from any fixed initial directed edge, where the two orientations of each edge of $G$ are regarded as distinct states. The latter is the expected first hitting time of a target vertex when the initial and target vertices are sampled independently with probabilities proportional to their degrees and the first step is chosen uniformly among the neighbors of the initial vertex. In this paper, we obtain a cubic lower bound for $\\KV(G)$ from graphs consisting of two cliques joined by a chain of four-cycles. This gives a negative answer to the question raised by Breen et al. (2026) of whether $\\KV(G)$ always admits an $O(n^2)$ upper bound. We also prove that $\\KV(G)\\le 1+\\KE(G)$, which yields a cubic lower bound for $\\KE(G)$ from the same construction. Furthermore, we establish the universal upper bound $\\KE(G)\\le 18mn$. Consequently, the maximum of each constant over all such graphs of order $n$ is $\\Theta(n^3)$. This also resolves the extremal growth question raised by Breen et al. (2023), who asked whether quadratic growth is the largest possible order.",
+   "abs": "https://arxiv.org/abs/2612.12817",
+   "pdf": "https://arxiv.org/pdf/2612.12817"
+  },
+  {
+   "id": "2612.12823",
+   "type": "new",
+   "title": "Grünbaum's Edge-Coloring Conjecture Fails in Every Orientable Genus at Least Three",
+   "authors": [
+    "Austin Ulrigg"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We disprove Grünbaum's edge-coloring conjecture for the orientable surfaces of genera three and four. We construct a cubic graph on 54 vertices with a polyhedral embedding in genus three and no proper 3-edge-coloring. It is obtained by taking successive dot products of a Blanuša snark on 18 vertices with two copies of a 20-vertex snark. Replacing one vertex of this graph by the Heawood graph minus a vertex gives a 66-vertex counterexample in genus four, and repeating the replacement gives a counterexample on $54+12(g-3)$ vertices in every genus $g\\geq 3$. We also describe further counterexamples, one on 64 vertices in genus three and one on 76 vertices in genus four. Kochol had earlier found counterexamples in every genus at least five, and genus two is now the only open case.",
+   "abs": "https://arxiv.org/abs/2612.12823",
+   "pdf": "https://arxiv.org/pdf/2612.12823"
+  },
+  {
+   "id": "2612.12147",
+   "type": "cross",
+   "title": "Quantitative bounds for corners with a perfect-power difference",
+   "authors": [
+    "Xuancheng Shao",
+    "Laurence Wijaya"
+   ],
+   "categories": [
+    "math.NT",
+    "math.CO"
+   ],
+   "primary": "math.NT",
+   "comments": "13 pages",
+   "abstract": "Fix an integer $k\\geq 2$. We show that if $A\\subset [N]^2$ contains no corner $(x,y),(x+z^k,y),(x,y+z^k)$ with $z$ a positive integer, then $|A|\\leq N^2\\exp(-(\\log\\log\\log N)^{c_k})$ for some $c_k>0$ and all sufficiently large $N$. The proof combines the inverse theorem of Kravitz, Kuca and Leng for polynomial corners with an energy increment on square grids in $[N]^2$ whose common differences are perfect $k$-th powers.",
+   "abs": "https://arxiv.org/abs/2612.12147",
+   "pdf": "https://arxiv.org/pdf/2612.12147"
+  },
+  {
+   "id": "2612.12043",
+   "type": "new",
+   "title": "Making Every Graph Clustered",
+   "authors": [
+    "Yongchun Lu",
+    "Ao Fan",
+    "Liying Kang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "Lean formalization available at this https URL",
+   "abstract": "A cluster graph is a disjoint union of cliques, or equivalently, a graph containing no induced copy of the three-vertex path $P_3$. For a graph $G$ on $n$ vertices, let $\\tau(G)$ denote the minimum number of edge additions and deletions required to transform $G$ into a cluster graph, and let $P(G)$ denote the number of induced copies of $P_3$ in $G$. The induced graph removal lemma of Alon, Fischer, Krivelevich, and Szegedy~[\\emph{Combinatorica} \\textbf{20} (2000), 451--476] implies that if $\\tau(G)\\ge\\varepsilon n^2$, then $P(G)\\ge c(\\varepsilon)n^3$ for some $c(\\varepsilon)>0$ depending only on $\\varepsilon$. Goldreich and Ron~[\\emph{SIAM Journal on Computing} \\textbf{40} (2011), 534--566] subsequently showed that one can take $c(\\varepsilon)=\\Omega(\\varepsilon^2)$, establishing that $\\tau(G)^2\\le CnP(G)$ for an absolute constant $C$. In this paper, we prove that $\\tau(G)^2\\le nP(G)$ for every $n$-vertex graph $G$ and that the constant $1$ is best possible. Moreover, although computing $\\tau(G)$ is NP-hard, we give a deterministic algorithm that, in time $O(n^5)$, turns $G$ into a cluster graph using at most $\\sqrt{nP(G)}$ edge modifications. Both results follow from an identity that holds for every vertex partition of $G$ and is based on four local operations. Furthermore, by developing a graphon analogue of these operations, we completely characterize the asymptotic equality cases of $\\tau(G)^2\\le nP(G)$ when $\\tau(G)/n^2$ tends to a positive limit. Specifically, let $G$ be a graph on $n$ vertices with $\\tau(G)/n^2=\\delta+o(1)$ for some constant $\\delta>0$. We prove that $\\tau(G)^2=(1+o(1))nP(G)$ if and only if $\\delta=1/(4k)$ for some integer $k\\ge1$ and, after deleting $o(n^2)$ edges, $G$ is a disjoint union of $k$ quasirandom graphs of density $1/2$, each on $(1/k+o(1))n$ vertices.",
+   "abs": "https://arxiv.org/abs/2612.12043",
+   "pdf": "https://arxiv.org/pdf/2612.12043"
+  },
+  {
+   "id": "2612.12391",
+   "type": "new",
+   "title": "A $B_2$ Bailey Lemma and expansions for $D_3^{(2)}$ CMPP partitions",
+   "authors": [
+    "Xiangyu Ding",
+    "Lisa Hui Sun"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We prove the four Andrews--Gordon-type identities conjectured by Kanade, Russell, Tsuchioka and Warnaar in their study of the coloured partitions introduced by Capparelli, Meurman, A.~Primc and M.~Primc. We derive an inversion formula for $B_2$ Bailey pairs and use it to construct a unit pair to start the iteration of the $B_2$ Bailey lemma. A weighted Bailey pair also gives a multiple-sum expansion for each product in the $n=2$ case of Primc's $\\mathcal D$ conjecture.",
+   "abs": "https://arxiv.org/abs/2612.12391",
+   "pdf": "https://arxiv.org/pdf/2612.12391"
+  },
+  {
+   "id": "2612.12457",
+   "type": "new",
+   "title": "Disjoint cycles of different lengths in digraphs of minimum outdegree three",
+   "authors": [
+    "Duy Hieu Do"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We classify finite strong simple digraphs of minimum outdegree at least three that admit positive vertex weights under which every two vertex-disjoint directed cycles have equal weight. They are precisely acyclic replacements of the seven-vertex Paley tournament, the eight-vertex exception, and the cyclic digon family. Each replacement has one entry, every nonsink has at least three internal outneighbors, and every entry-to-sink path has the same weight across all replacements. No indegree or cycle-factor assumption is required. For ordinary cycle lengths, the replacements are layered with a common height m. Their girths are exactly 2m or 3m, and the smallest strong ordinary-length exception without a cycle factor has sixteen vertices and is unique. The cycle-factor specialization confirms Tan's classification conjecture and the Henning-Yeo conjecture for bipartite three-diregular digraphs, with a weighted extension of the latter. The proof combines the earlier regular classifications with a reduction of maximum cycle packings to exceptional cores. Return signatures and intersecting cycles of unequal lengths determine the attachments of all uncovered vertices.",
+   "abs": "https://arxiv.org/abs/2612.12457",
+   "pdf": "https://arxiv.org/pdf/2612.12457"
+  },
+  {
+   "id": "2612.12778",
+   "type": "new",
+   "title": "Maximal cliques in random graphs and hypergraphs: asymptotic enumeration, oscillations, localisation, and concentration",
+   "authors": [
+    "Olivier Bodini (LAGA)"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We study the number M (r) n of maximal cliques of the random r-uniform hypergraph G (r) (n, p), where r $\\ge$ 2 and p $\\in$ ]0, 1[ are fixed; r = 2 is the Erdős-R{é}nyi random graph G(n, p). For graphs, we determine E(M n ) up to a factor 1 + o(1) as an explicit finite lattice sum, refining the estimate of Sakurai and Tokushige; we show that ln E(M n ) oscillates at the scale ln ln n, that almost all maximal cliques have one of two consecutive sizes close to log n -log log log n, where log = log 1/p , and that M n is concentrated. For hypergraphs with r $\\ge$ 3, the picture is different. Let K n be the real solution of ln(1/p) (___ Kn r-1 )___ = ln n. We show that almost all maximal cliques have size n ) up to a factor 1 + o(1) as a sum of two explicit terms, and we show that ln E(M (r) n ) oscillates at the much larger scale (ln n) (r-2)/(r-1) , with a profile 1 2 $\\theta$(1 -$\\theta$) in the fractional part $\\theta$ of K n . The leading term is r-1 r (___ (r-1)! ln(1/p) )___ 1/(r-1) (ln n) r/(r-1) , which disproves a conjecture of Sakurai and Tokushige for every r $\\ge$ 3. Finally, M (r) n /E(M (r) n ) $\\rightarrow$ 1 in L 1 for every r $\\ge$ 2.",
+   "abs": "https://arxiv.org/abs/2612.12778",
+   "pdf": "https://arxiv.org/pdf/2612.12778"
+  },
+  {
+   "id": "2612.12882",
+   "type": "new",
+   "title": "A third of the way from 3 to 2: An improved upper bound for Tuza's conjecture",
+   "authors": [
+    "Nguyen Minh Vuong"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "22 pages",
+   "abstract": "For a finite simple graph $G$, let $\\nu(G)$ be the maximum number of pairwise edge-disjoint triangles and let $\\tau(G)$ be the minimum number of edges meeting every triangle. Tuza conjectured that $\\tau(G)\\le 2\\nu(G)$, and the elementary upper bound is $\\tau(G)\\le 3\\nu(G)$. We prove that $\\tau(G)\\le \\frac{8}{3}\\nu(G)$, improving the factors $66/23$ of Haxell (1999) and $165/59$ of Wang (2026). We choose a maximum triangle packing and two auxiliary packings by lexicographic maximization. Local exchanges constrain how the remaining triangles meet these packings. These constraints yield five covers through vertex colorings, a bipartite matching, page replacements, and a covering lemma for marked packings. A weighted sum of four inequalities for their sizes gives the bound.",
+   "abs": "https://arxiv.org/abs/2612.12882",
+   "pdf": "https://arxiv.org/pdf/2612.12882"
+  },
+  {
+   "id": "2612.12372",
+   "type": "new",
+   "title": "An Asymptotic Form of the Hadamard Conjecture",
+   "authors": [
+    "Caden Young"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "For every positive integer $n$ divisible by four, we construct a partial Hadamard matrix with $n$ columns and $n-O(n^{3/4})$ rows. Equivalently, there exist $n-O(n^{3/4})$ pairwise orthogonal vectors in $\\{-1,1\\}^n$. This establishes an asymptotic form of the Hadamard conjecture.",
+   "abs": "https://arxiv.org/abs/2612.12372",
+   "pdf": "https://arxiv.org/pdf/2612.12372"
+  },
+  {
+   "id": "2612.12632",
+   "type": "new",
+   "title": "Paths and cycles through independent sets and their neighbours",
+   "authors": [
+    "Zhen Liu",
+    "Caihong Yang",
+    "Qinghou Zeng"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "More than forty years ago, Thomassen conjectured that every $k$-connected graph $G$ with independence number $\\alpha(G)\\ge k\\ge 2$ contains a cycle through $k$ independent vertices and all their neighbours. We prove a stronger form of this conjecture, thereby settling it in full. Moreover, our method extends to a related problem on longest paths and settles Woodall's path conjecture: for $k\\ge 1$, if a $k$-connected graph $G$ has no spanning path, then every longest path $P$ satisfies $\\alpha(G-V(P))\\le\\alpha(G)-k-1$.",
+   "abs": "https://arxiv.org/abs/2612.12632",
+   "pdf": "https://arxiv.org/pdf/2612.12632"
+  },
+  {
+   "id": "2612.12625",
+   "type": "new",
+   "title": "Counting nonnegative $k$-sums: The Manickam--Miklós--Singhi conjecture and beyond",
+   "authors": [
+    "Jie Wen",
+    "Benjian Lv"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Nearly forty years ago, Manickam, Miklós and Singhi conjectured that for $n\\geq4k$ \\mbox{every} sequence of $n$ real numbers with nonnegative sum has at least $\\binom{n-1}{k-1}$ subsequences of length $k$ whose sum is also nonnegative. The problem originated in the study of association schemes and has connections with fractional matchings in uniform hypergraphs and with tail probabilities for weighted Bernoulli sums. In this paper, we prove the conjecture. Moreover, we go beyond by replacing $4$ with a smaller absolute constant for all sufficiently large $k$. In both ranges we characterize all sequences achieving the minimum. Our proofs draw on classical algebraic methods for the Johnson scheme, fourth moment arguments inspired by the work of Kwan and Wigderson, and techniques from Ling's breakthrough on Samuels' conjecture. Our arguments also give two tail bounds for weighted Bernoulli sums, one sharpening a result of Alon, Emek, Feldman and Tennenholtz, and the other making substantial progress towards a conjecture of Milojević and Sudakov. In addition, our results yield progress on edge thresholds for perfect fractional matchings in uniform hypergraphs, the distributed storage allocation problem, and the Ahlswede--Khachatrian conjecture on cone independence.",
+   "abs": "https://arxiv.org/abs/2612.12625",
+   "pdf": "https://arxiv.org/pdf/2612.12625"
+  },
+  {
+   "id": "2612.12640",
+   "type": "new",
+   "title": "Almost All Vertex-Transitive Graphs and Digraphs Are Hamiltonian",
+   "authors": [
+    "Jie Han",
+    "Jiale Yang",
+    "Hui Zhou"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "5 pages",
+   "abstract": "We prove that almost all isomorphism classes of finite vertex-transitive graphs are Hamiltonian. This is a counting analogue of Thomassen's conjecture. We also prove that almost all isomorphism classes of finite vertex-transitive digraphs contain a directed Hamilton cycle.",
+   "abs": "https://arxiv.org/abs/2612.12640",
+   "pdf": "https://arxiv.org/pdf/2612.12640"
+  },
+  {
+   "id": "2612.13430",
+   "type": "new",
+   "title": "The spectral bound is sharp for the chromatic number of $E_8$",
+   "authors": [
+    "Tobias Metzlaff"
+   ],
+   "categories": [
+    "math.CO",
+    "math.AG"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "The Weyl group of a crystallographic root system has a multiplicative action on the compact torus. The orbit space of this action is a compact basic semi-algebraic set. We extend the unified and explicit polynomial description in terms of Hermite quadratic forms to the Weyl groups associated to root systems of type $F_4$, $E_6$, $E_7$, and $E_8$. This enables a proof for sharpness of the spectral bound for the chromatic number of the $E_8$ lattice.",
+   "abs": "https://arxiv.org/abs/2612.13430",
+   "pdf": "https://arxiv.org/pdf/2612.13430"
+  }
+ ],
+ "surveys": [
+  {
+   "id": "2612.12658",
+   "type": "new",
+   "title": "Skew and symmetric Hadamard matrices",
+   "authors": [
+    "Dragomir Ž. Đoković",
+    "Ilias S. Kotsireas",
+    "Kishan Kumar",
+    "Pádraig Ó Catháin",
+    "Jennifer Seberry"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "23 pages, 8 tables",
+   "abstract": "A Hadamard matrix $H$ is skew if $H + H^{\\top} = 2I$ and symmetric if $H = H^{\\top}$. Matrices of both kinds are conjectured to exist at every order divisible by $4$, and both arise as inputs to recursive constructions of Hadamard matrices. We survey the known constructions, and tabulate the existence of skew and symmetric Hadamard matrices of every order up to $10\\,000$, updating the census produced by Đoković and Seberry in May 2025.",
+   "abs": "https://arxiv.org/abs/2612.12658",
+   "pdf": "https://arxiv.org/pdf/2612.12658"
+  },
+  {
+   "id": "2612.12881",
+   "type": "new",
+   "title": "A zero-sum jump system on a digraph",
+   "authors": [
+    "Matt DeVos",
+    "Yiming Li"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "There is a natural zero-sum jump system associated with a digraph (or a digraph with upper and lower bounds on the edges) that appears implicitly in some well-known classical theorems of Hoffman and Edmonds-Giles. This jump system appears explicitly in Murota's more recent theory of discrete convex analysis, which extends these classical results. This paper aims to give a gentle introduction to this jump system for the graph theorist. We give a new short proof of a theorem of Lovász characterizing when $\\zero$ lies in a zero-sum jump system. Then (following Murota) we show how this implies several results on digraphs including Hoffman's circulation theorem and a generalization due to Edmonds and Giles.",
+   "abs": "https://arxiv.org/abs/2612.12881",
+   "pdf": "https://arxiv.org/pdf/2612.12881"
+  }
+ ],
+ "listed_new": 53,
+ "listed_cross": 22
+}
