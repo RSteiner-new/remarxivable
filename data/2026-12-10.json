@@ -1,0 +1,547 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T07:04:49Z",
+ "status": "final",
+ "source": "https://arxiv.org/list/math.CO/new",
+ "screened": 65,
+ "screened_new": 48,
+ "screened_cross": 17,
+ "scored": 65,
+ "shown": 30,
+ "order": "random",
+ "papers": [
+  {
+   "id": "2612.15027",
+   "type": "cross",
+   "title": "On restrictions of $K(π,1)$-arrangements",
+   "authors": [
+    "Paul M{ü}cksch"
+   ],
+   "categories": [
+    "math.AT",
+    "math.AG",
+    "math.CO"
+   ],
+   "primary": "math.AT",
+   "comments": "15 pages, 3 figures",
+   "abstract": "We study fundamental groups of complex hyperplane arrangements with respect to the restriction operation. This yields a new test for the $K(\\pi,1)$-property which we apply to arrangements previously not known to be aspherical or not. We show that there are complexified real (inductively) factored arrangements of rank at least $4$ which are not $K(\\pi,1)$-arrangements, settling a problem posed by Falk and Randell and there are ideal subarrangements of Weyl arrangements which are not aspherical, providing counterexamples to a conjecture by Amend and Röhrle. This in turn implies by a localization argument that there are extended Shi and Catalan arrangements which are not $K(\\pi,1)$. Moreover, we show that another recent necessary condition due to Yoshinaga is preserved by restrictions. The fact that all other known sufficient and necessary criteria for asphericity are preserved by restriction leads to the problem whether asphericity is actually hereditary among arrangements.",
+   "abs": "https://arxiv.org/abs/2612.15027",
+   "pdf": "https://arxiv.org/pdf/2612.15027"
+  },
+  {
+   "id": "2612.14138",
+   "type": "new",
+   "title": "Slicing the hypercube requires $n^{8/9}$ hyperplanes",
+   "authors": [
+    "Xinyuan Xie"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.CC",
+    "math.PR"
+   ],
+   "primary": "math.CO",
+   "comments": "10 pages",
+   "abstract": "We prove that every collection of hyperplanes slicing all edges of the $n$-dimensional hypercube has size $\\Omega(n^{8/9}/(\\log n)^C)$ for an absolute constant $C>0$. We construct a point on a face of the cube and round it to a vertex at which every incident edge of the face is unsliced.",
+   "abs": "https://arxiv.org/abs/2612.14138",
+   "pdf": "https://arxiv.org/pdf/2612.14138"
+  },
+  {
+   "id": "2612.14976",
+   "type": "new",
+   "title": "The optimal binding function for $(P_5,W_4)$-free graphs",
+   "authors": [
+    "Di Wu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We use $P_k$ and $C_k$ to denote a {\\em path} and a {\\em cycle} on $k$ vertices, respectively. For two vertex-disjoint graphs $H$ and $F$, let $H + F$ denote their {\\em join}. The {\\em 4-wheel} is the graph $W_4=K_1+C_4$. Let $G$ be a $(P_5,W_4)$-free graph. Char and Karthick proved that $\\chi(G)\\le\\frac{3}{2}\\omega(G)$ [Discrete Math. 345 (2022) 112795] and conjectured that $\\chi(G)\\le\\lceil\\frac{10\\omega(G)}{7}\\rceil$ [Discrete Appl. Math. 364 (2025) 99--119]. In this paper, we show that for every integer $k\\ge1$, the largest possible value of $\\chi(G)$ when $\\omega(G)=k$ is $\\lfloor\\frac{3k}{2}\\rfloor$. For $k\\ge2$, the complement of the Andrásfai graph on $3k-1$ vertices attains this bound. When $k=14$, this graph needs 21 colors, disproving the conjectured bound of 20.",
+   "abs": "https://arxiv.org/abs/2612.14976",
+   "pdf": "https://arxiv.org/pdf/2612.14976"
+  },
+  {
+   "id": "2612.14379",
+   "type": "cross",
+   "title": "Degree-one generation of the cohomology rings of graph configuration spaces",
+   "authors": [
+    "Byung Hee An"
+   ],
+   "categories": [
+    "math.AT",
+    "math.CO"
+   ],
+   "primary": "math.AT",
+   "comments": "45 pages, 13 figures",
+   "abstract": "We classify when the cohomology ring of an unordered graph configuration space is generated in degree one, for every finite connected graph with at least one edge, every particle number, and every nonzero commutative coefficient ring with identity. The complete topological obstruction sets are empty for at most two particles, consist of seven graphs for three particles and two graphs for four particles, and reduce to a single graph for every particle number at least five. The same classification holds over all such coefficient rings, and every failure is detected in degree two. We also describe the allowed graphs by cutting separating edges with essential vertices on both sides, retaining the pendant ends. Apart from the interval and circle, the resulting pieces have a feedback point or are subdivisions of $\\mathsf K_4$ with possible pendant edges at three particles; they are generalized suns or elementary bunches of grapes at four particles; and they are elementary bunches of grapes at five or more particles. Consequently, generation at every particle number is equivalent to being a bunch of grapes, and it suffices to test five particles. The proofs combine integral cup evaluations, homology bases, and gluing along the cut edges.",
+   "abs": "https://arxiv.org/abs/2612.14379",
+   "pdf": "https://arxiv.org/pdf/2612.14379"
+  },
+  {
+   "id": "2612.15013",
+   "type": "new",
+   "title": "Counterexamples to Füredi's exponent conjecture",
+   "authors": [
+    "Norihide Tokushige"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.IT"
+   ],
+   "primary": "math.CO",
+   "comments": "6 pages",
+   "abstract": "For an integer $k\\ge1$ and $L\\subset\\{0,\\ldots,k-1\\}$, let $m(n,k,L)$ denote the largest size of a family of $k$-subsets of an $n$-element set whose distinct two members have intersection sizes in $L$. A $(k,L)$-closure system on a $k$-element set $U$ is an intersection-closed family $\\mathcal C\\subset2^U$ containing $U$ such that every proper member has size in $L$. Its rank is the minimum size of a subset of $U$ contained in no proper member of $\\mathcal C$, and ${\\rm rk}(k,L)$ is the maximum rank of such systems. For every $j\\geq 1$, we construct explicit pairs $(k_j,L_j)$ such that ${\\rm rk}(k_j,L_j)=2j$ and $m(n,k_j,L_j)=\\Theta_j(n^{4j/3})$. For $j\\geq2$, these pairs disprove Füredi's exponent conjecture that $m(n,k,L)=\\Omega_k(n^{{\\rm rk}(k,L)-1+\\epsilon})$ for some $\\epsilon=\\epsilon(k,L)>0$.",
+   "abs": "https://arxiv.org/abs/2612.15013",
+   "pdf": "https://arxiv.org/pdf/2612.15013"
+  },
+  {
+   "id": "2612.14290",
+   "type": "new",
+   "title": "Vertex-distinguishing edge and total colorings of graphs",
+   "authors": [
+    "Wen He"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "92 pages. Main results: vertex-distinguishing chromatic index of regular bipartite graphs and total colorings",
+   "abstract": "Let G be a finite simple graph. For each vertex v, let E_G(v) denote the set of edges incident with v. A proper edge-q-coloring assigns a color from {1,...,q} to each edge so that adjacent edges receive distinct colors. We call it vertex-distinguishing if the color-sets {f(e) : e in E_G(v)} are pairwise distinct. When such a coloring exists, let chi'_vd(G) denote the minimum number of colors in a vertex-distinguishing proper edge-coloring of G. Write n_j(G) for the number of vertices of degree j. For a graph with at most one isolated vertex, let k(G) be the least nonnegative integer q with C(q,j) >= n_j(G) for all j >= 0. For every connected d-regular bipartite graph G with no isolated edge, we prove that k(G) <= chi'_vd(G) <= k(G)+1. This proves the conjecture of Burris and Schelp for this class. We also prove that every connected graph G of order at least three satisfies chi'_vd(G) <= 2k(G). For any graph of minimum degree delta(G) >= 3, we prove chi'_vd(G) <= 2k(G)-delta(G)+3. A proper total-q-coloring f assigns a color from {1,...,q} to each vertex and each edge so that adjacent vertices, adjacent edges, and incident vertex-edge pairs receive distinct colors. We call f vertex-distinguishing if the total color-sets s_f(v) = {f(v)} union {f(e) : e in E_G(v)} are pairwise distinct. Let chi''_vd(G) denote the minimum number of colors in a vertex-distinguishing proper total-coloring of G, and let k_t(G) be the least nonnegative integer q with C(q,j+1) >= n_j(G) for all j >= 0. We prove that every nonempty graph G satisfies chi''_vd(G) <= 2k_t(G)-1. Writing Delta = Delta(G) for the maximum degree, we also prove that chi''_vd(G) = k_t(G) whenever k_t(G) >= 3 Delta^2 + 5 Delta + 1. In particular, equality holds for graphs of bounded maximum degree and sufficiently large order.",
+   "abs": "https://arxiv.org/abs/2612.14290",
+   "pdf": "https://arxiv.org/pdf/2612.14290"
+  },
+  {
+   "id": "2612.14642",
+   "type": "new",
+   "title": "The Tensor Rank of the $n \\times n$ Determinant over $\\mathbb{F}_2$ is $2^n - n$",
+   "authors": [
+    "Iaroslav Ragel"
+   ],
+   "categories": [
+    "math.CO",
+    "math.RA"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We determine the exact tensor rank of the $n \\times n$ determinant and permanent tensors over $\\mathbb{F}_2$ for every integer $n \\ge 1$: $\\operatorname{Trank}_{\\mathbb{F}_2}(\\det_n) = \\operatorname{Trank}_{\\mathbb{F}_2}(\\operatorname{per}_n) = 2^n - n$. The upper bound $2^n - n$ was established by Houston, Goucher, and Johnston (2024), who also verified equality for $n = 4$ via a $357$ core-hour computer search while leaving a multiplicative $\\Theta(\\sqrt{n})$ asymptotic gap for general $n$. Our matching lower bound is proved without exhaustive brute-force computer search by bounding the support size of rank-1 tensors over $\\operatorname{GL}_n(\\mathbb{F}_2)$ via an exact evaluation of additive character sums on $\\operatorname{GL}_n(\\mathbb{F}_2)$.",
+   "abs": "https://arxiv.org/abs/2612.14642",
+   "pdf": "https://arxiv.org/pdf/2612.14642"
+  },
+  {
+   "id": "2612.15401",
+   "type": "new",
+   "title": "Size-Ramsey for bounded-degree graphs via containers",
+   "authors": [
+    "Marcelo Campos",
+    "Gabriel Dahia",
+    "João Pedro Marciano",
+    "Guilherme O. Mota"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "25 pages",
+   "abstract": "For every fixed $\\Delta \\ge 3$ and $t \\ge 2$, we prove that the size-Ramsey number of any $n$-vertex graph $H$ with maximum degree $\\Delta$ satisfies $$\\hat{r}_t(H) \\le n^{2-2/\\Delta+O(\\Delta^{-2})}.$$ This result extends the previous bound of $n^{3/2+o(1)}$ for $\\Delta = 3$ from two to any fixed number of colours, and improves the best known exponent for any $\\Delta \\ge 4$. Our method, which is based on a recent container lemma of Campos and Cheng, also establishes that if $p \\ge C N^{-2/(\\Delta+2)}$ and $N \\ge Cn$ for a constant $C > 0$, then with high probability every $t$-colouring of the edges of $G(N, p)$ has a colour class which contains every $n$-vertex graph with maximum degree $\\Delta$. This is tight up to a constant factor, and resolves a conjecture of Conlon.",
+   "abs": "https://arxiv.org/abs/2612.15401",
+   "pdf": "https://arxiv.org/pdf/2612.15401"
+  },
+  {
+   "id": "2612.14684",
+   "type": "new",
+   "title": "The Szabó-Tardos Problem on 2-dimensional Erdős-Szekeres Theorem",
+   "authors": [
+    "Haitao Cao"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "For an integer $n\\ge 1$, let $m(n,2)$ be the minimum, over all sequences of $n$ planar vectors with distinct entries in each coordinate, of the largest size of a subsequence avoiding one of the four sign patterns of pairwise coordinate differences. It is known that $m(n,2)=\\Omega(n^{1/2})$ and $m(n,2)=O(n^{5/8})$. Answering an old question of Szabó and Tardos, we show that $\\dfrac{m(n,2)}{\\sqrt{n}}\\to \\infty$ as $n \\to \\infty$. Our proof combines Dilworth's theorem with graph removal lemma.",
+   "abs": "https://arxiv.org/abs/2612.14684",
+   "pdf": "https://arxiv.org/pdf/2612.14684"
+  },
+  {
+   "id": "2612.14795",
+   "type": "new",
+   "title": "The Optimal Constant for the Kadison-Singer Problem",
+   "authors": [
+    "Zhao Song",
+    "Song Yue"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "The Kadison--Singer problem [KS59] was proposed in 1959 and resolved by Marcus, Spielman, and Srivastava [MSS15b] in 2013. The Kadison--Singer problem has many equivalent formulations. In this work, we consider two major formulations in discrepancy theory. The first is Weaver's partition formulation [Wea04]. If $u_1,\\ldots,u_n\\in\\mathbb C^d$ satisfy $\\sum_{i=1}^n u_i u_i^*=I_d$ and $\\|u_i\\|^2\\leq\\epsilon$ for every $i$, there is a partition of $[n]$ into two sets $S_1$ and $S_2$ such that $ \\max_{j\\in[2]}\\|\\sum_{i\\in S_j}u_i u_i^*-\\frac{1}{2} I_d\\|\\leq C_{\\mathrm W}\\sqrt\\epsilon. $ The second is the rank-one matrix signing formulation of Kyng, Luh, and Song [KLS20]. For rank-one Hermitian matrices $A_1,\\ldots,A_n\\in\\mathbb C^{d\\times d}$, there are signs $\\varepsilon_1,\\ldots,\\varepsilon_n\\in\\{-1,1\\}$ such that $ \\|\\sum_{i=1}^n\\varepsilon_i A_i\\|\\leq C_{\\mathrm{KLS}}\\|\\sum_{i=1}^n A_i^2\\|^{1/2} $. For the Weaver's partition formulation, we prove that the optimal constant is $1$. For the KLS rank-one matrix signing formulation, we prove that the optimal constant is $2$. We resolve an open problem posed in Song's Ph.D. thesis [Son19].",
+   "abs": "https://arxiv.org/abs/2612.14795",
+   "pdf": "https://arxiv.org/pdf/2612.14795"
+  },
+  {
+   "id": "2612.13854",
+   "type": "new",
+   "title": "Rota's basis conjecture for random trees",
+   "authors": [
+    "Marcus Kühn"
+   ],
+   "categories": [
+    "math.CO",
+    "math.PR"
+   ],
+   "primary": "math.CO",
+   "comments": "48 pages",
+   "abstract": "We show that the conclusion of Rota's basis conjecture holds with high probability for trees chosen independently and uniformly at random. More specifically, we show that if $\\mathcal{T}_1,\\ldots,\\mathcal{T}_{n-1}$ are trees chosen independently and uniformly at random among all spanning trees on a vertex set $V$ with $n$ elements, then, with probability $1-o(1)$, there exists a family $(e_{i,j})_{i,j\\in\\{1,\\ldots,n-1\\}}$ of edges such that for all $i\\in\\{1,\\ldots,n-1\\}$, the set $\\{e_{i,1},\\ldots,e_{i,n-1}\\}$ is the edge set of $\\mathcal{T}_i$ and such that for all $j\\in\\{1,\\ldots,n-1\\}$, the set $\\{e_{1,j},\\ldots,e_{n-1,j}\\}$ is the edge set of a spanning tree. This solves a problem of Sauermann. As part of our proof, we further obtain a deterministic version of our result for a large and natural class of pseudorandom families of trees. Our proof relies on reducing the question to a tripartite triangle decomposition problem. We then show that in weakly pseudorandom settings, triangle decompositions using only triangles from a prescribed collection exist.",
+   "abs": "https://arxiv.org/abs/2612.13854",
+   "pdf": "https://arxiv.org/pdf/2612.13854"
+  },
+  {
+   "id": "2612.14834",
+   "type": "new",
+   "title": "A Superquadratic Lower Bound on the Extension Complexity of the Spanning Tree Polytope",
+   "authors": [
+    "Nico Pelleriti",
+    "Sebastian Pokutta"
+   ],
+   "categories": [
+    "math.CO",
+    "math.OC"
+   ],
+   "primary": "math.CO",
+   "comments": "20 pages, 6 figures",
+   "abstract": "We prove that every extended formulation of the spanning tree polytope of the complete graph $K_n$ has $\\Omega(n^2\\log n)$ inequalities; explicitly, at least $\\bigl\\lfloor\\frac1{25}\\binom n2\\bigl(\\lfloor\\frac14\\log_2n\\rfloor-3\\bigr)\\bigr\\rfloor$ for all $n\\ge2^{20}$. This is the first lower bound on the (ordinary, not necessarily symmetric) extension complexity of this polytope that improves on the quadratic dimension bound; the best known upper bound remains $O(n^3)$, attained by the formulations of Wong and Martin. The proof is a weighted rectangle argument for the slack matrix of the subtour inequalities. We place a product measure of total mass $\\Theta(n^2\\log n)$ on pairs of subtour rows and double brooms, i.e., two stars whose centers are joined through a middle vertex, at $\\Theta(\\log n)$ dyadic scales, and show that every rectangle of the slack matrix without zero entries captures mass less than $25$. The cap combines Harris' inequality for the two connectivity tests of a double broom, an Erdős-Ko-Rado-type inequality for cross-intersecting families, and a telescoping sum over the scales. Since the rectangle covering number of the slack matrix is $O(n^2\\log n)$ by a result of Khoshkhah and Theis, the bound is the best possible for rectangle-based arguments, and our result shows that their covering is optimal up to a constant factor. The complete argument has been formalized in Lean 4 and is published in the Lemmata Repository.",
+   "abs": "https://arxiv.org/abs/2612.14834",
+   "pdf": "https://arxiv.org/pdf/2612.14834"
+  },
+  {
+   "id": "2612.15250",
+   "type": "new",
+   "title": "Chromatic Number of Graphs Excluding a Subdivision of a Complete Graph",
+   "authors": [
+    "Chun-Hung Liu",
+    "Jason Luo"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Hajós in the 1940s conjectured that every graph with no subdivision of $K_t$ is properly $(t-1)$-colorable. Erdős and Fajtlowicz disproved this conjecture by showing that some graph with no subdivision of $K_t$ requires $\\Omega(t^2/\\log t)$ colors. In this paper we prove the matching upper bound by showing that every graph with no subdivision of $K_t$ is $O(t^2/\\log t)$-colorable. It improves the $O(t^2)$ upper bound of Bollobás and Thomason and of Komlós and Szemerédi and confirms a conjecture of Fox, Lee and Sudakov.",
+   "abs": "https://arxiv.org/abs/2612.15250",
+   "pdf": "https://arxiv.org/pdf/2612.15250"
+  },
+  {
+   "id": "2612.14131",
+   "type": "new",
+   "title": "Orientable matroids representable only in characteristic $p$",
+   "authors": [
+    "Santiago Morales"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "13 pages. Comments welcome!",
+   "abstract": "Since Whitney's founding paper, one of the main goals of matroid research has been to characterize when a matroid can be represented. Let $p$ be a prime number; we construct a new class of orientable matroids that is representable only in characteristic $p$. In particular, these matroids cannot be assigned coordinates in the real numbers, or in any other field of characteristic zero. The construction disproves a longstanding conjecture of Brylawski and a 2018 conjecture of Campbell. We also give examples of these matroids for $p \\in \\{2,5,7,11,13\\}$.",
+   "abs": "https://arxiv.org/abs/2612.14131",
+   "pdf": "https://arxiv.org/pdf/2612.14131"
+  },
+  {
+   "id": "2612.14075",
+   "type": "new",
+   "title": "Four independent word equations in three variables for which every triple has a nonperiodic solution",
+   "authors": [
+    "Rikuya Hamai"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "7 pages",
+   "abstract": "We construct an independent system of four constant-free word equations in three variables. Each of its four three-equation subsystems is independent and has a nonperiodic common solution. This construction disproves the conjectured maximum sizes of three in general and two when a nonperiodic common solution is required. The result for triples answers a question implicit in the 1983 work of Culik II and Karhumäki and stated explicitly by Karhumäki in 2000. For each equation we give a nonperiodic substitution with nonempty images that fails that equation and satisfies the other three. The same construction therefore gives both lower bounds in the free semigroup and in the free monoid. We also have an argument that the maximum size is four in general and three when a nonperiodic common solution is required. We plan to include the proof in the next version of this paper.",
+   "abs": "https://arxiv.org/abs/2612.14075",
+   "pdf": "https://arxiv.org/pdf/2612.14075"
+  },
+  {
+   "id": "2612.13767",
+   "type": "new",
+   "title": "Dyck Paths in the Nullspace: A proof of the Clifford-Stanley-Alexandersson conjecture on the power-sum to monomial transition matrix",
+   "authors": [
+    "Prajit Chennupati (Georgia Institute of Technology)"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "13 pages",
+   "abstract": "Let $R_n$ be the matrix expressing the power sums $p_\\lambda$ ($\\lambda\\vdash n$) in the monomial basis, and let $D_n$ be its diagonal. Clifford and Stanley computed the nullity of $R_n-D_n$ for small $n$ but did not conjecture its value. Alexandersson conjectured in 2019 that it equals the number of Dyck paths whose peak abscissae sum to $n$ (OEIS A129528). We prove this conjecture. More precisely, we show that the nullspace, filtered by the length of partitions, has graded pieces of dimension $[q^{n-d}]\\,C_d(q)$, where $C_d(q)$ is MacMahon's $q$-Catalan number. The proof turns the nullspace into the invariants of a one-parameter group acting on power series. For the leading part of this group, writing a series as a ratio $u=v/w$ identifies the invariants with $\\operatorname{Hom}_{S_{2d}}(S^{(d,d)},R_{2d})^*$, where $R_{2d}$ is the coinvariant algebra. To control the full group we prove two further results. First, the top invariant lifts, through an explicit sum over rooted forests. Second, the whole space of invariants is generated from the top one by reparametrizations of the series variable. The second result is proved in the cohomology of the Grassmannian $\\mathrm{Gr}(d,2d)$, using a screening operator on the $c=1$ Fock space. The proof was developed with substantial assistance from AI tools; see the end of Section 1.",
+   "abs": "https://arxiv.org/abs/2612.13767",
+   "pdf": "https://arxiv.org/pdf/2612.13767"
+  },
+  {
+   "id": "2612.14694",
+   "type": "new",
+   "title": "On the geometric Ramsey problem of Graham and Rothschild",
+   "authors": [
+    "Koki Furukawa"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "2 pages",
+   "abstract": "We prove that any red--blue edge colouring of the complete graph on the $(2\\uparrow\\uparrow16)$-dimensional hypercube contains a monochromatic planar $K_4$.",
+   "abs": "https://arxiv.org/abs/2612.14694",
+   "pdf": "https://arxiv.org/pdf/2612.14694"
+  },
+  {
+   "id": "2612.15212",
+   "type": "new",
+   "title": "A quadratic lower bound for lattice sets not determined by their X-rays",
+   "authors": [
+    "Andreas Alpers"
+   ],
+   "categories": [
+    "math.CO",
+    "math.NT"
+   ],
+   "primary": "math.CO",
+   "comments": "9 pages",
+   "abstract": "Let $\\psi_{\\Z^d}(m)$, for $m\\ge d\\ge2$, denote the least number $n$ for which there exist two distinct $n$-point sets in $\\Z^d$ with the same X-rays in $m$ distinct directions spanning $\\R^d$. We show that $\\psi_{\\Z^d}(m)\\ge m^2/9-O(m\\log m)$, with an absolute implied constant. As a corollary, we establish the first sublinear bound in the lattice setting on the number of directions sufficient for uniqueness, improving the classical theorem of Rényi (1952), extended to higher dimensions by Heppes (1956): for every $\\varepsilon>0$ and all sufficiently large~$n$, any $n$-point set in $\\Z^d$ is uniquely determined among finite lattice sets by its X-rays in any $\\lceil(3+\\varepsilon)\\sqrt n\\rceil$ distinct directions. The proof relies on a $2$-adic estimate for the ranks of catalecticant matrices. The quadratic lower bound also extends to the support sizes of nonzero finitely supported complex-valued functions with vanishing line sums.",
+   "abs": "https://arxiv.org/abs/2612.15212",
+   "pdf": "https://arxiv.org/pdf/2612.15212"
+  },
+  {
+   "id": "2612.15115",
+   "type": "cross",
+   "title": "Canonical modules of harmonic algebras",
+   "authors": [
+    "Sora Miyashita"
+   ],
+   "categories": [
+    "math.AC",
+    "math.CO"
+   ],
+   "primary": "math.AC",
+   "comments": "6 pages, comments are welcome!",
+   "abstract": "We prove the canonical module part of the Reiner--Rhoades conjecture for finitely generated Cohen--Macaulay harmonic algebras. For a lattice polytope, the interior ideal is formed from the lattice points in the relative interiors of its positive dilates. The canonical module is isomorphic to this ideal with its harmonic degrees raised by the dimension of the polytope. This also proves the graded Ehrhart reciprocity conjectured by Reiner and Rhoades.",
+   "abs": "https://arxiv.org/abs/2612.15115",
+   "pdf": "https://arxiv.org/pdf/2612.15115"
+  },
+  {
+   "id": "2612.14146",
+   "type": "new",
+   "title": "A characterization of uniform hypergraphs having chromatic threshold 0",
+   "authors": [
+    "Lior Gishboliner",
+    "Louis Wei"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "The chromatic threshold $\\delta_{\\chi}(H)$ of an $r$-graph $H$ is the infimum $\\gamma$ such that every $H$-free $n$-vertex $r$-graph $G$ with $\\delta(G) \\geq \\gamma n^{r-1}$ satisfies $\\chi(G) \\leq C(\\gamma)$, where $C(\\gamma)$ depends only on $\\gamma$. We characterize the $r$-graphs $H$ satisfying $\\delta_{\\chi}(H) = 0$. This in particular gives a new proof for the case $r=2$, originally due to Allen, Böttcher, Griffiths, Kohayakawa and Morris.",
+   "abs": "https://arxiv.org/abs/2612.14146",
+   "pdf": "https://arxiv.org/pdf/2612.14146"
+  },
+  {
+   "id": "2612.15150",
+   "type": "new",
+   "title": "A proof of Wegner's conjecture for sufficiently large maximum degree",
+   "authors": [
+    "Yuxuan Lu",
+    "Guanghui Wang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "21 pages",
+   "abstract": "The square $G^2$ of a graph $G$ is the graph on $V(G)$ in which two distinct vertices are adjacent if and only if their distance in $G$ is at most two. Wegner conjectured that every planar graph $G$ of maximum degree $\\Delta\\ge 8$ satisfies $\\chi(G^2)\\le\\lfloor 3\\Delta/2\\rfloor+1$. We prove this for sufficiently large $\\Delta$.",
+   "abs": "https://arxiv.org/abs/2612.15150",
+   "pdf": "https://arxiv.org/pdf/2612.15150"
+  },
+  {
+   "id": "2612.14000",
+   "type": "new",
+   "title": "A parity identity for tournaments and the inducibility of carousels",
+   "authors": [
+    "Witold Sikora",
+    "Piotr Kuc"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $T$ be a tournament whose vertices carry signs $\\sigma_u\\in\\{1,-1\\}$. Call a vertex set $X$ parity-coloured if $\\sigma_u(-1)^{d_X(u)}$ is the same for all $u\\in X$, where $d_X(u)$ is the in-degree of $u$ in $T[X]$. We prove an exact identity for the generating function $\\sum_X\\prod_{u\\in X}t_u$ of parity-coloured sets. It writes this generating function as a sum of real parts of products of complex numbers $1\\pm it_u/2$. The imaginary unit comes from the antisymmetry of a tournament. Since $1+it_u/2$ and $1-it_u/2$ have the same modulus, the identity yields a bound that does not depend on $T$. For example, for odd $m$, every $n$-vertex tournament has at most $(en/2m)^m$ sets of $m$ vertices in which all in-degrees have the same parity. Our main application concerns the carousel $R_{2k+1}$, the tournament on $\\mathbb{Z}_{2k+1}$ with $x\\to x+j$ for $1\\le j\\le k$. Its inducibility is conjectured to be $4^{-k}$. We prove $4^{-k}\\le I(R_{2k+1})\\le(1+o(1))\\sqrt{\\pi k}\\,4^{-k}$. The same upper bound holds for the total density of all regular tournaments on $2k+1$ vertices. Further applications concern even carousels, alternating transitive sets in $2$-coloured tournaments, a transfer-matrix inequality, $4$-vertex subtournaments, and self-dual generalized Reed-Solomon codes.",
+   "abs": "https://arxiv.org/abs/2612.14000",
+   "pdf": "https://arxiv.org/pdf/2612.14000"
+  },
+  {
+   "id": "2612.13971",
+   "type": "new",
+   "title": "The maximum density of Kravitz sets tends to 1/4",
+   "authors": [
+    "Muchen Ju"
+   ],
+   "categories": [
+    "math.CO",
+    "math.NT"
+   ],
+   "primary": "math.CO",
+   "comments": "Lean formalization: this https URL",
+   "abstract": "A set $A\\subseteq\\mathbb{F}_p$ is a Kravitz set if $A+A-2\\cdot A\\ne\\mathbb{F}_p$. We prove that every Kravitz set has size at most $(1/4+o(1))p$ as $p\\to\\infty$ through the primes. The set $A=\\{0,\\ldots,\\lfloor(p+1)/4\\rfloor-1\\}$ gives the matching asymptotic lower bound. The upper bound proof combines a covering lemma on the circle with Fourier analysis and the arithmetic triangle removal lemma.",
+   "abs": "https://arxiv.org/abs/2612.13971",
+   "pdf": "https://arxiv.org/pdf/2612.13971"
+  },
+  {
+   "id": "2612.14836",
+   "type": "new",
+   "title": "A Phase Diagram for Inverse Dispersion",
+   "authors": [
+    "Nicola Wengiel"
+   ],
+   "categories": [
+    "math.CO",
+    "math.MG"
+   ],
+   "primary": "math.CO",
+   "comments": "43 pages, 2 figures",
+   "abstract": "The inverse dispersion $N(\\varepsilon,d)$ is the smallest number of points needed to meet every axis-parallel box of volume greater than $\\varepsilon$ in the $d$-dimensional unit cube. We study its growth as $d\\to\\infty$ and $\\varepsilon\\downarrow0$ together. For polynomial thresholds $\\varepsilon=d^{-\\alpha}$ with fixed $\\alpha>0$, we determine the power of $d$ that gives the order of $N(\\varepsilon,d)$ up to constant factors. The resulting exponent is a continuous piecewise linear function of $\\alpha$ with infinitely many linear pieces. In particular, $N(1/d,d)\\asymp d^{5/3}$, closing the gap between the previous lower bound of order $d^{3/2}$ and the upper bound of order $d^2\\log\\log d$. When $\\alpha$ grows with $d$, $N(\\varepsilon,d)$ first reaches order $d/\\varepsilon$ in the quasipolynomial window $\\alpha=\\log_2\\log(2d)+O(1)$. These results suggest an explicit formula for $N(\\varepsilon,d)$, which we prove to be accurate to within a factor of $O(\\log d)$ uniformly for $d\\ge2$ and $0<\\varepsilon\\le1/4$. The formula gives the correct order uniformly throughout this range if and only if the D'yachkov-Rykov lower bound on the ground-set size of cover-free families is sharp up to an absolute constant factor and the asymptotic dispersion constant $\\lim_{\\varepsilon\\downarrow0}\\varepsilon N(\\varepsilon,d)$ is $O(d)$. We improve Bukh and Chao's $O(d^2\\log d)$ upper bound for this constant to $O(d\\log d)$, which is within a logarithmic factor of the known linear lower bound.",
+   "abs": "https://arxiv.org/abs/2612.14836",
+   "pdf": "https://arxiv.org/pdf/2612.14836"
+  },
+  {
+   "id": "2612.15225",
+   "type": "new",
+   "title": "Boxicity, degeneracy, and maximum degree",
+   "authors": [
+    "Atrayee Majumder",
+    "Rogers Mathew"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.DM"
+   ],
+   "primary": "math.CO",
+   "comments": "9 pages",
+   "abstract": "The boxicity of a graph is the smallest integer $d$ such that it is the intersection graph of axis-parallel $d$-dimensional boxes. We prove that a graph with degeneracy $k$ and maximum degree $\\Delta$ has boxicity $O(k\\log\\Delta )$. This refines the sharp $O(\\Delta\\log\\Delta)$ upper bound in Groenland, Montgomery, Nenadov, and Sauermann [arXiv, 2026], whose work settled the corresponding poset-dimension problem four decades after the work of Füredi and Kahn [Order, 1986].",
+   "abs": "https://arxiv.org/abs/2612.15225",
+   "pdf": "https://arxiv.org/pdf/2612.15225"
+  },
+  {
+   "id": "2612.14943",
+   "type": "new",
+   "title": "Uniform Turán densities of tight cycles in hypergraphs",
+   "authors": [
+    "Ander Lamaison",
+    "Guowei Sun",
+    "Wenling Zhou"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "For $k \\ge 3$, the $(k-2)$-uniform Turán density $\\pi_{k-2}(F)$ of a $k$-graph $F$ is the supremum of $d$ for which there are arbitrarily large $F$-free $k$-graphs that are uniformly $d$-dense with respect to the $k$-vertex cliques of every $(k-2)$-graph on the same vertex set. For integers $\\ell > k$, let $C_{\\ell}^{(k)}$ denote the $k$-uniform tight cycle of length $\\ell$. Bucić, Cooper, Král', Mohr, and Munhá Correia determined $\\pi_1(C_{\\ell}^{(3)})$ for every $\\ell \\ge 5$ with $3 \\nmid \\ell$. We extend their result to higher uniformities for all sufficiently long tight cycles. More precisely, for every $k \\ge 4$, there exists an integer $\\ell(k)$ such that, for every $\\ell \\ge \\ell(k)$ with $k \\nmid \\ell$, the density $\\pi_{k-2}(C_{\\ell}^{(k)})$ equals $1/8$ if $k=4$ and $\\ell$ is odd, and equals $(k-1)^{k-1}/k^k$ otherwise. The proof has two parts. We first determine the uniform Turán density of the infinite family of tight cycles in each residue class modulo $k$. We then establish a bounded-length reduction for palette colorings that allows us to pass from cycle families to individual cycles.",
+   "abs": "https://arxiv.org/abs/2612.14943",
+   "pdf": "https://arxiv.org/pdf/2612.14943"
+  },
+  {
+   "id": "2612.14887",
+   "type": "new",
+   "title": "Indecomposable polytopes with decomposable faces",
+   "authors": [
+    "Guillermo Pineda-Villavicencio"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "41 pages, 1 figure",
+   "abstract": "In 1986, Smilansky constructed a Minkowski indecomposable $4$-polytope with decomposable facets. For $d\\ge3$, he defined the invariant $\\zeta(d)$ as the largest integer $k$ such that every indecomposable $d$-polytope has an indecomposable proper $k$-face. He conjectured that $\\zeta(d)=2$, but we prove that $\\zeta(d)=1$ for every $d\\ge4$. For an indecomposable $d$-polytope $P$, consider the set of dimensions $k\\in\\{2,\\ldots,d-1\\}$ for which every $k$-face of $P$ is decomposable. Our first two constructions realise the sets $\\{2,3\\}$ and $\\{2,\\ldots,d-1\\}$, respectively, for every $d\\ge4$. The third realises $\\{3,\\ldots,d-1\\}$ for every $d\\ge5$. We formulate the admissible-set problem: which sets can occur in each dimension $d\\ge4$? We give a complete answer in dimension four.",
+   "abs": "https://arxiv.org/abs/2612.14887",
+   "pdf": "https://arxiv.org/pdf/2612.14887"
+  },
+  {
+   "id": "2612.14648",
+   "type": "new",
+   "title": "Long Cycles in Random Subgraphs under an Average Degree Condition",
+   "authors": [
+    "Xinmin Hou",
+    "Zhi Yin"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "32 pages",
+   "abstract": "We prove a conjecture of Krivelevich and Samotij on long cycles in random subgraphs of graphs of large average degree. For every $\\varepsilon>0$, there are constants $d_0,\\gamma,a>0$ with the following property. Let $G$ be an $n$-vertex finite simple graph of average degree $d\\ge d_0$, and let $G_p$ be the subgraph of $G$ obtained by retaining each edge independently with probability $p$. If $p\\in[(1+\\varepsilon)/d,1]$, then $$ \\mathbb{P}\\bigl(G_p\\text{ contains a cycle of length at least }\\gamma d\\bigr) \\ge 1-2e^{-an}. $$ This extends the classical supercritical long-cycle phenomenon in the Erdős--Rényi random graph to arbitrary host graphs under an average-degree assumption, even when the degrees vary widely and many vertices are isolated. We split high-degree vertices to bound the maximum degree at the cost of a small loss in average degree. In the resulting graph, repeated truncated searches turn a local search estimate into a linear lower bound on the expected number of vertices in large components. The method of Krivelevich and Samotij then yields a long cycle via the total excess and depth-first search. The appendix gives an alternative proof of the excess bound using multitype Poisson branching processes and obtains an explicit lower bound on the expected total excess.",
+   "abs": "https://arxiv.org/abs/2612.14648",
+   "pdf": "https://arxiv.org/pdf/2612.14648"
+  },
+  {
+   "id": "2612.14027",
+   "type": "new",
+   "title": "Asymptotic Enumeration of Morse Functions on the 2-Sphere",
+   "authors": [
+    "Bishal Dhakal",
+    "Michael Epstein",
+    "Erik Lundberg",
+    "J.D. Mireles-James"
+   ],
+   "categories": [
+    "math.CO",
+    "math.CV",
+    "math.GT"
+   ],
+   "primary": "math.CO",
+   "comments": "31 pages, 5 figures",
+   "abstract": "We determine precise asymptotics for the number of geometric equivalence classes of Morse functions on the $2$-sphere. Our methods are complex analytic and consist of the Lagrange inversion formula, Cauchy's coefficient formula, and the saddle point method (for asymptotic analysis of contour integrals) applied to the generating function that was derived by L. Nicolaescu in the form of the inverse of an elliptic integral. The proof uses validated interval arithmetic to certify the saddle point and establish the local and global estimates required for the saddle-point analysis. Our results answer questions posed by V.I. Arnold and L. Nicolaescu.",
+   "abs": "https://arxiv.org/abs/2612.14027",
+   "pdf": "https://arxiv.org/pdf/2612.14027"
+  },
+  {
+   "id": "2612.15316",
+   "type": "cross",
+   "title": "Entanglement-assisted Shannon capacity can be smaller than the Lovász theta function",
+   "authors": [
+    "Yinan Li"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "26 pages",
+   "abstract": "Whether the entanglement-assisted Shannon capacity $\\Theta_*(G)$ of every graph $G$ equals its Lovász theta function $\\vartheta(G)$ has been a long-standing open problem in quantum zero-error information theory. We resolve this problem in the negative by introducing a new upper bound $O(G)$ on $\\Theta_*(G)$. Using Hermitian fitting matrices, we upper bound $O(G)$ on the McLaughlin graph and on the point graphs of the classical generalized quadrangles $Q^-(5,q)$ for prime powers $q\\geq 3$, proving that $\\Theta_*(G)\\leq O(G)<\\vartheta(G)$ for all of these graphs. As consequences, $\\Theta_*$ is strictly supermultiplicative under the strong product, and $O$ is incomparable with $\\vartheta$. We also show that replacing the trace norm in $O(G)$ by matrix rank recovers the complex fractional Haemers bound, while replacing it by the $p$th power of the Schatten $p$-norm ($1\\leq p<\\infty$) yields a family $O_p(G)$ containing uncountably many distinct upper bounds on $\\Theta_*(G)$.",
+   "abs": "https://arxiv.org/abs/2612.15316",
+   "pdf": "https://arxiv.org/pdf/2612.15316"
+  }
+ ],
+ "surveys": [
+  {
+   "id": "2612.14960",
+   "type": "cross",
+   "title": "When is the general projection of a finite set of points a complete intersection?",
+   "authors": [
+    "Giuseppe Favacchio"
+   ],
+   "categories": [
+    "math.AG",
+    "math.CO"
+   ],
+   "primary": "math.AG",
+   "comments": "",
+   "abstract": "A finite set of points $Z\\subset\\mathbb P^n$ is called geproci if its projection from a general point to a hyperplane is a complete intersection. The question of whether nondegenerate examples exist was raised in 2011, and since then the topic has developed into a meeting point of classical projective geometry, commutative algebra, finite group theory, finite geometry and, somewhat unexpectedly, the foundations of quantum mechanics. This survey, aimed at graduate students, introduces the basic examples (grids, the $D_4$, $F_4$ and $H_4$ configurations, half grids) and then follows four threads: Artin--Schreier configurations on concurrent lines in positive characteristic, which give geproci sets in every projective dimension; the groupoid of a configuration of skew lines and the resulting realization problem for finite subgroups of PGL${}_2(K)$; reflection configurations of the complex reflection groups in dimension four; and the appearance of geproci configurations among Kochen--Specker sets. We close with a list of open problems.",
+   "abs": "https://arxiv.org/abs/2612.14960",
+   "pdf": "https://arxiv.org/pdf/2612.14960"
+  }
+ ],
+ "listed_new": 48,
+ "listed_cross": 17
+}

@@ -1,8 +1,16 @@
 {
  "site": "remarxivable",
  "category": "math.CO",
- "updated_at": "2026-12-09T07:02:53Z",
+ "updated_at": "2026-12-10T07:04:49Z",
  "days": [
+  {
+   "date": "2026-12-10",
+   "screened": 65,
+   "shown": 30,
+   "surveys": 1,
+   "status": "final",
+   "generated_at": "2026-12-10T07:04:49Z"
+  },
   {
    "date": "2026-12-09",
    "screened": 75,
