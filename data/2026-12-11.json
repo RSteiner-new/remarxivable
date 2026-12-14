@@ -1,0 +1,540 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T07:03:42Z",
+ "status": "final",
+ "source": "https://arxiv.org/list/math.CO/new",
+ "screened": 77,
+ "screened_new": 55,
+ "screened_cross": 22,
+ "scored": 77,
+ "shown": 30,
+ "order": "random",
+ "papers": [
+  {
+   "id": "2612.16887",
+   "type": "new",
+   "title": "A Short Combinatorial Proof of the Eventown Theorem",
+   "authors": [
+    "Abisek Dewan"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "3 pages",
+   "abstract": "The Eventown theorem states that if every member of a family of subsets of an $n$-element set has even cardinality and any two distinct members intersect in an even number of elements, then the family has at most $2^{\\lfloor n/2\\rfloor}$ members. The original proof of the theorem, published by Berlekamp in 1969, used linear algebraic methods. In this note, we give a short and direct combinatorial proof of the Eventown theorem without using any tools from linear algebra.",
+   "abs": "https://arxiv.org/abs/2612.16887",
+   "pdf": "https://arxiv.org/pdf/2612.16887"
+  },
+  {
+   "id": "2612.15984",
+   "type": "new",
+   "title": "Proof of the girth conjecture for $D(k,q)$ in characteristic 2",
+   "authors": [
+    "Chen Zhang",
+    "Lingchao Meng",
+    "Xiaoyan Cheng",
+    "Yuansheng Tang",
+    "Zechen Ji"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Lazebnik-Ustimenko graphs $D(k,q)$ are a well-known family of bipartite graphs with high symmetry and large girth, widely studied in algebraic graph theory and coding theory. In 1995 Füredi et al. put forward a celebrated conjecture concerning the exact girth of $D(k,q)$, which is still unresolved in full generality. In this paper we settle the conjecture in characteristic 2.",
+   "abs": "https://arxiv.org/abs/2612.15984",
+   "pdf": "https://arxiv.org/pdf/2612.15984"
+  },
+  {
+   "id": "2612.15646",
+   "type": "new",
+   "title": "The q,t-symmetry of Macdonald polynomials via a bijection on fillings",
+   "authors": [
+    "Graham Hawkes"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We give a bijective proof of the $q,t$-symmetry of Macdonald polynomials using the fillings of Haglund--Haiman--Loehr.",
+   "abs": "https://arxiv.org/abs/2612.15646",
+   "pdf": "https://arxiv.org/pdf/2612.15646"
+  },
+  {
+   "id": "2612.16059",
+   "type": "new",
+   "title": "A step toward Large and Small Quasi-kernel Conjectures",
+   "authors": [
+    "Xiaoyi Wang",
+    "Bin Chen"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "A quasi-kernel of a digraph is an independent set from which every vertex can be reached via a directed path of length at most two. Spiro conjectured that every digraph on $n$ vertices has a quasi-kernel whose closed out-neighborhood contains at least $n/2$ vertices. In this paper, we prove that every digraph $D$ on $n$ vertices admits a quasi-kernel $Q$ such that $$|N_D^+[Q]|\\ge c_1 n^{3/4}$$ for some absolute constant $c_1>0$. More generally, the vertex set of $D$ can be covered by the closed out-neighborhoods of $O(\\ell^{1/4})$ quasi-kernels, where $\\ell$ is the number of vertices belonging to some quasi-kernel. We also prove that every source-free digraph on $n$ vertices has a quasi-kernel $Q$ such that $$|Q|\\le n-c_2n^{4/5},$$ for some absolute constant $c_2>0$. These results improve the bounds of Rutschmann and Spiro. The main idea of the proof is to count sequences obtained by successively deleting the closed out-neighborhoods of maximal quasi-kernels.",
+   "abs": "https://arxiv.org/abs/2612.16059",
+   "pdf": "https://arxiv.org/pdf/2612.16059"
+  },
+  {
+   "id": "2612.17200",
+   "type": "cross",
+   "title": "Weighted Treewidth on Minor-Free Graphs: Combinatorics and Approximation",
+   "authors": [
+    "Dániel Marx",
+    "Michał Pilipczuk",
+    "Karol Węgrzycki"
+   ],
+   "categories": [
+    "cs.DS",
+    "cs.DM",
+    "math.CO"
+   ],
+   "primary": "cs.DS",
+   "comments": "93 pages. Full version of a paper from FOCS 2026. Abstract shortened to meet arxiv requirements",
+   "abstract": "Tree decompositions and treewidth extend naturally to vertex-weighted graphs by bounding the total weight of the bags in a tree decomposition. For positive integer weights, the weighted treewidth $\\mathrm{wtw}(G)$ of a graph $G$ is essentially equivalent to the (unweighted) treewidth of the graph $G^\\bullet$ obtained by replacing each vertex $v$ with a clique whose size equals the weight of $v$. However, this correspondence does not illuminate how weighted treewidth behaves on structured graph classes such as planar graphs, bounded-genus graphs, or, more generally, graphs excluding a fixed minor. In this work, we show that many classical results on unweighted treewidth extend to the weighted setting. Among other findings, we show that for every fixed graph $H$, there is an $\\mathcal{O}_H(|G|^{\\mathcal{O}(1)})$-time algorithm that, given an $H$-minor-free graph $G$ with weighted treewidth $\\mathrm{wtw}(G)$, computes a tree decomposition of weight $\\mathcal{O}(\\mathrm{wtw}(G)) + \\mathcal{O}_H(\\Omega(G))$, where $|G|=|E(G)|+\\sum_{v\\in V(G)}\\mathbf{w}(v)$ and $\\Omega(G)=\\max_{v\\in V(G)}\\mathbf{w}(v)$. Notably, the multiplicative approximation factor is independent of $H$. Even in the unweighted case, such a guarantee was not previously known, thereby we resolve an open question of Gorsky, Stamoulis, Thilikos, and Wiederrecht [SODA '26].",
+   "abs": "https://arxiv.org/abs/2612.17200",
+   "pdf": "https://arxiv.org/pdf/2612.17200"
+  },
+  {
+   "id": "2612.16442",
+   "type": "new",
+   "title": "Optimal spanning universal hypergraphs for bounded density",
+   "authors": [
+    "Wen Chen",
+    "Jianfeng Hou",
+    "Siyue Liu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "45 pages",
+   "abstract": "We prove that, for every fixed integer $r\\ge2$ and $\\rho\\in\\mathbb{Q}$ with $\\rho>1/(r-1)$, there is an $n$-vertex $r$-graph with $O_{r,\\rho}(n^{r-1/\\rho})$ edges containing every $n$-vertex $r$-graph with maximum subgraph density at most $\\rho$. This edge bound is optimal up to a constant factor. At the critical density $\\rho=1/(r-1)$, we determine the leading constant, showing that the minimum number of edges is $\\left(1/(r-1)+o(1)\\right)n\\ln n$. In both cases, we give deterministic algorithms for constructing the host from $n$ and for finding an embedding of a given member of the family into the host. These results prove a conjecture of Alon, Dodson, Jackson, McCarty, Nenadov and Southern and resolve the corresponding hypergraph problem raised by Allen, Böttcher and Katz. As immediate corollaries, we obtain optimal edge bounds, up to constant factors, for universality of $k$-degenerate $r$-graphs and of $r$-graphs of maximum degree at most $D$, for all fixed integers $k>1/(r-1)$ and $D>r/(r-1)$, respectively.",
+   "abs": "https://arxiv.org/abs/2612.16442",
+   "pdf": "https://arxiv.org/pdf/2612.16442"
+  },
+  {
+   "id": "2612.17055",
+   "type": "new",
+   "title": "Algebraic connectivity of complementary graphs at fixed order",
+   "authors": [
+    "Maria I. Bueno",
+    "Javier Perez Alvaro"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "How small can the algebraic connectivities of a graph and its complement be at the same time? For graphs on $n\\geq 4$ vertices, we prove that the least possible value of the larger of the two is $(n-\\sqrt{(n-2)^2+4})/2$. This proves a conjecture of Barrett, Evans, Hall, and Kempton. We also characterize all graphs that attain the bound. For odd $n$, the minimizers are precisely the generalized bulls. For even $n$, they also include the balanced thick-stemmed dandelions and their complements.",
+   "abs": "https://arxiv.org/abs/2612.17055",
+   "pdf": "https://arxiv.org/pdf/2612.17055"
+  },
+  {
+   "id": "2612.16583",
+   "type": "new",
+   "title": "Hamiltonicity of 2-tough chordal graphs",
+   "authors": [
+    "Na Chen",
+    "Yurui Tang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "21 pages, 3 figures",
+   "abstract": "In 2002, Bauer, Broersma and Schmeichel asked whether every $2$-tough chordal graph is hamiltonian. We answer their question by proving that every $2$-tough chordal graph of order at least three is hamiltonian-connected, which also confirms Huang's conjecture. As a consequence, we prove that every $2$-tough graph of order at least three is fractionally hamiltonian, settling a conjecture posed by Scheinerman and Ullman in 1997.",
+   "abs": "https://arxiv.org/abs/2612.16583",
+   "pdf": "https://arxiv.org/pdf/2612.16583"
+  },
+  {
+   "id": "2612.16880",
+   "type": "cross",
+   "title": "Universal Families of Curves and Shortest Path Embeddings on Surfaces",
+   "authors": [
+    "Marguerite Bin",
+    "Niloufar Fuladi",
+    "Arnaud de Mesmay",
+    "Raphaël Tinarrage"
+   ],
+   "categories": [
+    "math.GT",
+    "cs.CG",
+    "math.CO"
+   ],
+   "primary": "math.GT",
+   "comments": "22 pages, 7 figures",
+   "abstract": "A family of closed curves $\\Gamma$ on a surface $S$ is called a universal family for pants decompositions if every homeomorphism type of pants decomposition on $S$ can be realized with curves in $\\Gamma$. The study of such universal families was initiated by Fuladi, de Mesmay and Parlier and is motivated by questions in graph embeddings and joint crossing numbers but also on the geometry of Teichmüller space. Our main result shows that for a large enough genus there exists no universal family for pants decompositions where the curves additionally form a $k$-system, i.e., intersect pairwise at most $k$ times. As a direct corollary, this answers in the negative the main question studied by Hubard, Kaluža, de Mesmay and Tancer [Discrete & Computational Geometry, 2017] about generalizations of Fáry's theorem to surfaces: on a surface $S$ of large enough genus, there cannot exist a Riemannian metric with the property that every graph embeddable on $S$ can be embedded with its edges drawn as shortest paths. Without the restriction to $k$-systems, we also provide improved upper and lower bounds on the size of universal families for pants decompositions. However, whether such universal families can have size polynomial in the genus remains open.",
+   "abs": "https://arxiv.org/abs/2612.16880",
+   "pdf": "https://arxiv.org/pdf/2612.16880"
+  },
+  {
+   "id": "2612.15583",
+   "type": "new",
+   "title": "A sharp bound for quasi-orthogonal bases of six-dimensional lattices",
+   "authors": [
+    "Pengjie Zhong",
+    "Jinquan Luo"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.IT"
+   ],
+   "primary": "math.CO",
+   "comments": "21 pages",
+   "abstract": "We study the universal quasi-orthogonality constant $\\beta_n$, which gives the sharp universal bound for the quasi-orthogonal basis problem (QOBP). The QOBP is a fundamental problem in lattice basis reduction and is closely related to lattice-based cryptography. We prove that $\\beta_6=\\frac{\\sqrt3}{8}$ and that this bound is attained by the root lattice $E_6$. More strongly, we show that any primitive tuple of at most five shortest vectors in a six-dimensional lattice can be extended to a basis satisfying the sharp quasi-orthogonality bound. Our proof combines finite-index analysis, geometric inequalities, deformations of Gram matrices, and descending induction on the dimension of the span of shortest vectors.",
+   "abs": "https://arxiv.org/abs/2612.15583",
+   "pdf": "https://arxiv.org/pdf/2612.15583"
+  },
+  {
+   "id": "2612.17338",
+   "type": "cross",
+   "title": "Gaussian limit profiles for cut-and-paste processes",
+   "authors": [
+    "Ivan Z. Feng",
+    "J. E. Paguyo"
+   ],
+   "categories": [
+    "math.PR",
+    "math.CO"
+   ],
+   "primary": "math.PR",
+   "comments": "11 pages. Comments welcome",
+   "abstract": "We consider the mixing time of the cut-and-paste process. Under a mild hypothesis, we prove that the total variation limit profile is Gaussian, with a $\\sqrt{\\log n}$ cutoff window. This extends the results of Crane and Lalley, which established the cutoff phenomenon for this process. As an application, we show that the twisted Bose-Einstein Markov chain on $[k]^n$ has the same total-variation Gaussian limit profile and cutoff window. This generalizes the recent limit profile result of Nestoridi and Sly in the $k=2$ case. For the non-twisted Bose-Einstein Markov chain, this also resolves the total-variation part of Diaconis, Lin, and Ram's cutoff conjecture.",
+   "abs": "https://arxiv.org/abs/2612.17338",
+   "pdf": "https://arxiv.org/pdf/2612.17338"
+  },
+  {
+   "id": "2612.15621",
+   "type": "new",
+   "title": "A proof of Wilf's conjecture and its equality case for (almost) every numerical semigroup",
+   "authors": [
+    "Yotam Svoray"
+   ],
+   "categories": [
+    "math.CO",
+    "math.NT",
+    "math.PR"
+   ],
+   "primary": "math.CO",
+   "comments": "71 pages, comments are welcome",
+   "abstract": "Given a numerical semigroup \\(S\\) of multiplicity \\(m\\), embedding dimension \\(e\\) and conductor \\(c\\), denote by \\(L\\) the number of elements of \\(S\\) smaller than \\(c\\). In this work we show that there exist only finitely many numerical semigroups for which \\(4\\le e<m\\) and \\(eL\\le c\\), and give explicit bounds on their conductors and on the number of such semigroups. In particular, we reduce both Wilf's conjecture and the question of Moscariello and Sammartano regarding equality in this conjecture to a finite computation. We also prove Wilf's conjecture for \\(e=4\\), and more generally whenever at most four of the minimal generators of \\(S\\) are smaller than \\(c\\). In addition, we study a question of Zhai concerning the asymptotic behavior of \\(L/c\\) for a fixed embedding dimension, and show that for every \\(e\\ge3\\) the lower limit of \\(L/c\\) as \\(m\\) tends to infinity is strictly larger than \\(1/e\\). In the case \\(e=3\\) we determine all the possible limits of \\(L/c\\) and show that they form the interval \\([\\sqrt2-1,1/2]\\).",
+   "abs": "https://arxiv.org/abs/2612.15621",
+   "pdf": "https://arxiv.org/pdf/2612.15621"
+  },
+  {
+   "id": "2612.16039",
+   "type": "new",
+   "title": "23-1-4 avoiding permutations and the powered Catalan numbers",
+   "authors": [
+    "Nicholas Beaton",
+    "Nathan Britt"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "It has been conjectured by several authors over the last decade that permutations avoiding the vincular pattern 23-1-4 are counted by the powered Catalan numbers (OEIS A113227). We prove this fact by means of a bijection with a class of labelled ordered trees which were defined by Callan in 2010. In doing so we also establish that a 5-tuple of statistics on 23-1-4 avoiding permutations has the same distribution as a set of statistics on Callan's labelled trees, and another set of statistics on inversion sequences avoiding the pattern 110. This partially settles a conjecture by Lin and Fu from 2021.",
+   "abs": "https://arxiv.org/abs/2612.16039",
+   "pdf": "https://arxiv.org/pdf/2612.16039"
+  },
+  {
+   "id": "2612.17212",
+   "type": "new",
+   "title": "On hypergraphs with cliques of size $p+1$ among any $kp+1$ vertices",
+   "authors": [
+    "Marcus Kühn",
+    "Lisa Sauermann"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "15 pages",
+   "abstract": "We improve results of Frankl and of Frankl--Huang--Rödl on the following question: What is the minimum possible number of edges that an $r$-uniform hypergraph on $n$ vertices can have, if among any $kp+1$ vertices there is a clique of size $p+1$? Here $p$ is assumed to be large with respect to $r$ and $k$, and $n$ is assumed to be large with respect to $p$. Under these assumptions we give an exact answer to this problem, which in particular resolves a conjecture of Frankl, Huang and Rödl. We also prove a stability version of our result.",
+   "abs": "https://arxiv.org/abs/2612.17212",
+   "pdf": "https://arxiv.org/pdf/2612.17212"
+  },
+  {
+   "id": "2612.15693",
+   "type": "new",
+   "title": "An Outrageous Bijective Proof of the q,t-Symmetry Property of Macdonald Polynomials",
+   "authors": [
+    "Nicholas A. Loehr"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "35 pages, 2 figures",
+   "abstract": "The modified Macdonald symmetric polynomials satisfy the symmetry property $\\tilde{H}_{\\mu}(x;q,t) =\\tilde{H}_{\\mu'}(x;t,q)$. A long-standing open problem asks for a bijective proof of this property using Haglund's combinatorial formula for $\\tilde{H}_{\\mu}$. Specifically, we seek a content-preserving bijection from fillings of $\\mu$ to fillings of $\\mu'$ that sends Haglund's statistics $(inv_{\\mu},maj_{\\mu})$ on the input filling to $(maj_{\\mu'},inv_{\\mu'})$ on the output filling. In August 2026, a version of this problem was posed to openAI's frontier AI model as part of the qtBench suite of test problems. The AI model returned a 31-page preprint containing a very intricate proposed solution making repeated (implicit) use of the Garsia--Milne Involution Principle. A detailed analysis of the AI's work by the present author revealed that its proof was incomplete, because certain key steps relied on algebraic identities instead of explicitly constructed bijections. This paper presents a fully bijective solution to the symmetry problem that is an improved, simplified, corrected, and completed variation of the AI's general approach. Two especially interesting new ingredients suggested by the AI are a bijective proof of symmetry of $\\tilde{H}_{\\mu}$ in the $\\xx$-variables and a powerful general technique for bijective division by certain $q,t$-polynomials.",
+   "abs": "https://arxiv.org/abs/2612.15693",
+   "pdf": "https://arxiv.org/pdf/2612.15693"
+  },
+  {
+   "id": "2612.16770",
+   "type": "new",
+   "title": "A square-root bound on the minimum out-degree deficit in prescribed-order subdigraphs",
+   "authors": [
+    "Yiming Hao",
+    "Jianing Liu",
+    "Zhijun Xu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "8 pages",
+   "abstract": "Motivated by a question of Nash-Williams, Alon asked how large a minimum out-degree one can guarantee in a subdigraph on half the vertices. We prove that, for integers $N,s\\ge1$ and $0\\le m\\le N$, one can choose $m$ vertices in any $N$-vertex digraph of minimum out-degree at least $s$ so that every vertex has at least $ms/N-C\\sqrt{s}$ out-neighbors among the chosen vertices, with $C=2^{15}$. Together with the tournament construction of Chen and Wang, this shows that the worst-case additive error has order $\\sqrt{s}$ in Alon's half-order and four-parameter problems and in Nash-Williams's two-order problem.",
+   "abs": "https://arxiv.org/abs/2612.16770",
+   "pdf": "https://arxiv.org/pdf/2612.16770"
+  },
+  {
+   "id": "2612.15835",
+   "type": "new",
+   "title": "A Central Limit Theorem for the Number of Steps in the Robinson-Schensted Algorithm",
+   "authors": [
+    "Jason Fulman"
+   ],
+   "categories": [
+    "math.CO",
+    "math.PR"
+   ],
+   "primary": "math.CO",
+   "comments": "8 pages",
+   "abstract": "We prove central limit theorems for the sum of the hook lengths and for \\sum_i (i-1)\\lambda_i under Plancherel measure. The latter quantity can be interpreted as the number of steps in the Robinson-Schensted algorithm and so we confirm a conjecture of Romik. The proof combines Kerov's central limit theorem with a Poincare inequality for the Plancherel down-up chain.",
+   "abs": "https://arxiv.org/abs/2612.15835",
+   "pdf": "https://arxiv.org/pdf/2612.15835"
+  },
+  {
+   "id": "2612.17292",
+   "type": "new",
+   "title": "Sparse halves above one third",
+   "authors": [
+    "Cesar Bispo",
+    "Walner Mendonça",
+    "Guilherme Oliveira Mota"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "13 pages; 6 figures",
+   "abstract": "Erdős conjectured that every triangle-free $n$-vertex graph contains $\\lfloor n/2\\rfloor$ vertices spanning at most $n^2/50$ edges. We prove this for graphs with minimum degree greater than $n/3$.",
+   "abs": "https://arxiv.org/abs/2612.17292",
+   "pdf": "https://arxiv.org/pdf/2612.17292"
+  },
+  {
+   "id": "2612.16986",
+   "type": "new",
+   "title": "Counterexamples to a conjecture of Bouchet on the diameter of even delta-matroids",
+   "authors": [
+    "Pengxiang Wang",
+    "Qi Yan"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "19 pages, 1 figure",
+   "abstract": "Andersen, Bouchet and Jackson (1996) proposed an odd-component condition and asked whether it guarantees the existence of two orthogonal directed Euler circuits in a connected \\(2\\)-regular digraph. We construct a connected loopless counterexample of every even order \\(n\\geq 12\\). We also show that the odd-component min--max identity for covering a tight \\(2\\)-matroid with two bases is equivalent to a conjecture of Bouchet on the diameter of even delta-matroids, recorded by Geelen in 1995. Our construction yields connected tight Eulerian \\(2\\)-matroids with zero odd-component bound and arbitrarily large covering deficiency, thereby disproving the conjecture even for binary delta-matroids.",
+   "abs": "https://arxiv.org/abs/2612.16986",
+   "pdf": "https://arxiv.org/pdf/2612.16986"
+  },
+  {
+   "id": "2612.15877",
+   "type": "cross",
+   "title": "Uniformly well-separated nested spherical designs",
+   "authors": [
+    "Yuchen Xiao",
+    "Xiaosheng Zhuang"
+   ],
+   "categories": [
+    "math.CA",
+    "math.CO",
+    "math.NA"
+   ],
+   "primary": "math.CA",
+   "comments": "25 pages, 4 figures",
+   "abstract": "We prove that nested spherical designs can be chosen uniformly well-separated. For each $d\\ge2$, every strictly increasing sequence of degrees admits a strictly nested sequence of spherical designs whose separation is at least $\\rho_d N^{-1/d}$, where $N$ is the number of points and $\\rho_d>0$ depends only on $d$. The main step is an extension theorem for a given finite set $X\\subset\\mathbb S^d$. Let $\\delta_X$ be its minimum Euclidean distance between distinct points, with $\\delta_X=+\\infty$ when $X$ has at most one point. For every integer $t'\\ge1$ and every integer $K\\ge A_d\\max\\{(t')^d,\\delta_X^{-d}\\}$, there is a spherical $t'$-design $X'\\supsetneq X$ with exactly $K$ points and separation at least $\\rho_dK^{-1/d}$, where $A_d>0$ depends only on $d$. Taking $X=\\emptyset$ gives a standard design, and taking $X$ to be a $t$-design with $t\\le t'$ gives a nested pair. We prove the theorem by replacing points in the Bondarenko-Radchenko-Viazovska construction and bounding the difference between each inserted and removed evaluation by a Marcinkiewicz-Zygmund inequality. The resulting chains have optimal-order point counts when the degrees grow sufficiently rapidly. Subtracting the two design identities gives necessary growth conditions for strict nested chains. We compute well-separated numerical nested designs on $\\mathbb S^2$ by minimizing the spherical functional $A_{N,t}$ with a separation penalty, using a trust-region method. The experiments use nine families of initial point sets. With $N=(t+1)^2$, the spiral chain reaches $t=400$. We also certify 17 nearby exact nested chains by a computer-assisted proof using joint interval contraction tests.",
+   "abs": "https://arxiv.org/abs/2612.15877",
+   "pdf": "https://arxiv.org/pdf/2612.15877"
+  },
+  {
+   "id": "2612.15724",
+   "type": "new",
+   "title": "A shortcut to the Hajnal--Szemerédi theorem",
+   "authors": [
+    "Louis DeBiasio"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "4 pages (plus 2 page appendix)",
+   "abstract": "We give a short proof of the Hajnal--Szemerédi theorem on equitable colorings of graphs. The proof begins by choosing a bipartition which maximizes a certain potential function across the cut. This method is based on earlier work of Lovász and Catlin.",
+   "abs": "https://arxiv.org/abs/2612.15724",
+   "pdf": "https://arxiv.org/pdf/2612.15724"
+  },
+  {
+   "id": "2612.17153",
+   "type": "new",
+   "title": "Gap Sets for the Spectra of Regular Graphs and Expanders",
+   "authors": [
+    "Mutasim Mim"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "13 pages, 2 figures, 1 table. This is a preliminary version containing the main results and their complete proofs. A later version will include a more extensive exposition, further discussions of the results and their consequences, and several open problems. A SageMath notebook verifying all certified intervals is included as an ancillary file",
+   "abstract": "We introduce a general method for producing gaps in the spectra of regular graphs: replacing every vertex of a base $d$-regular graph with a copy of a fixed gadget graph yields intervals containing no eigenvalues of the resulting graph for all choices of base graphs simultaneously. This construction preserves expansion. As a consequence, we extend a theorem of Kollár and Sarnak to expanders of arbitrary degree: for every $d \\geq 3$, there are finitely many $d$-regular expander families whose gap sets cover $[-d,d)$.",
+   "abs": "https://arxiv.org/abs/2612.17153",
+   "pdf": "https://arxiv.org/pdf/2612.17153"
+  },
+  {
+   "id": "2612.17085",
+   "type": "new",
+   "title": "The Erdős Matching Conjecture for families with no three pairwise disjoint edges: the cases r = 4, 5 and 6",
+   "authors": [
+    "Daniel-Antoniu Bence-Muk"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.DM"
+   ],
+   "primary": "math.CO",
+   "comments": "8 pages. Certificates, checker scripts and a Lean 4 formalization of the whole proof are in the ancillary files. Also deposited at doi: https://doi.org/10.5281/zenodo.24608317",
+   "abstract": "Let $f(n;r,k)$ be the largest number of edges in an $r$-uniform hypergraph on $n$ vertices with no $k$ pairwise disjoint edges. Erdős conjectured in 1965 that, for $n\\ge rk-1$, the value $f(n;r,k)$ equals $\\max\\{\\binom{rk-1}{r},\\binom{n}{r}-\\binom{n-k+1}{r}\\}$. We prove the case $k=3$ for $r\\in\\{4,5,6\\}$ and all $n\\ge 3r-1$. The intermediate cases $r=4$, $13\\le n\\le 17$; $r=5$, $16\\le n\\le 22$; and $r=6$, $19\\le n\\le 27$ lie between Kleitman's theorem for $n=rk$ and Frankl's bound for $n\\ge (2k-1)r-k+1$. To our knowledge, for $r=5$ and $r=6$ we give the first unconditional proof of these cases, and for $r=4$ the first formally verified one. The proof combines shifting, a link recursion for shifted families, $f(n;r,3)\\le f(n-1;r,3)+f(n-1;r-1,3)$, and five exact linear programming certificates for the base cases $(r,n)=(2,7)$, $(3,10)$, $(4,13)$, $(5,16)$ and $(6,19)$. The key new ingredient is a family of valid inequalities for shifted families, which we call pair inequalities. With them, the LP relaxation of each base case is exactly tight; without them, the relaxation for $(5,16)$ is off by more than $138$. All certificates are checked in exact integer arithmetic. The whole proof, including the cases $n\\le 3r$, is formalized in Lean 4, with every certificate evaluated in the kernel.",
+   "abs": "https://arxiv.org/abs/2612.17085",
+   "pdf": "https://arxiv.org/pdf/2612.17085"
+  },
+  {
+   "id": "2612.16909",
+   "type": "new",
+   "title": "Cohen-Lenstra statistics for determinantal 2-hypertrees",
+   "authors": [
+    "Jiwan Jung"
+   ],
+   "categories": [
+    "math.CO",
+    "math.PR"
+   ],
+   "primary": "math.CO",
+   "comments": "14 pages, 1 figure, 1 table",
+   "abstract": "We settle the conjecture of Kahle and Newman for every odd prime \\(p\\), establishing the Cohen--Lenstra limit law for the \\(p\\)-primary first homology of determinantal \\(2\\)-hypertrees. More generally, we determine when adjoining \\(u\\) triangles yields the Cohen--Lenstra law with parameter~\\(u\\) and when their boundary classes are jointly equidistributed given the hypertree.",
+   "abs": "https://arxiv.org/abs/2612.16909",
+   "pdf": "https://arxiv.org/pdf/2612.16909"
+  },
+  {
+   "id": "2612.15782",
+   "type": "new",
+   "title": "Planar support recognition is $\\mathrm{NP}$-complete for linear $3$-uniform hypergraphs",
+   "authors": [
+    "Joseph Devine"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.DM"
+   ],
+   "primary": "math.CO",
+   "comments": "13 pages, 9 figures",
+   "abstract": "A support of a hypergraph is a graph on the same vertex set in which every hyperedge induces a connected subgraph. We prove that deciding whether a hypergraph has a planar support is $\\mathrm{NP}$-complete even when every hyperedge contains exactly three vertices, any two distinct hyperedges intersect in at most one vertex and every vertex belongs to at most four hyperedges. This answers a question of Johnson and Pollak from 1987 in the negative, unless $\\mathrm{P}=\\mathrm{NP}$.",
+   "abs": "https://arxiv.org/abs/2612.15782",
+   "pdf": "https://arxiv.org/pdf/2612.15782"
+  },
+  {
+   "id": "2612.17118",
+   "type": "cross",
+   "title": "Strong convergence of the degree regular block model by the polynomial method",
+   "authors": [
+    "Lewis Bowen"
+   ],
+   "categories": [
+    "math.PR",
+    "math.CO",
+    "math.SP"
+   ],
+   "primary": "math.PR",
+   "comments": "",
+   "abstract": "We study the degree regular block model (DRBM): a random graph on $N$ vertices, built from $d$ random permutations, in which the vertices are colored, with a prescribed number of vertices of each color and a prescribed number of edges between each pair of colors. Every vertex has degree $2d$. We prove that the permutation matrices of this model, restricted to the orthogonal complement of the constant vectors, converge strongly to the direct sum of the regular representation of the free group and a Koopman representation that records the color structure. The strong limit differs from the weak limit, which is the regular representation alone: the Koopman representation contributes eigenvalue outliers. In other words, for every fixed matrix-valued noncommutative polynomial, the norm of the polynomial evaluated at the random permutations converges in probability to the norm of the polynomial evaluated at the limiting representation, and the probability that the norm exceeds its limit by a fixed amount is $O(1/N)$. For the adjacency matrix, we express the first-order correction to the spectrum through the eigenvalues of an explicit finite matrix. We deduce that the second eigenvalue is at most $2\\sqrt{2d-1}+\\epsilon$ unless the color structure forces an outlier, and we locate the outlier in that case. The proof uses the polynomial method of Chen, Garza-Vargas, Tropp, and van Handel.",
+   "abs": "https://arxiv.org/abs/2612.17118",
+   "pdf": "https://arxiv.org/pdf/2612.17118"
+  },
+  {
+   "id": "2612.16111",
+   "type": "cross",
+   "title": "Primitive-Product Circular Permutations over Finite Fields: The Shifts Minus One and Plus One in Sun's Conjecture",
+   "authors": [
+    "Sai Smaran S B"
+   ],
+   "categories": [
+    "math.NT",
+    "math.CO"
+   ],
+   "primary": "math.NT",
+   "comments": "16 pages, 2 tables. Lean 4 formalization available at this https URL",
+   "abstract": "In 2013, Zhi-Wei Sun conjectured that for every finite field F_q of order q > 7, there exist circular permutations (a_1,...,a_{q-1}) and (b_1,...,b_{q-1}) of F_q^* such that a_i a_{i+1} - 1 (respectively, b_i b_{i+1} + 1) is a primitive element of F_q for every 1 <= i <= q - 1 (indices modulo q - 1). Recently, Luo and She ( arXiv:2610.06289 , 2026) resolved the analogous problem with constant term a_0 = 0 for all q > 4, while for a_0 != 0 they established existence only for q > 18,888,871. We prove the two cases with shifts -1 and +1 for all finite fields F_q with q > 7. Our analytic advance combines the sharp vertex-cut formulation of the Chvatal-Erdos theorem, the exact minimum degree delta(G) >= phi(q-1)-1, a variance-sharpened Jacobi-sum Expander Mixing Lemma, Cohen-Huczynska-Trudgian lower sieves, and e-free upper sieves on both I x (F_q^* \\ I) and A x (A U S) into a unified four-inequality double-squeeze criterion. This collapses the unconditional analytic threshold from q > 18,888,871 down to q >= 8,100, and a certified integer-arithmetic range check over 7 < q < 8,100 leaves only 44 exceptional prime powers (largest q = 4,621, a 4,087x reduction). Sign transport (b_k = sqrt(-1) a_k for q = 1 (mod 4), and characteristic 2 for q = 16), explicit algebraic constructions for F_16 and F_27, and explicit Hamiltonian cycles for the remaining 42 prime and quadratic-extension fields complete the proof. Every step of both proofs has been independently machine-checked in Lean 4.33.1 with zero sorry, zero native_decide, and only the standard axioms {propext, this http URL , this http URL }.",
+   "abs": "https://arxiv.org/abs/2612.16111",
+   "pdf": "https://arxiv.org/pdf/2612.16111"
+  },
+  {
+   "id": "2612.16697",
+   "type": "new",
+   "title": "Improved Constructions for Ramsey Multiplicities",
+   "authors": [
+    "Chaim Even-Zohar",
+    "Noam Feinstein"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "The Ramsey multiplicity c_t is the limit as n tends to infinity of the smallest possible number of monochromatic t-cliques in a red/blue edge-coloring of the complete graph K_n, normalized by (n choose t). Disproving a conjecture by Erdos (1962), Thomason (1989) showed that c_4 is smaller than 1/32, the value obtained from a random graph G(n,1/2), but the exact value remains unknown. A recent work by Parczyk et al. (2024) has used local search heuristics on Cayley graphs, and with considerable computational effort has given the so-far best known upper bound on c_4, and also on c_5. Introducing new methods and ideas, we provide randomized constructions that improve these bounds, showing c_4 < 0.030139 and c_5 < 0.001652. Our constructions are more structured, symmetric, and human-friendly than the previous ones. They suggest that human insight can lead to more effective constructions than those achieved by large-scale computational searches alone, opening the way to further progress on this longstanding problem and related questions.",
+   "abs": "https://arxiv.org/abs/2612.16697",
+   "pdf": "https://arxiv.org/pdf/2612.16697"
+  },
+  {
+   "id": "2612.15624",
+   "type": "new",
+   "title": "Binary words avoiding the fourth Zimin pattern: the exact threshold $f(4,2)=18615$",
+   "authors": [
+    "Mikhail Gruznov"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "30 pages, 4 figures. The Lean 4 proof and computational verification kit are available at this https URL",
+   "abstract": "The Zimin patterns $Z_1=x_1$, $Z_{n+1}=Z_n x_{n+1} Z_n$ are the universal unavoidable patterns, and $f(n,q)$ denotes the least length from which every word over $q$ letters contains a non-erasing morphic image of $Z_n$. This function has tower-type growth, and for the binary case of rank four the published bounds were $10483\\le f(4,2)\\le 236489$. We prove $f(4,2)=18615$: the longest binary words avoiding $Z_4$ have length $18614$. For the upper bound we scan an avoiding word and record, without double counting, the overlapping minimal instances of $Z_3$ that it contains. A recurrence of an instance determines the scan between its two occurrences, and grouping these forced stretches cuts the scan into blocks that use pairwise disjoint sets of instances. A finite catalogue of all possible blocks turns every avoiding word into a path of at least the same weight in a finite graph. Two exact potential tables then exclude paths of weight $18615$: each confines such a path to arcs that are cheap for that table, and the arcs cheap for both do not reach a block that the first table makes compulsory. The lower bound is an explicit word. The finite steps are verified by programs in exact integer arithmetic, without an optimisation solver. The theorem is also proved formally in Lean 4, along the same route: the formal proof is checked by the kernel of Lean alone, without compiled evaluation, and has been checked again by an independently written kernel.",
+   "abs": "https://arxiv.org/abs/2612.15624",
+   "pdf": "https://arxiv.org/pdf/2612.15624"
+  },
+  {
+   "id": "2612.15973",
+   "type": "new",
+   "title": "An Improved Lower Bound for Hajnal's Triangle-Free Game",
+   "authors": [
+    "Pawel Pralat",
+    "Jacques Verstraete"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We study the extremal variant of Hajnal's triangle-free game. Two players alternately add edges to an initially empty graph on $n$ vertices while preserving triangle-freeness, until no legal move remains. One player aims to maximize the number of moves, while the other aims to minimize it. Writing $g(n)$ for the score under optimal play, we prove that \\[ g(n)\\ge \\left(\\frac{1}{192}-o(1)\\right) \\frac{n(\\log_2 n)^2}{\\log_2\\log_2 n} \\] for either starting player. This improves the lower bound of order $n\\log n$ established by Füredi, Reimer, and Seress. The proof combines a counting argument for graphs generated by the maximizing player with an encoding bound for graphs contained in sparse maximal triangle-free graphs.",
+   "abs": "https://arxiv.org/abs/2612.15973",
+   "pdf": "https://arxiv.org/pdf/2612.15973"
+  }
+ ],
+ "surveys": [],
+ "listed_new": 55,
+ "listed_cross": 22
+}
