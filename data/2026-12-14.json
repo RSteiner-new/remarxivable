@@ -1,0 +1,593 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T07:03:37Z",
+ "status": "final",
+ "source": "https://arxiv.org/list/math.CO/new",
+ "screened": 73,
+ "screened_new": 46,
+ "screened_cross": 27,
+ "scored": 73,
+ "shown": 30,
+ "order": "random",
+ "papers": [
+  {
+   "id": "2612.17574",
+   "type": "cross",
+   "title": "Exterior contact exploration for long-range percolation clusters",
+   "authors": [
+    "Christian Mönch"
+   ],
+   "categories": [
+    "math.PR",
+    "math.CO"
+   ],
+   "primary": "math.PR",
+   "comments": "32 pages, 5 figures",
+   "abstract": "We extend the cluster boundary exploration method developed by Diskin, Easo, Ramanan Radhakrishnan, Sudakov and Tassion in the context of supercritical sharpness for nearest-neighbour percolation to long-range edges and finite exterior source clusters. Running the exploration inductively, we derive a finite size criterion for supercriticality, which allows us to show that on transitive graphs of superlinear growth there exists a percolating finite cutoff at every strictly supercritical intensity for every invariant summable connection kernel with connected support. We also consider locally converging pairs of host and connection kernel. If the host graphs are of superlinear growth, a single finite cutoff percolates on eventually all of them. In particular, this gives a new short proof of the Easo--Hutchcroft locality theorem for Bernoulli bond percolation on transitive graphs. We further establish supercritical sharpness in the long-range setting.",
+   "abs": "https://arxiv.org/abs/2612.17574",
+   "pdf": "https://arxiv.org/pdf/2612.17574"
+  },
+  {
+   "id": "2612.18588",
+   "type": "new",
+   "title": "Connectivity-critical edges in rigidity matroids",
+   "authors": [
+    "Tibor Jordán"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let ${\\cal R}_d(G)$ denote the $d$-dimensional generic rigidity matroid of a graph $G$. Suppose that $G$ has at least two edges. We prove that (i) if ${\\cal R}_{d+1}(G)$ is connected, then ${\\cal R}_d(G-e)$ is connected for all $e\\in E(G)$, and (ii) if ${\\cal R}_{d}(G)$ is connected and ${\\cal R}_d(G-e)$ is disconnected for some $e\\in E(G)$, then $e$ is a bridge of ${\\cal R}_{d+1}(G)$. These results resolve two conjectures of Garamvölgyi and Jordán (Europ. J. Combin. 108, 2023). Both conclusions are extended to representable abstract rigidity matroids that satisfy a coning property. We also show that, for $d\\geq 2$, every ${\\cal R}_d$-independent graph $H$ has an ${\\cal R}_d$-connected supergraph whose connectivity-critical edges are precisely the edges of $H$.",
+   "abs": "https://arxiv.org/abs/2612.18588",
+   "pdf": "https://arxiv.org/pdf/2612.18588"
+  },
+  {
+   "id": "2612.17912",
+   "type": "new",
+   "title": "A polynomial bound on Shelah 2-rank",
+   "authors": [
+    "C. Terry"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.LO",
+    "math.LO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We prove Littlestone dimension (i.e. the Shelah 2-rank) is bounded polynomially by threshold dimension (i.e. the maximum length of an order property). Specifically, if a bipartite graph $G$ has threshold dimension less than $k$, then its Littlestone dimension is at most $O(k^6)$. Put another way, if $G$ is $k$-stable then the Shelah 2-rank is at most $O(k^6)$. This improves on the previously known bound of $O(2^k)$, published by Hodges in 1981.",
+   "abs": "https://arxiv.org/abs/2612.17912",
+   "pdf": "https://arxiv.org/pdf/2612.17912"
+  },
+  {
+   "id": "2612.18165",
+   "type": "cross",
+   "title": "Illumination of three-dimensional bodies of constant width by four directions",
+   "authors": [
+    "Senlin Wu",
+    "Longzhen Zhang"
+   ],
+   "categories": [
+    "math.MG",
+    "math.CO"
+   ],
+   "primary": "math.MG",
+   "comments": "",
+   "abstract": "We prove that the illumination number of every convex body of constant width in $\\R^3$ is four. Consequently, every such body can be covered by four smaller positive homothetic copies of itself. The illuminating directions are obtained from the geometry of a smallest enclosing ball.",
+   "abs": "https://arxiv.org/abs/2612.18165",
+   "pdf": "https://arxiv.org/pdf/2612.18165"
+  },
+  {
+   "id": "2612.18400",
+   "type": "new",
+   "title": "The degree distribution of random irregular subgraphs",
+   "authors": [
+    "Jianfeng Hou",
+    "Caiyun Hu",
+    "Hezhi Wang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $H$ be the irregular random subgraph of a simple $d$-regular graph on $n$ vertices. We prove the conjecture of Fox, Luo and Pham that if $d=o(n/\\log n)$ as $n\\to\\infty$, then with high probability $H$ has $(1+o(1))\\mu$ vertices of each degree from $0$ to $d$, where $\\mu=n/(d+1)$ is the common expected size of the degree classes. When $d\\to\\infty$ and $\\mu/\\log d\\to\\infty$, we further show that for each fixed $\\varepsilon>0$, with high probability the size of every degree class differs from $\\mu$ by at most $(2+\\varepsilon)\\sqrt{\\mu\\log d}$. The leading constant $2$ is best possible.",
+   "abs": "https://arxiv.org/abs/2612.18400",
+   "pdf": "https://arxiv.org/pdf/2612.18400"
+  },
+  {
+   "id": "2612.18835",
+   "type": "cross",
+   "title": "A nonnegative formula for Schubert structure constants",
+   "authors": [
+    "Hunter Spink",
+    "Vasu Tewari"
+   ],
+   "categories": [
+    "math.AG",
+    "math.CO"
+   ],
+   "primary": "math.AG",
+   "comments": "",
+   "abstract": "We give a combinatorially nonnegative algorithm for Schubert structure constants. Surprisingly this algorithm appears, essentially unmodified, in Kostant's original paper on the subject. Using linear-algebraic techniques we verify that the formula agrees with the formula computed via products of Schubert polynomials and divided differences.",
+   "abs": "https://arxiv.org/abs/2612.18835",
+   "pdf": "https://arxiv.org/pdf/2612.18835"
+  },
+  {
+   "id": "2612.18511",
+   "type": "cross",
+   "title": "The VC-dimension of vertex-bounded polytopes",
+   "authors": [
+    "Daniel Kalmanovich",
+    "Aryeh Kontorovich"
+   ],
+   "categories": [
+    "cs.CG",
+    "cs.LG",
+    "math.CO"
+   ],
+   "primary": "cs.CG",
+   "comments": "31 pages, 6 figures, 5 tables",
+   "abstract": "We determine, up to universal constants, the VC-dimension $V(d,k)$ of full-dimensional polytopes in $\\mathbb{R}^d$ with at most $k$ vertices: \\[ V(d,k)\\asymp dk\\log_2\\binom{k}{d}, \\qquad d\\ge 4,\\quad k\\ge d+1. \\] This resolves the open problem posed by Kupavskii (Combinatorica, 2020). Our lower-bound constructions depend on the \\emph{vertex excess} $k-d$. For bounded excess, we use permutations and grid rectangles to construct a set shattered by $d$-simplices. The grid construction also gives the large-excess bound for $4\\le d<64$. For intermediate excess and the remaining large-excess cases, we use deformed products and polarity to construct a polytope whose translates shatter a set of points. We enlarge this set twice. First, we construct a larger polytope whose translates can select subsets independently in several copies of the set. We then use this polytope as a common base for several pyramids, so that each apex can select a subset in its own copy of the enlarged set. We attain the lower bound for $V(d,k)$ even for convex hulls of $k$ listed points with $\\lfloor k/2\\rfloor$ of them fixed and each remaining point confined to its own fixed horizontal hyperplane. The upper bound refines Kupavskii's determinant count.",
+   "abs": "https://arxiv.org/abs/2612.18511",
+   "pdf": "https://arxiv.org/pdf/2612.18511"
+  },
+  {
+   "id": "2612.17938",
+   "type": "cross",
+   "title": "The Moving Sofa Problem in Angled Hallways",
+   "authors": [
+    "Jerry Anunrojwong"
+   ],
+   "categories": [
+    "math.MG",
+    "math.CO",
+    "math.OC"
+   ],
+   "primary": "math.MG",
+   "comments": "291 pages, 30 figures. Lean 4 formalization: this https URL",
+   "abstract": "How large a planar shape can turn a corner in a hallway of unit width? For each turning angle $0<\\theta<\\pi$ we determine the maximum area among compact connected shapes and identify all shapes attaining it. The maximum area is smallest at $\\theta_c\\approx136.672^\\circ$, where exactly two shapes are optimal up to congruence; at every other angle the optimal shape is unique. Below $\\theta_c$ the optimal shape belongs to a family that contains Gerver's sofa at a right angle, where we recover Baek's theorem. Up to $\\varphi^*\\approx68.908^\\circ$ only the inner corner of the hallway touches this sofa during the turn; beyond $\\varphi^*$ the inner walls touch it too, in five phases, which reduce to three above about $109.721^\\circ$. Above $\\theta_c$ the optimal shape is a convex teardrop that comes out of the corner back first. The proof follows Baek's strategy: bound the area of every sofa by a quantity that depends concavely on its shape, and show that the proposed shape maximizes it. For obtuse angles the path of the inner corner can loop, and we show that the bound still holds using an exact formula for its concavity. For the teardrop we construct a new concave bound. Equality in each bound gives uniqueness. All inequalities are proved analytically, and the main theorem and every numbered result are formally verified in Lean 4.",
+   "abs": "https://arxiv.org/abs/2612.17938",
+   "pdf": "https://arxiv.org/pdf/2612.17938"
+  },
+  {
+   "id": "2612.17977",
+   "type": "new",
+   "title": "Isomorphic linear-forest bisections of cubic graphs with paths of order at most four",
+   "authors": [
+    "Artem Solganik (Technical University of Munich)",
+    "Egor Yurov (National Research Nuclear University MEPhI)",
+    "Aleksandr Mamleev (National Research Nuclear University MEPhI)",
+    "Dmitrii Iarochkin (Central University)",
+    "Daniil Shapko (MIREA - Russian Technological University)"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "42 pages. Supplementary computational materials are included as ancillary files",
+   "abstract": "Ando conjectured that every cubic graph has a bisection whose two classes induce isomorphic subgraphs. Abreu, Goedgebeur, Labbate and Mazzuoccolo conjectured that the two classes can be chosen to induce isomorphic linear forests, and asked whether every path can be required to have at most four vertices. We prove this for every finite simple cubic graph. The bound four is best possible, since every such bisection of the Petersen graph induces a path on four vertices and an isolated vertex in each class. The proof is uniform and computer-free, and it covers cubic graphs with bridges, where two classes inducing matchings need not exist; for connected bridgeless graphs other than the Petersen graph, Liu has recently proved the stronger statement that the paths can be required to have at most two vertices. Together with a 4-regular example and a construction of Feinsilber for $d\\ge 5$, it follows that every $d$-regular graph of even order has an isomorphic bisection exactly when $d\\le 3$. The proof starts, as Liu's does, from the red-blue colourings of minimum energy on the boundary between the two basins of a recolouring dynamics. We show that these colourings are rigid and that their rigidity propagates through the whole graph. Replacing the global minimum by certified descents makes the proof constructive: a deterministic algorithm finds such a bisection of a cubic graph on $n$ vertices in time $O(n^3)$.",
+   "abs": "https://arxiv.org/abs/2612.17977",
+   "pdf": "https://arxiv.org/pdf/2612.17977"
+  },
+  {
+   "id": "2612.18481",
+   "type": "new",
+   "title": "A solution to Wojda's conjecture on digraph packing",
+   "authors": [
+    "Maciej Cisiński",
+    "Andrzej Żak"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We prove the fixed-$m$ case of Wojda's conjecture: for every fixed integer $m\\ge2$ and all sufficiently large $n$, any two $n$-vertex digraphs $D,D'$ satisfying \\[ |A(D)|\\le n-m \\qquad\\text{and}\\qquad |A(D')|\\le 2n-\\left\\lfloor\\frac{n}{m}\\right\\rfloor-1 \\] pack. Combined with earlier results, the fixed-$m$ bound establishes Wojda's conjecture for all sufficiently large $n$ and every $2\\le m\\le n/2$.",
+   "abs": "https://arxiv.org/abs/2612.18481",
+   "pdf": "https://arxiv.org/pdf/2612.18481"
+  },
+  {
+   "id": "2612.17598",
+   "type": "new",
+   "title": "Vacillating tableaux, evacuation and reversal: a proof of Rubey's conjecture",
+   "authors": [
+    "Guillaume Lecomte"
+   ],
+   "categories": [
+    "math.CO",
+    "math.QA",
+    "math.RT"
+   ],
+   "primary": "math.CO",
+   "comments": "24 pages, 4 figures. Comments welcome",
+   "abstract": "Vacillating tableaux are lattice paths in the Weyl chamber of the orthogonal group. Rubey conjectured that Jagenteufel's bijection between Riordan paths and standard tableaux turns Schützenberger evacuation into path reversal, and Okada counted, in even dimension, the paths that end at a column. We show that Proctor's orthogonal insertion of 1990 gives, in every dimension, a bijection between standard tableaux with rows of equal parity and closed paths that turns evacuation into reversal, and that closing an open path yields an explicit branching bijection for every final shape. The proof reads each cut shape from the edges of a perfect matching that cross the cut, and evacuation becomes the reflection of this matching. This proves Rubey's conjecture and gives a bijective proof of Okada's enumeration. We then explain these symmetries: Proctor's insertion is the crystal limit of a canonical decomposition under the type AI quantum symmetric pair, which makes Watanabe's recording map explicit and realizes evacuation by a reversal operator on invariant vectors.",
+   "abs": "https://arxiv.org/abs/2612.17598",
+   "pdf": "https://arxiv.org/pdf/2612.17598"
+  },
+  {
+   "id": "2612.17397",
+   "type": "cross",
+   "title": "An Explicit Optimal Separation of BPP from NP in Number-on-Forehead Communication Complexity",
+   "authors": [
+    "Haoyu Wang",
+    "Yimeng Wang",
+    "Pei Wu"
+   ],
+   "categories": [
+    "cs.CC",
+    "cs.IT",
+    "math.CO"
+   ],
+   "primary": "cs.CC",
+   "comments": "",
+   "abstract": "For every fixed $k\\ge3$, we construct an explicit total Boolean function in the $k$-player number-on-forehead model with public-coin randomized communication complexity $O_k(1)$ and nondeterministic communication complexity $\\Omega_k(n)$, where $n$ is the number of bits on each forehead. This extends the explicit three-player separations of Kelley, Lovett, and Meka (STOC 2024) and Kelley and Lyu (FOCS 2025) to every fixed number of players, and as a side product improves the three-player nondeterministic lower bound from $\\Omega(n^{1/2})$ to the optimal $\\Omega(n)$. Our construction is based on algebraic geometry codes.",
+   "abs": "https://arxiv.org/abs/2612.17397",
+   "pdf": "https://arxiv.org/pdf/2612.17397"
+  },
+  {
+   "id": "2612.18064",
+   "type": "new",
+   "title": "Good orientations of graphs on closed surfaces",
+   "authors": [
+    "Shohei Koizumi",
+    "Kazuki Sasajima",
+    "Yusuke Suzuki"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "An orientation of a graph embedded on a closed surface is {\\em good} if incoming edges and outgoing edges appear alternately around each even vertex. Nakamoto and Suzuki characterized Eulerian graphs on closed surfaces having good orientations and proposed a conjecture for general graphs. In this paper, we prove the conjecture, i.e., we characterize not necessarily Eulerian graphs on closed surfaces having good orientations. We also discuss better orientations, which impose an additional condition on odd vertices, and propose a problem on them.",
+   "abs": "https://arxiv.org/abs/2612.18064",
+   "pdf": "https://arxiv.org/pdf/2612.18064"
+  },
+  {
+   "id": "2612.17601",
+   "type": "new",
+   "title": "Infinite sumsets with multiplicative patterns",
+   "authors": [
+    "Jan Kuś"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "If $A\\subset\\mathbb{N}$ has positive upper logarithmic density, $\\ell\\geq 2$, and $r\\in\\mathbb{N}$, then there exist infinite sets $X_1,\\ldots,X_\\ell\\subset\\mathbb{N}$ and finite sets $Y_i\\subset X_i$ ($2\\leq i\\leq\\ell$) with $|Y_i|=r$ such that $X_1+\\cdots+X_\\ell-(\\ell-1)\\subset A$ and $X_1Y_2\\cdots Y_\\ell\\subset A$. We prove a stronger statement allowing additional infinite summands and unshifted variants under Richter's multiplicatively invariant density. We also obtain infinite sumsets $X_1+\\cdots+X_m\\subset A$ with $X_1\\subset A$ and $xy^s\\in A$ for all $x\\in X_1$ and all $y$ in an arbitrarily large finite subset of $X_2$, under a density hypothesis of Richter and Tsinas.",
+   "abs": "https://arxiv.org/abs/2612.17601",
+   "pdf": "https://arxiv.org/pdf/2612.17601"
+  },
+  {
+   "id": "2612.18146",
+   "type": "new",
+   "title": "Integer projections and capacity: new upper bounds for binary codes",
+   "authors": [
+    "Pin-Chieh Tseng",
+    "Wei-Hsuan Yu"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.IT"
+   ],
+   "primary": "math.CO",
+   "comments": "6 pages",
+   "abstract": "Let $A(n,d)$ be the largest size of a binary code of length $n$ and minimum distance $d$. We strengthen Delsarte's linear programming bound, for a fixed code size $M$, by two families of linear inequalities in the distance distribution $x=(x_0,\\dots,x_n)$ of the code. The first family expresses integrality: for every $t$-dimensional subspace $W$, the codewords fall into the cosets of $W^{\\perp}$ in integer numbers, so the number of ordered pairs of codewords in a common coset is at least $\\frac{M^2+r(2^t-r)}{2^{t}}$, where $r=M \\bmod 2^{t}$. Averaged over coordinate permutations, this becomes $\\sum_{i}\\kappa_{i}(W) x_{i} \\geq \\frac{M^2+r(2^t-r)}{2^{t}M}$, where $\\kappa_{i}(W)$ is the proportion of weight-$i$ vectors that lie in $W^{\\perp}$. The second family expresses capacity: the codewords that agree on $s$ fixed coordinates form a code of length $n-s$. This bounds the same kind of pair count from above and, in the extreme case, forces the code to be an orthogonal array. With certificates, we obtain $A(17,4)\\leq 3272$ and $A(18,4) \\leq 6543$; the latter improves the semidefinite programming bound $6551$. A column-generation search with exact rational Farkas certificates gives in addition $A(19,4)\\leq 13081$, $A(20,4)\\leq 26162$, $A(21,4)\\leq 43681$, $A(25,4)\\leq 599174$, $A(26,4)\\leq 1198348$, $A(27,4)\\leq 2396696$, $A(24,6)\\leq 24105$, $A(26,6)\\leq 84257$ and $A(28,6)\\leq 291268$.",
+   "abs": "https://arxiv.org/abs/2612.18146",
+   "pdf": "https://arxiv.org/pdf/2612.18146"
+  },
+  {
+   "id": "2612.18393",
+   "type": "new",
+   "title": "A Proof of the Kézdy--Snevily Conjecture",
+   "authors": [
+    "Jianfeng Hou",
+    "Caiyun Hu",
+    "Hezhi Wang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "For $1\\le k<n$, let $a_1,\\ldots,a_k$ be elements of the cyclic group $\\Zn$, with repetitions allowed. We prove that there is a permutation $\\pi\\in S_k$ such that the residues $i+a_{\\pi(i)}$, $1\\le i\\le k$, are pairwise distinct, resolving a conjecture of Kézdy and Snevily.",
+   "abs": "https://arxiv.org/abs/2612.18393",
+   "pdf": "https://arxiv.org/pdf/2612.18393"
+  },
+  {
+   "id": "2612.18992",
+   "type": "new",
+   "title": "Tau functions in the dimer model",
+   "authors": [
+    "Tomas Berggren",
+    "Alexei Borodin",
+    "Terrence George"
+   ],
+   "categories": [
+    "math.CO",
+    "math.AG"
+   ],
+   "primary": "math.CO",
+   "comments": "45 pages, 16 figures",
+   "abstract": "For a periodic bipartite planar dimer model, the toric Kasteleyn matrix and a choice of boundary conditions determine a line bundle on the spectral curve. We define the associated $\\tau$-function as the canonical element of its determinant of cohomology. We identify this $\\tau$-function with the multiweb partition function on a corresponding finite subgraph and with a theta function on the Jacobian of the spectral curve. Its bilinear identity generalizes Kuo's graphical condensation in the first representation and is Fay's trisecant identity in the second. The multiweb formula gives a combinatorial interpretation for the cluster variables obtained by applying spider moves in general periodic bipartite graphs, extending Speyer's perfect matching formula for the octahedron recurrence.",
+   "abs": "https://arxiv.org/abs/2612.18992",
+   "pdf": "https://arxiv.org/pdf/2612.18992"
+  },
+  {
+   "id": "2612.17568",
+   "type": "cross",
+   "title": "Gilbreath's conjecture for a sieved random set: Granville's model",
+   "authors": [
+    "Miguel Esteban Perez Ibarra",
+    "Jaziel Flores Rodriguez"
+   ],
+   "categories": [
+    "math.PR",
+    "math.CO",
+    "math.MG",
+    "math.NT"
+   ],
+   "primary": "math.PR",
+   "comments": "22 pages, 6 figures. Ancillary files contain the programs for the numerical checks",
+   "abstract": "Chase, Hunter and Tao proved that the analogue of Gilbreath's conjecture holds almost surely when the normalized prime gaps are replaced by independent geometric random variables (Cramér's model), and left aside Granville's refinement of that model, in which integers with a small prime factor are discarded before the random selection. In Granville's model the gaps are neither independent nor free of local obstructions. We prove that the analogue of Gilbreath's conjecture holds almost surely for the gap sequence of a single random set of Granville type, in the dyadic specification of Banks, started at the first block on which the model sieves by 2. The proof uses the tower machinery of Chase-Hunter-Tao with three new ingredients: a weighted form of their tower lemma that needs conditional escape from 2-separated sets only on a positive proportion of indices; an explicit formula for the law of a gap given all later elements of the set; and an elementary second-moment count showing that a positive proportion of sieve survivors have a pair of survivors at distance 2 nearby on both sides. No lower-bound sieve is used. We also describe the argument geometrically: adjoining an element at either end of a sequence folds a half-line along a diagonal of the array, as in Muney's work on extensions of Gilbreath sequences, and the proof shows that for a positive proportion of the gaps the folded point has two adjacent positions, each with conditional probability at least a constant multiple of the selection probability. In these terms we prove a stronger statement: almost surely, from some point on, the values of the next gap that keep the new diagonal entry in {0,1} form a full interval [0, sigma_n + 1], where sigma_n, the sum of the last antidiagonal of the array, is at least cn/log n after n gaps.",
+   "abs": "https://arxiv.org/abs/2612.17568",
+   "pdf": "https://arxiv.org/pdf/2612.17568"
+  },
+  {
+   "id": "2612.17934",
+   "type": "cross",
+   "title": "A sharp bound for weighted Bernoulli sums at their means",
+   "authors": [
+    "Shiao Liu"
+   ],
+   "categories": [
+    "math.PR",
+    "math.CO"
+   ],
+   "primary": "math.PR",
+   "comments": "116 pages, including technical appendices. Computer-assisted proof of the Milojevic-Sudakov conjecture",
+   "abstract": "Let $S$ be a finite sum of independent Bernoulli($p$) variables with positive real weights. We prove the conjecture of Milojević and Sudakov that $\\Pr(S \\geq \\mathbb{E}S) \\geq p$ for $0 \\leq p \\leq 1/3$, together with the strict-exceedance bound for $0 < p < 1/3$. We characterize equality in both inequalities. The proof combines deletion and exclusion couplings, a joint moment comparison for the actual remainder, and a four-color Fourier argument near $1/3$ using the three largest coordinates. Analytic estimates remove complete parameter regions; exact rational certificates establish the remaining continuous-domain inequalities. For zero-sum populations with equal negative entries and a bounded number of nonnegative entries, we obtain at least $\\binom{n-1}{k-1}$ nonnegative $k$-sums whenever $n \\geq 3k$ and $n$ is sufficiently large.",
+   "abs": "https://arxiv.org/abs/2612.17934",
+   "pdf": "https://arxiv.org/pdf/2612.17934"
+  },
+  {
+   "id": "2612.17907",
+   "type": "new",
+   "title": "Sharp asymptotics for equilateral subgroups of the $\\ell_1$ and $\\ell_2$ tori",
+   "authors": [
+    "Aimin Guo"
+   ],
+   "categories": [
+    "math.CO",
+    "math.GR"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "For $p=1,2$, we prove that the largest finite equilateral subgroup of the $n$-dimensional torus with the product $\\ell_p$ metric has order $(\\pi^2/4+o(1))n$ as $n\\to\\infty$. In Question 7 of the 2026 Oberwolfach report on combinatorics, Alon asked whether the maximum size of an equilateral set in the product $\\ell_p$ metric on the $n$-dimensional torus is $2n+1$ whenever $2n+1$ is prime. We answer this question negatively for both $p=1$ and $p=2$. In dimension 36, the maximum subgroup order is 81 in both metrics, exceeding the prime $73=2\\cdot36+1$. For $p=1$, a subgroup of order 18 in dimension 8 also exceeds the prime $17=2\\cdot8+1$. For $p\\ge 3$ and every odd composite $m$, we show that $(\\mathbb{Z}/m\\mathbb{Z})^2$ cannot be embedded as an equilateral subgroup of a torus with the product $\\ell_p$ metric.",
+   "abs": "https://arxiv.org/abs/2612.17907",
+   "pdf": "https://arxiv.org/pdf/2612.17907"
+  },
+  {
+   "id": "2612.18070",
+   "type": "new",
+   "title": "Maximum cuts of tournaments",
+   "authors": [
+    "Ken-ichi Kawarabayashi",
+    "Lucas Picasarri-Arrieta",
+    "Chunlei Zu"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.DM"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $T$ be a tournament on $n$ vertices. We denote by $\\mathscr{P}(T)$ the largest $c\\in \\mathbb{N}$ such that $T$ admits a vertex-partition $(X,Y)$ with at least $c$ arcs in each direction between $X$ and $Y$. Similarly, we denote by $\\mathscr{B}(T)$ the largest $c\\in \\mathbb{N}$ such that $T$ admits a vertex-partition $(X,Y)$ with $\\big||X|-|Y|\\big| \\leq 1$ and at least $c$ arcs in each direction between $X$ and $Y$. We establish lower bounds on $\\mathscr{P}(T)$ and $\\mathscr{B}(T)$. More precisely, we show that if $n$ is even then $\\mathscr{P}(T) \\geq \\mathscr{B}(T) \\geq \\tfrac{1}{8}n^2 - \\tfrac{1}{4}n$, and if $n$ is odd then $\\mathscr{P}(T) \\geq \\tfrac{1}{8}n^2 - \\tfrac{1}{4}n + \\tfrac{3}{8} n^{2/3} - O(n^{1/3})$ and $\\mathscr{B}(T) \\geq \\tfrac{1}{8}n^2 - \\tfrac{1}{4}n + \\tfrac{1}{2} \\sqrt{n} - 3$. All three bounds are asymptotically tight. For every even integer $n$, we construct a tournament $T$ on $n$ vertices with $\\mathscr{P}(T) = \\tfrac{1}{8}n^2 -\\tfrac{1}{4}n$. For every odd integer $n$ we construct tournaments $T_1$ and $T_2$ on $n$ vertices such that $\\mathscr{P}(T_1) \\leq \\tfrac{1}{8}n^2 - \\tfrac{1}{4}n + (\\tfrac{3}{8}+o(1))n^{2/3}$ and $\\mathscr{B}(T_2) \\leq \\tfrac{1}{8}n^2 - \\tfrac{1}{4}n + (\\tfrac{1}{2} +o(1))\\sqrt{n}$. We further show that, for infinitely many odd integers $n$, our lower bound on $\\mathscr{B}(T)$ differs by less than $3$ from the optimal value.",
+   "abs": "https://arxiv.org/abs/2612.18070",
+   "pdf": "https://arxiv.org/pdf/2612.18070"
+  },
+  {
+   "id": "2612.18372",
+   "type": "cross",
+   "title": "Random Puncturings of MRD Codes and the Ultimate GM-MRD Conjecture",
+   "authors": [
+    "Ferdinando Zullo"
+   ],
+   "categories": [
+    "cs.IT",
+    "math.CO"
+   ],
+   "primary": "cs.IT",
+   "comments": "",
+   "abstract": "Guo, Xing, Yuan and Zhang conjectured that the generic-kernel-pattern property of Gabidulin codes, the rank-metric analogue of the GM-MDS property of Reed-Solomon codes, is shared by random puncturings of arbitrary maximum rank distance (MRD) codes. We prove this Ultimate GM-MRD conjecture whenever the base field $\\mathbb{F}_q$ has at least $k$ elements, where $k$ is the dimension of the code. Let $\\mathcal{C}$ be an arbitrary $[N,k]$ MRD code over $\\mathbb{F}_{q^m}$ and let $A$ be a uniformly random full-rank $N\\times n$ matrix over $\\mathbb{F}_q$. Then $\\mathcal{C} A$ attains every generic kernel pattern except with probability exponentially small in $N$, with an explicit bound that is uniform in $m$ and in $\\mathcal{C}$. By higher-order duality, the dual of $\\mathcal{C} A$ is average-radius list decodable up to the generalized Singleton bound for every list size. Applied to full-length Gabidulin codes, the theorem also gives a proof of the GM-MRD theorem for Gabidulin codes with random evaluation points that does not use linearized polynomials. The proof combines two ingredients. The first is a low-degree determinant attached to each maximal generic kernel pattern, based on the matrix representation of Guo, Xing, Yuan and Zhang; we show that it is nonzero and has degree at most $k-1$ in each block of variables. The second is a Schwartz-Zippel lemma for MRD codes, proved by additive polarization: a nonzero polynomial of degree less than $k$ in each block rarely vanishes at random points of the $q$-system of an MRD code, even though these points form an exponentially small subset of the ambient space.",
+   "abs": "https://arxiv.org/abs/2612.18372",
+   "pdf": "https://arxiv.org/pdf/2612.18372"
+  },
+  {
+   "id": "2612.18726",
+   "type": "new",
+   "title": "A proof of the Chen--Lih--Wu conjecture on equitable coloring",
+   "authors": [
+    "Ilkyoo Choi",
+    "Kamil Sieniawski"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "A proper coloring is \\emph{equitable} if the sizes of its color classes differ by at most $1$. We prove the 1994 conjecture of Chen, Lih, and Wu: for every $k\\geq 3$, the only connected graphs with maximum degree at most $k$ that have no equitable $k$-coloring are $K_{k+1}$ and, when $k$ is odd, $K_{k,k}$. As a corollary, we establish Meyer's 1973 conjecture that every connected graph of maximum degree $k$ has an equitable coloring with at most $k$ colors unless it is a complete graph or an odd cycle.",
+   "abs": "https://arxiv.org/abs/2612.18726",
+   "pdf": "https://arxiv.org/pdf/2612.18726"
+  },
+  {
+   "id": "2612.18967",
+   "type": "new",
+   "title": "Graphs with large fractional chromatic number and tiny Hall ratio",
+   "authors": [
+    "James Davies",
+    "Meike Hatzel",
+    "Liana Yepremyan"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.DM"
+   ],
+   "primary": "math.CO",
+   "comments": "9 pages, comments are welcome!",
+   "abstract": "We prove a conjecture of Walczak that there are graphs with arbitrarily large fractional chromatic number and Hall ratio arbitrarily close to 2.",
+   "abs": "https://arxiv.org/abs/2612.18967",
+   "pdf": "https://arxiv.org/pdf/2612.18967"
+  },
+  {
+   "id": "2612.18564",
+   "type": "new",
+   "title": "The Erdős Matching Conjecture for families with no three pairwise disjoint sets: all n for sufficiently large r",
+   "authors": [
+    "Daniel-Antoniu Bence-Muk"
+   ],
+   "categories": [
+    "math.CO",
+    "math.PR"
+   ],
+   "primary": "math.CO",
+   "comments": "35 pages. The certificate data, scripts and a copy of the Lean 4 formalization are in the ancillary files; the formalization is also at this https URL . Also deposited at doi: https://doi.org/10.5281/zenodo.25025071",
+   "abstract": "Let $\\mathcal{F}$ be a family of $r$-element subsets of an $n$-element set with no three pairwise disjoint members. We prove that $|\\mathcal{F}| \\le \\binom{n}{r} - \\binom{n-2}{r}$ for every $r$ and every $n \\ge 3r + 10\\sqrt{r}$, and for every $n \\ge 3r+1$ provided $r$ is sufficiently large; in both cases equality holds only for the families of all $r$-sets meeting a fixed pair of points. Together with Kleitman's theorem for $n=3r$, this settles the case of matching number two of the Erdős Matching Conjecture for all sufficiently large $r$. The previous best range for general $r$ was $n \\ge 5r-2$, due to Frankl. We also prove the $p$-biased version on its full range: if $\\mathcal{A}$ is a family of non-empty subsets of a finite set with no three pairwise disjoint members, then $\\mu_p(\\mathcal{A}) \\le 1-(1-p)^2$ for all $0<p\\le 1/3$, with equality only for the analogous two-point families. This settles a case of a conjecture of Csóka on optimal stakes in simultaneous bets. The proofs are based on an induction over coordinates in which a shifted family is described by the measures of its link and its deletion at the first coordinate; the inclusion between the two halves forced by shifting turns the influence of the next coordinate into a supermartingale. The induction is closed by explicit polynomial potentials, and the near-extremal range is handled by a spectral argument on the Johnson scheme together with a discrete induction on slices. The finitely many numerical inequalities on which the proofs rely are verified in exact integer arithmetic; the proofs of the main theorems have in addition been formalised in the Lean 4 proof assistant.",
+   "abs": "https://arxiv.org/abs/2612.18564",
+   "pdf": "https://arxiv.org/pdf/2612.18564"
+  },
+  {
+   "id": "2612.18532",
+   "type": "cross",
+   "title": "Rado's Covering Problem and Kissing Numbers",
+   "authors": [
+    "Nicola Wengiel"
+   ],
+   "categories": [
+    "math.MG",
+    "math.CO"
+   ],
+   "primary": "math.MG",
+   "comments": "7 pages",
+   "abstract": "Rado's covering problem for the Euclidean unit ball $B^d$ asks for the largest constant $f(B^d)$ such that every finite family of unit balls in $\\mathbb{R}^d$ contains a pairwise disjoint subfamily whose union has volume at least $f(B^d)$ times the volume of the union of the family. We prove that $f(B^d) \\ge \\frac{1}{2}\\beta^{-d}$ for every $d$, where $\\beta = 3\\sqrt{3}/2 \\approx 2.598$. This is an exponential improvement over the recent bound of Dall'Ara and Dumitrescu, who proved $f(B^d) \\ge 2.910^{-d}$ for large $d$. In the other direction, families of unit balls centered at the origin and on a sphere of radius $2$ show that $3^d f(B^d)$ is at most the kissing number $\\tau_d$. Since $3/\\beta = 2/\\sqrt{3}$, this means that the base $\\beta$ cannot be lowered without an exponential improvement of the classical lower bound $\\tau_d \\ge (2/\\sqrt{3})^{d+o(d)}$ of Chabauty, Shannon and Wyner. Moreover, if this bound is tight, then $f(B^d) = \\beta^{-d+o(d)}$.",
+   "abs": "https://arxiv.org/abs/2612.18532",
+   "pdf": "https://arxiv.org/pdf/2612.18532"
+  },
+  {
+   "id": "2612.18845",
+   "type": "cross",
+   "title": "Sums of four squares of primes",
+   "authors": [
+    "Ben Green",
+    "Sarah Peluse"
+   ],
+   "categories": [
+    "math.NT",
+    "math.CO"
+   ],
+   "primary": "math.NT",
+   "comments": "15 pages",
+   "abstract": "We show that every sufficiently large $N \\equiv 4$ mod $24$ may be written as $p_1^2 + p_2^2 + p_3^2 + p_4^2$.",
+   "abs": "https://arxiv.org/abs/2612.18845",
+   "pdf": "https://arxiv.org/pdf/2612.18845"
+  },
+  {
+   "id": "2612.18898",
+   "type": "new",
+   "title": "Combinatorial reciprocity for coinvariant rings",
+   "authors": [
+    "Sutanay Bhattacharya",
+    "John Lentfer"
+   ],
+   "categories": [
+    "math.CO",
+    "math.RT"
+   ],
+   "primary": "math.CO",
+   "comments": "21 pages",
+   "abstract": "Stanley (1974) introduced the framework of combinatorial reciprocity theorems, which are results that formally extend combinatorial functions $f(k)$ to include negative integer inputs, so that $f(-k)$ is equal to another combinatorial function $g(k)$, up to a sign. In this paper, we establish a reciprocity theory of this kind for the Frobenius series of a coinvariant ring, which is a symmetric function that records its structure as a symmetric group module. We prove a formula for the \"negative evaluation\" of a Frobenius series of a coinvariant ring, and consequently prove a conjecture of F. Bergeron (2024) connecting the Frobenius series of the coinvariant ring in $k$ sets of commuting variables at the negative evaluation $k=-2$ with the Catalan numbers. In particular, its \"dimension\" is a Catalan number, up to a sign. We extend the final result to all irreducible real reflection groups.",
+   "abs": "https://arxiv.org/abs/2612.18898",
+   "pdf": "https://arxiv.org/pdf/2612.18898"
+  },
+  {
+   "id": "2612.18277",
+   "type": "new",
+   "title": "Off-diagonal Ramsey numbers of generalized books",
+   "authors": [
+    "Lulu Dai",
+    "Chunchao Fan",
+    "Qizhong Lin"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "For a fixed integer $r \\geq 3$, let $B_n^{(r)}$ be the graph consisting of $n$ copies of the complete graph $K_{r+1}$ sharing a common $K_r$. The asymptotics of the off-diagonal Ramsey number $R(B_{\\lceil\\alpha n\\rceil}^{(r)},B_n^{(r)})$ were previously known only for sufficiently small $\\alpha$, due to Nikiforov and Rousseau, and for $\\alpha$ sufficiently close to $1$, due to Conlon, Fox and Wigderson. We prove that for every $0 < \\alpha \\leq 1$, $R(B_{\\lceil\\alpha n\\rceil}^{(r)},B_n^{(r)}) = (\\max\\{r,(1+\\alpha^{1/r})^r\\}+o(1))n$. This answers the question of Conlon, Fox and Wigderson about the intermediate range for every $r \\geq 3$. The transition from the complete $r$-partite construction to the biased random construction occurs at $\\alpha_r=(r^{1/r}-1)^r$. Our proof combines a refined regularity lemma with a new uniform scalar inequality governing the extension counts of monochromatic cliques.",
+   "abs": "https://arxiv.org/abs/2612.18277",
+   "pdf": "https://arxiv.org/pdf/2612.18277"
+  },
+  {
+   "id": "2612.18762",
+   "type": "new",
+   "title": "Graphs of maximum degree $k \\ge 4$ are packing $(1^{k-1},2^2)$-colorable",
+   "authors": [
+    "Xinmin Hou",
+    "Xujun Liu",
+    "Xiangyang Wang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "16 pages, 4 figures",
+   "abstract": "An $i$-independent set is a vertex set whose pairwise vertex distance is at least $i+1$. A packing $(1^k,2^{\\ell})$-coloring of a graph is a partition of its vertex set into $k$ independent sets and $\\ell$ $2$-independent sets. Brooks' Theorem says every connected graph $G$ of maximum degree $k$ ($k$-degree) is packing $(1^k)$-colorable unless $G$ is the complete graph or an odd cycle. Mortada and Togni proved every $k$-degree graph has a packing $(1^{k-1}, 2^k)$-coloring. They also conjectured that every $k$-degree graph is packing $(1^{k-1}, 2^{k-1}, 3)$-colorable, for all $k \\ge 3$, and asked whether every $(k-1)$-saturated $k$-degree graph is packing $(1^{k-1},2^2)$-colorable. In this paper, we prove an analogue result of Brooks' Theorem that for every $k\\ge4$, every $k$-degree graph has a packing $(1^{k-1},2^2)$-coloring. Our result is the best possible due to constructions of $k$-degree graphs without a packing $(1^{k-1},2)$-coloring. As a corollary of our result, the conjecture and open problem of Mortada and Togni are answered in the positive.",
+   "abs": "https://arxiv.org/abs/2612.18762",
+   "pdf": "https://arxiv.org/pdf/2612.18762"
+  }
+ ],
+ "surveys": [
+  {
+   "id": "2612.18993",
+   "type": "cross",
+   "title": "Additive Combinatorics and Quantum Information Theory",
+   "authors": [
+    "Jop Briët",
+    "Davi Castro-Silva",
+    "Arkopal Dutt",
+    "Tom Gur"
+   ],
+   "categories": [
+    "cs.CC",
+    "math.CO"
+   ],
+   "primary": "cs.CC",
+   "comments": "25 pages. This survey will appear in the Complexity Theory Column of ACM SIGACT News",
+   "abstract": "In recent years, deep connections have emerged between quantum information theory and additive combinatorics, yielding new algorithms and mathematical insights in both fields. We survey these bidirectional connections, highlighting the interplay of structural theorems and higher-order Fourier analysis with quantum testing and learning, average-case complexity, de-quantization, and structure-versus-randomness decompositions.",
+   "abs": "https://arxiv.org/abs/2612.18993",
+   "pdf": "https://arxiv.org/pdf/2612.18993"
+  },
+  {
+   "id": "2612.18485",
+   "type": "new",
+   "title": "Polyominoes with maximum convex hull: a diploma thesis and beyond",
+   "authors": [
+    "Sascha Kurz"
+   ],
+   "categories": [
+    "math.CO",
+    "math.MG"
+   ],
+   "primary": "math.CO",
+   "comments": "137 pages, 41 figures, 19 tables. Part I is the digitized diploma thesis (Bayreuth, 2004) in its original wording; Part II is a survey with new results, written with AI assistance. Comments more than welcome",
+   "abstract": "This document has two parts. Part I is the diploma thesis \"Polyominoes with maximum convex hull\" (Bayreuth, 2004), reproduced in its original wording. It shows that an $n$-cell polyomino has a convex hull of area at most $n+\\frac12\\lfloor\\frac{n-1}2\\rfloor\\lfloor\\frac n2\\rfloor$ (a bound of Bezdek, Braß and Harborth) and proves their conjecture for the volume of the convex hull of polycubes in every dimension. (A shortened journal version is arXiv preprint math/0702786 .) Part II reports what has happened since, including new results and pointers to the recent literature.",
+   "abs": "https://arxiv.org/abs/2612.18485",
+   "pdf": "https://arxiv.org/pdf/2612.18485"
+  }
+ ],
+ "listed_new": 46,
+ "listed_cross": 27
+}
