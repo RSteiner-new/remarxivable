@@ -1,0 +1,563 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T09:45:27Z",
+ "status": "final",
+ "source": "https://arxiv.org/list/math.CO/new",
+ "screened": 181,
+ "screened_new": 124,
+ "screened_cross": 57,
+ "scored": 181,
+ "shown": 30,
+ "order": "random",
+ "papers": [
+  {
+   "id": "2612.21528",
+   "type": "new",
+   "title": "Lieb's permanental dominance conjecture for ordinary immanants",
+   "authors": [
+    "Suvrit Sra"
+   ],
+   "categories": [
+    "math.CO",
+    "math.PR",
+    "math.RA"
+   ],
+   "primary": "math.CO",
+   "comments": "90 pages. Early release; verified by AI, human verification and polishing pending. Supporting certificate archive is available at this https URL (also deposited on Hexagon at this https URL )",
+   "abstract": "We prove Lieb's permanental dominance conjecture for ordinary immanants. For every Hermitian positive semidefinite matrix $A$ of order $n$ and every partition $\\lambda\\vdash n$, we show that $\\mathrm{Imm}_\\lambda(A)\\le\\chi^\\lambda(1)\\operatorname{per} A$, where $\\chi^\\lambda(1)$ is the degree of the corresponding irreducible character of $S_n$. The proof compares two normalized immanants whose Young diagrams differ by a merger of the first two rows. We express both as linear combinations of the same nonnegative quantities. In the resulting extremal comparison, only even exchange degrees $k>18p/25$ can favor the original immanant, where $p$ is the length of its first row. We use deletion estimates and Gaussian integrals over flags to bound these contributions and compare them with the gap between the merged immanant and the permanent. The proof combines independently replayable integer and rational certificates through order $13456$ with a uniform analytic argument for all larger orders.",
+   "abs": "https://arxiv.org/abs/2612.21528",
+   "pdf": "https://arxiv.org/pdf/2612.21528"
+  },
+  {
+   "id": "2612.22851",
+   "type": "new",
+   "title": "Graphs with no induced subdivision of \\texorpdfstring{$K_4$}{K4} are 4-colorable",
+   "authors": [
+    "Hongyang Wang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We prove that if a graph contains no induced subdivision of $K_4$, then it is $4$-colorable. This settles a conjecture of Lévêque, Maffray and Trotignon (2012). The bound is sharp.",
+   "abs": "https://arxiv.org/abs/2612.22851",
+   "pdf": "https://arxiv.org/pdf/2612.22851"
+  },
+  {
+   "id": "2612.20697",
+   "type": "new",
+   "title": "Four colors on every four vertices under local constraints",
+   "authors": [
+    "Qiankun Liu",
+    "Chunxiang Wang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "12 pages",
+   "abstract": "An edge coloring of \\(K_n\\) is a \\((4,4)\\)-coloring if every set of four vertices spans at least four distinct colors. Let \\(f(n,4,4)\\) denote the minimum number of colors required in such a coloring. In 2004, Mubayi proved that \\(f(n,4,4)\\le\\sqrt n\\exp(O(\\sqrt{\\log n}))\\) and conjectured that \\(f(n,4,4)=\\Theta(\\sqrt n)\\). We prove this conjecture in a stronger form that allows additional local constraints on pairs of incident edges. For each vertex \\(P\\) of \\(K_n\\), let \\(G_P\\) be a simple graph on \\(V(K_n)\\setminus\\{P\\}\\) with maximum degree at most \\(D\\). An edge coloring \\(\\chi\\) respects these constraints if \\(\\chi(PY)\\ne\\chi(PZ)\\) whenever \\(YZ\\in E(G_P)\\). Let \\(M(n,D)\\) denote the maximum, over all such families \\((G_P)_{P\\in V(K_n)}\\), of the minimum number of colors in a \\((4,4)\\)-coloring of \\(K_n\\) that respects all the prescribed constraints and contains no monochromatic triangle. We show that \\(M(n,D)=\\Theta(\\sqrt n+D)\\) uniformly for \\(0\\le D\\le n-2\\). In particular, taking \\(D=0\\) yields \\(f(n,4,4)=\\Theta(\\sqrt n)\\), confirming Mubayi's conjecture.",
+   "abs": "https://arxiv.org/abs/2612.20697",
+   "pdf": "https://arxiv.org/pdf/2612.20697"
+  },
+  {
+   "id": "2612.19833",
+   "type": "cross",
+   "title": "Singer vanishing and Gal's conjecture",
+   "authors": [
+    "Suyoung Choi"
+   ],
+   "categories": [
+    "math.GR",
+    "math.CO",
+    "math.GT"
+   ],
+   "primary": "math.GR",
+   "comments": "23 pages, 1 figure",
+   "abstract": "We prove Singer vanishing for finite aspherical Poincaré duality complexes over $\\F_2$ whose fundamental groups virtually embed in right-angled Artin groups. As an application, we prove Gal's conjecture by showing that every flag $\\F_2$-homology sphere has nonnegative $\\gamma$-numbers. Furthermore, in dimensions at least three, we show that $\\gamma_2=0$ characterizes flag-stacked spheres, settling the Lutz--Nevo conjecture.",
+   "abs": "https://arxiv.org/abs/2612.19833",
+   "pdf": "https://arxiv.org/pdf/2612.19833"
+  },
+  {
+   "id": "2612.22673",
+   "type": "new",
+   "title": "A combinatorial rule for Schubert multiplication",
+   "authors": [
+    "Thomas Lam"
+   ],
+   "categories": [
+    "math.CO",
+    "math.AG"
+   ],
+   "primary": "math.CO",
+   "comments": "10 pages. Applet: this https URL Lean: this https URL",
+   "abstract": "We give a combinatorial counting rule for multiplication structure constants of Schubert polynomials.",
+   "abs": "https://arxiv.org/abs/2612.22673",
+   "pdf": "https://arxiv.org/pdf/2612.22673"
+  },
+  {
+   "id": "2612.20082",
+   "type": "new",
+   "title": "Denseness of single degree Turán spectra",
+   "authors": [
+    "Yang Xiao",
+    "Haotian Yang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "70 pages. A Lean 4 formalization of Theorem 1.1 and computational certificates are included as ancillary files",
+   "abstract": "The $\\ell$-degree Turán density of a $k$-graph $F$ is the limiting maximum of $\\delta_\\ell(H)/\\binom{n-\\ell}{k-\\ell}$ over $n$-vertex $k$-graphs $H$ avoiding $F$, where $\\delta_\\ell(H)$ is the minimum, over all $\\ell$-sets $S$, of the number of edges containing $S$. We prove that the $\\ell$-degree densities of single forbidden $k$-graphs are dense in $[0,1]$ whenever $k>\\ell\\ge4$, and for each $\\ell\\in\\{2,3\\}$ and all sufficiently large $k$. In the codegree case $\\ell=k-1$, Mubayi and Zhao asked whether the densities of single $k$-graphs are dense in $[0,1]$. We answer their question affirmatively for every $k\\ge5$.",
+   "abs": "https://arxiv.org/abs/2612.20082",
+   "pdf": "https://arxiv.org/pdf/2612.20082"
+  },
+  {
+   "id": "2612.22204",
+   "type": "new",
+   "title": "Total Coloring Conjecture Holds for Graphs with Large Constant Maximum Degree",
+   "authors": [
+    "Guantao Chen",
+    "Frederic Folz",
+    "Songling Shan"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "The main results of this paper have been formally verified in Lean 4 (v4.12.0). The complete formalization is available on GitHub at \\url{ this https URL }",
+   "abstract": "A total coloring of a graph assigns colors to its vertices and edges so that adjacent vertices, adjacent edges, and each edge and its ends receive different colors. The Total Coloring Conjecture of Behzad and Vizing asserts that every simple graph of maximum degree \\(\\Delta\\) has a total coloring with \\(\\Delta+2\\) colors. It is known for \\(\\Delta\\le5\\), and for larger \\(\\Delta\\) the results confirming it for general graphs require \\(\\Delta\\) to be at least about half the number of vertices. Molloy and Reed showed that \\(\\Delta+10^{26}\\) colors suffice when \\(\\Delta\\) is large. We prove the conjecture for all graphs of large constant maximum degree: there is an absolute constant \\(\\Delta_0\\) such that every finite simple graph of maximum degree \\(\\Delta\\ge\\Delta_0\\) has a total coloring with \\(\\Delta+2\\) colors.",
+   "abs": "https://arxiv.org/abs/2612.22204",
+   "pdf": "https://arxiv.org/pdf/2612.22204"
+  },
+  {
+   "id": "2612.21546",
+   "type": "new",
+   "title": "Sharp Dirac thresholds for the generalized Oberwolfach problem",
+   "authors": [
+    "Dong Yeap Kang",
+    "Abhishek Methuku",
+    "Pablo Oviedo"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "254 pages, 17 figures. The main theorem (Theorem 1.1) has been formalized in Lean 4 (see this https URL )",
+   "abstract": "We prove an asymptotically sharp Dirac-type generalization of the Oberwolfach problem, posed by Ringel in 1967, in which the decomposition may use a prescribed list of possibly different spanning $2$-regular graphs. For $r\\ge3$, let $C_r$ denote the cycle of length $r$, and let $\\delta_{C_r}$ denote the asymptotic Dirac threshold for $C_r$-decompositions, that is, the infimum of $d\\in[0,1]$ such that every sufficiently large $C_r$-divisible $n$-vertex graph with minimum degree at least $dn$ has a $C_r$-decomposition. For a nonempty set $\\mathcal{S}\\subseteq\\{3,4,\\ldots\\}$, let $\\delta_{\\mathcal{S}}:=\\sup_{r\\in\\mathcal{S}}\\delta_{C_r}$. We show that, for every $\\alpha>0$ and every nonempty $\\mathcal{S}\\subseteq\\{3,4,\\ldots\\}$, every sufficiently large $n$-vertex $D$-regular graph with $D$ even and $D\\ge(\\delta_{\\mathcal{S}}+\\alpha)n$ has an edge-decomposition into any prescribed list $F_1,\\ldots,F_{D/2}$ of $n$-vertex $2$-regular graphs whose cycle lengths lie in $\\mathcal{S}$. The degree condition is asymptotically best possible. Together with known results on the values of $\\delta_{C_r}$ for $r\\ge3$, this gives the asymptotic Dirac threshold for the generalized Oberwolfach problem for every set $\\mathcal S$ of cycle lengths. In particular, $D\\ge(3/4+\\alpha)n$ suffices for decompositions into any given collection of spanning $2$-regular graphs, which is asymptotically best possible. Our theorem settles, in a stronger form, conjectures of Glock, Joos, Kim, Kühn and Osthus (J. Eur. Math. Soc., 2021) and Glock, Kühn and Osthus (Surveys in Combinatorics 2021) on sharp Dirac thresholds for the Oberwolfach problem. It also determines, for every $r\\ge3$, the asymptotic Dirac threshold for resolvable $C_r$-decompositions of regular graphs.",
+   "abs": "https://arxiv.org/abs/2612.21546",
+   "pdf": "https://arxiv.org/pdf/2612.21546"
+  },
+  {
+   "id": "2612.20640",
+   "type": "cross",
+   "title": "The Steiner ratio of the Euclidean plane",
+   "authors": [
+    "Ilia Bardamov"
+   ],
+   "categories": [
+    "math.MG",
+    "math.CO"
+   ],
+   "primary": "math.MG",
+   "comments": "12 pages, no figures. Ancillary files include Lean 4 proofs of the marked inequality, sharpness and the original ATLAS statement",
+   "abstract": "We prove the Gilbert--Pollak conjecture. For every finite set of at least two points in the Euclidean plane, the length of a Steiner minimal tree is at least $\\sqrt{3}/2$ times the length of a minimum spanning tree. We prove a stronger inequality for points marked on the union of all minimum spanning trees of a second set. In an extremal counterexample all vertices of this union lie on the boundary of one face. A two-sided variation then forces the vertices onto a triangular lattice. We formalize both inequalities and sharpness in Lean 4.",
+   "abs": "https://arxiv.org/abs/2612.20640",
+   "pdf": "https://arxiv.org/pdf/2612.20640"
+  },
+  {
+   "id": "2612.20692",
+   "type": "new",
+   "title": "MDS Conjecture in Characteristic at Least Five",
+   "authors": [
+    "Bocong Chen",
+    "Jing Huang",
+    "Guanghui Zhang"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.IT"
+   ],
+   "primary": "math.CO",
+   "comments": "Initial version, 16 pages",
+   "abstract": "Let $q$ be a power of a prime $p\\ge5$. We prove that the maximum length of a linear maximum distance separable code of dimension $2\\le k\\le q$ over $\\F_q$ is $q+1$.",
+   "abs": "https://arxiv.org/abs/2612.20692",
+   "pdf": "https://arxiv.org/pdf/2612.20692"
+  },
+  {
+   "id": "2612.22819",
+   "type": "new",
+   "title": "A countable graph without an unfriendly partition",
+   "authors": [
+    "Jan Ouborny"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "An unfriendly partition of a graph is a partition of its vertex set into two classes such that every vertex has at least as many neighbours in the other class as in its own. Every finite graph has such a partition, and Cowan and Emerson conjectured that every infinite graph has one too. Shelah and Milner refuted this for uncountable graphs, but the countable case, known as the Unfriendly Partition Conjecture, remained open. In this paper we describe a counterexample. We remark that Jun Le Goh released a Lean formalization of a different counterexample on 5 December 2026. Our counterexample was found independently and enjoys the following additional surprising property: deleting its vertices of infinite degree, which form an independent set, leaves a graph all of whose components are finite trees.",
+   "abs": "https://arxiv.org/abs/2612.22819",
+   "pdf": "https://arxiv.org/pdf/2612.22819"
+  },
+  {
+   "id": "2612.22375",
+   "type": "new",
+   "title": "Reading books with weights improves Ramsey upper bounds",
+   "authors": [
+    "Jaehoon Kim",
+    "Hong Liu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We prove that the following bounds hold for sufficiently large $k$. \\[R(k,k)\\leq3.546^k,\\qquad R_3(k)\\leq24.24^k,\\qquad R_4(k)\\leq249.23^k.\\] The proofs are computer-free and need only a calculator to check the chosen parameters. Campos, Griffiths, Morris and Sahasrabudhe gave a computer-free proof of the bound $(4-2^{-7})^k$. We use the induction of Gupta, Ndiaye, Norin and Wei, which passes at each step from two vertex sets to smaller ones. We put probability weights on both sets and choose them to maximize a potential. Instead of shrinking the set of pages in a blue step, we keep all the pages and only change their weights. As a result, when the blue step fails, the red step keeps a larger guaranteed fraction of the potential than in the induction without weights.",
+   "abs": "https://arxiv.org/abs/2612.22375",
+   "pdf": "https://arxiv.org/pdf/2612.22375"
+  },
+  {
+   "id": "2612.21328",
+   "type": "new",
+   "title": "A proof of Thomassé's conjecture on long directed paths",
+   "authors": [
+    "Yangyang Cheng",
+    "Frederic Folz"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "This paper was generated by artificial intelligence and subsequently reorganized and edited by a human author",
+   "abstract": "Let $d\\geq 0$ be an integer. An oriented graph is a digraph with no $2$-cycles. We prove that every nonempty oriented graph of minimum outdegree at least $d$ contains a directed path of length $2d+1$, unless it is a disjoint union of regular tournaments of order $2d+1$. This settles a conjecture due to Stefan Thomassé in a strong form. This proof is obtained by using AI.",
+   "abs": "https://arxiv.org/abs/2612.21328",
+   "pdf": "https://arxiv.org/pdf/2612.21328"
+  },
+  {
+   "id": "2612.21789",
+   "type": "cross",
+   "title": "A proof of the Erdős--Oler conjecture",
+   "authors": [
+    "Guoqing Wang",
+    "Jun Yue",
+    "Xiangneng Zeng"
+   ],
+   "categories": [
+    "math.MG",
+    "math.CO"
+   ],
+   "primary": "math.MG",
+   "comments": "",
+   "abstract": "Let $L(n)$ be the least side length of an equilateral triangle containing $n$ points at pairwise distances at least one, and let $T_k=\\binom{k+2}{2}$. The Erdős--Oler conjecture asserts that deleting one point from a triangular array of $T_k$ points leaves the minimum unchanged even if all remaining points may move. In this paper, we resolve the conjecture by proving that $L(T_k-1)=L(T_k)=k$ for every integer $k\\ge1$. Our proof combines a weighted angle inequality on a Delaunay triangulation with a signed area identity for the surface obtained by replacing each face by a unit equilateral triangle.",
+   "abs": "https://arxiv.org/abs/2612.21789",
+   "pdf": "https://arxiv.org/pdf/2612.21789"
+  },
+  {
+   "id": "2612.22338",
+   "type": "new",
+   "title": "Every graph with no $K_7$ minor is $7$-colorable",
+   "authors": [
+    "Zdeněk Dvořák",
+    "Sergey Norin",
+    "Jérémie Turcotte"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Motivated by the first open case of Hadwiger's conjecture, we prove that every $K_7$-minor-free graph is $7$-colorable.",
+   "abs": "https://arxiv.org/abs/2612.22338",
+   "pdf": "https://arxiv.org/pdf/2612.22338"
+  },
+  {
+   "id": "2612.19123",
+   "type": "new",
+   "title": "The measurable chromatic number of three-dimensional Euclidean space is at least eight",
+   "authors": [
+    "King Tat Wong"
+   ],
+   "categories": [
+    "math.CO",
+    "math.MG"
+   ],
+   "primary": "math.CO",
+   "comments": "18 pages, 5 figures. Ancillary files: the two certificates, an exact rational verifier and a second script (Python standard library only), the Lean 4 statement and its axiom audit. The complete Lean 4 project and build logs: doi: https://doi.org/10.5281/zenodo.24761764",
+   "abstract": "Let $m_1(\\mathbb{R}^3)$ be the supremum of the upper densities of Lebesgue measurable sets in $\\mathbb{R}^3$ that contain no two points at Euclidean distance 1, and let $\\chi_m(\\mathbb{R}^3)$ be the least number of such sets needed to cover $\\mathbb{R}^3$. We prove that $m_1(\\mathbb{R}^3) \\le 57/400 < 1/7$, hence $\\chi_m(\\mathbb{R}^3) \\ge 8$. The previous lower bound $\\chi_m(\\mathbb{R}^3) \\ge 7$ goes back to de Oliveira Filho and Vallentin (2010), and the best published density bound was 0.1532996. The whole argument, from Lebesgue measure to the final statement about seven colours, has been checked by the kernel of the Lean 4 proof assistant; the formal statement uses only standard Mathlib vocabulary and depends on no axioms beyond the three standard ones of Lean. A second certificate, checked in exact rational arithmetic, gives $m_1(\\mathbb{R}^3) \\le 70911/500000 = 0.141822$. We also explain why 1/7 is hard to reach. A randomly oriented lamellar phase of period $\\sqrt{2}$ shows that every density bound obtained from the unit shell together with homogeneous two-point inequalities is at least $(2-\\sqrt{2})/4 \\approx 0.146447 > 1/7$. The new ingredient that breaks this barrier is a family of inequalities anchored at an occupied point: we expand the occupancy of concentric spheres around a point of the set in spherical harmonics, subtract the conditional mean, pass from occupied to arbitrary centres by a positive semidefinite bridge, use that unit chords of these spheres carry no mass, and cancel unknown three-point terms by re-rooting triangles at their three vertices.",
+   "abs": "https://arxiv.org/abs/2612.19123",
+   "pdf": "https://arxiv.org/pdf/2612.19123"
+  },
+  {
+   "id": "2612.20968",
+   "type": "cross",
+   "title": "Logarithmic asymptotics for higher-dimensional partitions",
+   "authors": [
+    "Jayashree Kalita",
+    "Larry Rolen"
+   ],
+   "categories": [
+    "math.NT",
+    "math.CO",
+    "math.PR"
+   ],
+   "primary": "math.NT",
+   "comments": "19 pages",
+   "abstract": "Let $p_d(n)$ denote the number of $d$-dimensional partitions of $n$. We prove that for every fixed integer $d\\ge3$, there exists a constant $\\alpha_d>0$ such that \\[ \\lim_{n\\to\\infty}\\frac{\\log p_d(n)}{n^{d/(d+1)}}=\\alpha_d. \\] This resolves the longstanding conjecture on the existence of a leading asymptotic constant for solid partitions and establishes the corresponding result in all higher dimensions. We also characterize $\\alpha_d$ through limiting boxed free energies and a variational formula involving the entropy and volume of height profiles.",
+   "abs": "https://arxiv.org/abs/2612.20968",
+   "pdf": "https://arxiv.org/pdf/2612.20968"
+  },
+  {
+   "id": "2612.22686",
+   "type": "new",
+   "title": "Asymptotically sharp bounds for the number of Tverberg partitions",
+   "authors": [
+    "Aleksey Lopez",
+    "Pablo Soberón"
+   ],
+   "categories": [
+    "math.CO",
+    "math.AT"
+   ],
+   "primary": "math.CO",
+   "comments": "21 pages, 1 figure",
+   "abstract": "We prove that every affine map from a simplex with ${(d+1)(r-1)+1}$ vertices to $\\mathbb{R}^d$ has at least $((r-1)!)^d\\exp(-Cdr)$ unordered Tverberg partitions into $r$ parts, where $C$ is an absolute constant. The same bound holds for continuous maps when $r$ is a prime power. This proves the logarithmic growth predicted by Sierksma's 1979 conjecture. For odd prime powers, the key step is to turn the Euler-class obstruction into a counting bound by estimating the rank of a weighted sum of rank-one matrices. As an application, we obtain a topological first selection lemma with a constant that decays only exponentially in the dimension.",
+   "abs": "https://arxiv.org/abs/2612.22686",
+   "pdf": "https://arxiv.org/pdf/2612.22686"
+  },
+  {
+   "id": "2612.21974",
+   "type": "new",
+   "title": "A proof of the Bollobás--Scott conjecture on heavy cycles",
+   "authors": [
+    "Hanzhi Bai",
+    "Xiaohan Wu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "13 pages",
+   "abstract": "A digraph is Eulerian if its underlying graph is connected and every vertex has the same indegree and outdegree. Bollobás and Scott [J.\\ Combin.\\ Theory Ser.\\ B \\textbf{66} (1996), 283--292] conjectured that an Eulerian digraph on $n$ vertices with at least one edge and nonnegative edge weights of total weight $W$ contains a directed cycle of weight at least $cW/(n-1)$, where $c>0$ is an absolute constant. We establish a weighted cycle theorem for nonzero nonnegative circulations. Given a digraph $D$, a nonzero nonnegative circulation $f$ on $D$, and a nonnegative edge-weighting $w$, write $W(f,w)=\\sum_{e\\in E(D)}f(e)w(e)$ and $S(f)=\\sum_{v\\in V(D)}\\max_{e\\ni v}f(e)$. We prove that $D$ contains a directed cycle $C$ with positive flow on every edge and $w(C)\\ge cW(f,w)/S(f)$, where $c>0$ is absolute. Equivalently, $f$ admits a decomposition into directed cycles with total coefficient at most $S(f)/c$. For rational input, such a cycle can be found by a randomized algorithm in expected polynomial time. Taking unit flows proves the Bollobás--Scott conjecture. It also answers affirmatively a question of Knierim, Larcher, Martinsson and Noever [J.\\ Combin.\\ Theory Ser.\\ B \\textbf{148} (2021), 125--148]: every Eulerian digraph whose outgoing edge weights sum to one at each vertex contains a directed cycle of weight at least $c$. Furthermore, taking unit edge weights yields a directed cycle of length at least $cm/n$ in every Eulerian digraph with $n$ vertices and $m$ edges, answering affirmatively a question of Huang, Ma, Shapira, Sudakov and Yuster [Combin.\\ Probab.\\ Comput.\\ \\textbf{22} (2013), 859--873].",
+   "abs": "https://arxiv.org/abs/2612.21974",
+   "pdf": "https://arxiv.org/pdf/2612.21974"
+  },
+  {
+   "id": "2612.20768",
+   "type": "new",
+   "title": "A cycle through a matching in a highly connected graph",
+   "authors": [
+    "Chengli Li",
+    "Feng Liu",
+    "Bo Ning"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "More than fifty years ago, Lovász and Woodall independently conjectured that for every $k\\geq 1$, if $G$ is a $k$-connected graph and $M$ is a matching of size $k$ in $G$ such that $k$ is even or $G-M$ is connected, then $G$ contains a cycle through all edges of $M$. In this paper, we prove this conjecture.",
+   "abs": "https://arxiv.org/abs/2612.20768",
+   "pdf": "https://arxiv.org/pdf/2612.20768"
+  },
+  {
+   "id": "2612.20478",
+   "type": "new",
+   "title": "The Big-Line-Big-Clique Conjecture is True",
+   "authors": [
+    "Neel Sarkar"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "33 pages, 2 figures",
+   "abstract": "Two points of a finite planar set are visible if their open segment contains no other point of the set. We prove the big-line-big-clique conjecture of Kára, Pór and Wood. For every $\\ell,k\\geq 2$, every sufficiently large finite planar set contains $\\ell$ collinear points or $k$ pairwise visible points. We argue by induction on $k$. If the conjecture failed, a finite-field argument would give arbitrarily large counterexamples admitting nonprojective infinitesimal motions that preserve collinearities. By tracking the order of the points as the direction of projection rotates, we show that the limiting motion must be projective, contradicting its normalization.",
+   "abs": "https://arxiv.org/abs/2612.20478",
+   "pdf": "https://arxiv.org/pdf/2612.20478"
+  },
+  {
+   "id": "2612.21399",
+   "type": "new",
+   "title": "Product structure of $K_5$-minor-free graphs",
+   "authors": [
+    "Kaiyang Lan",
+    "Zhen Liu",
+    "Chuanshu Wu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "16 pages",
+   "abstract": "We prove that for every integer $n\\ge 1$, every $n$-vertex $K_5$-minor-free graph is isomorphic to a subgraph of $H\\boxtimes K_{8\\lceil\\sqrt{n}\\rceil}$ for some graph $H$ of treewidth at most $2$ (equivalently, $K_4$-minor-free). This resolves a question of Illingworth, Scott and Wood [\\emph{Trans. Amer. Math. Soc. Ser. B} {11} (2024), 1233--1248].",
+   "abs": "https://arxiv.org/abs/2612.21399",
+   "pdf": "https://arxiv.org/pdf/2612.21399"
+  },
+  {
+   "id": "2612.22466",
+   "type": "new",
+   "title": "A Proof of Chvátal's Toughness Conjecture",
+   "authors": [
+    "Guantao Chen",
+    "Frederic Folz",
+    "Songling Shan"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "80 pages",
+   "abstract": "For a graph $G$, let $c(G)$ denote its number of components. For a real number $t\\ge 0$, a graph $G$ is $t$-tough if $|S|\\ge t\\,c(G-S)$ for every vertex set $S\\subseteq V(G)$ such that $c(G-S)\\ge 2$. By convention, complete graphs have infinite toughness. Every Hamiltonian graph is $1$-tough. In 1973, Chvátal conjectured that there exists a constant $t_0$ such that every $t_0$-tough graph on at least three vertices is Hamiltonian. Bauer, Broersma, and Veldman showed that such a constant must be at least $9/4$, and the conjecture has been established for several restricted classes, including planar graphs, chordal graphs, and dense almost regular graphs. In this paper, we prove Chvátal's conjecture by establishing the showing that every $10^{52}$-tough graph on at least three vertices is Hamilton-connected.",
+   "abs": "https://arxiv.org/abs/2612.22466",
+   "pdf": "https://arxiv.org/pdf/2612.22466"
+  },
+  {
+   "id": "2612.20449",
+   "type": "new",
+   "title": "\\(k\\)-Schur positivity of modified Macdonald polynomials",
+   "authors": [
+    "Syu Kato"
+   ],
+   "categories": [
+    "math.CO",
+    "math.AG",
+    "math.RT"
+   ],
+   "primary": "math.CO",
+   "comments": "43 pages. See also the independent work of Bai, Guo, Su, and Xiong ( arXiv:2612.12271 ). The two papers share Chen's representation-theoretic framework and give different constructions of the modules used to extract the $k$-Schur coefficients",
+   "abstract": "In her doctoral thesis, written under the supervision of Mark Haiman, Li-Chung Chen proposed a representation-theoretic approach to the $k$-Schur positivity of modified Macdonald polynomials. We prove that the graded Frobenius characteristic of every module in Chen's category $\\mathcal M_m^{(k)}$ has a nonnegative $k$-Schur expansion. Applying this result to the Garsia--Haiman modules yields $k$-Schur positivity of modified Macdonald polynomials in Chen's formulation. We also prove coproduct positivity for $k$-Schur functions. We give an explicit tensor realization of graded modules that pair diagonally under Ext with the graded duals of the Chen--Haiman modules. We establish this orthogonality by a geometric calculation on flag varieties. The graded characters of the Chen--Haiman modules are $k$-Schur functions. Using this pairing, we express the expansion coefficients, up to grading shifts, as graded dimensions of Hom spaces. This formula makes their nonnegativity explicit.",
+   "abs": "https://arxiv.org/abs/2612.20449",
+   "pdf": "https://arxiv.org/pdf/2612.20449"
+  },
+  {
+   "id": "2612.20755",
+   "type": "new",
+   "title": "On Rational Distance Sets in Euclidean Space (Erdos Problem 212)",
+   "authors": [
+    "Aryan Desai"
+   ],
+   "categories": [
+    "math.CO",
+    "math.AG"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We prove that a subset of $\\mathbb{R}^d$, $d\\geq 2$, all of whose pairwise distances lie in a fixed finitely generated subfield of $\\mathbb{R}$, is contained in a real algebraic hypersurface. In particular, there is no dense subset of $\\mathbb{R}^2$ whose pairwise distances are all rational, answering a question of Ulam and Erdős. Along the way, we give an explicit projective model of the variety of points at prescribed distances from $n$ given points, realizing it as a $(\\mathbb{Z}/2\\mathbb{Z})^n$-cover of a smooth quadric with only ordinary double points, and compute its canonical class.",
+   "abs": "https://arxiv.org/abs/2612.20755",
+   "pdf": "https://arxiv.org/pdf/2612.20755"
+  },
+  {
+   "id": "2612.22664",
+   "type": "new",
+   "title": "A Proof of Mader's Subdivision Conjecture",
+   "authors": [
+    "Yufei Chang",
+    "Yangyang Cheng",
+    "Zhilan Wang",
+    "Shuo Wei"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "In 1985, Mader conjectured that for every positive integer $k$, there exists an integer $f(k)$ such that every digraph with minimum outdegree at least $f(k)$ contains a subdivision of the transitive tournament of order $k$. We resolve this long-standing conjecture by showing that $f(k)\\leq 27k^4$.",
+   "abs": "https://arxiv.org/abs/2612.22664",
+   "pdf": "https://arxiv.org/pdf/2612.22664"
+  },
+  {
+   "id": "2612.20879",
+   "type": "new",
+   "title": "A proof of Krattenthaler's Gog-Magog conjecture",
+   "authors": [
+    "Tri Lai"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "This is the first paper in a series of papers about the Gog-Magog conjecture. In this paper, most arguments require only fundamental knowledge of posets and complex analysis. In the next part, we will provide shorter proofs, including the one using signed bijections",
+   "abstract": "We prove Krattenthaler's refinement of the Gog-Magog conjecture. For every $m\\geq0$ and $1\\leq k\\leq n$, the number of $[m,n,k]$-Gog trapezoids with $p$ minima and $q$ maxima equals the number of $[m,n,k]$-Magog trapezoids with $p$ maxima and $q$ minima. This extends Zeilberger's unrefined enumeration at $m=0$. We express the two generating polynomials in terms of transfer matrices on strict partitions and construct a matrix that intertwines the transfers and matches their boundary vectors.",
+   "abs": "https://arxiv.org/abs/2612.20879",
+   "pdf": "https://arxiv.org/pdf/2612.20879"
+  },
+  {
+   "id": "2612.19967",
+   "type": "new",
+   "title": "External bisections of cubic graphs with a perfect matching",
+   "authors": [
+    "Domenico Frijio"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "24 pages, 3 figures, 4 tables. In addition, ancillary files contain the computational verification",
+   "abstract": "We give a complete proof of the Ban--Linial conjecture for bridgeless cubic graphs and of the stronger conjecture of Esperet, Mazzuoccolo and Tarsi. Every connected loopless cubic multigraph with a perfect matching, other than the Petersen graph, admits a $2$-bisection: a partition into two equal classes, each inducing a matching and isolated vertices. More generally, every connected loopless multigraph with degrees in $\\{1,3\\}$ and a perfect matching, other than the Petersen graph, admits a balanced external partition in which every edge incident with a leaf crosses the cut. The proof combines matching-preserving reductions with a descent argument and finite verification of local replacements and pentagon strips of arbitrary length.",
+   "abs": "https://arxiv.org/abs/2612.19967",
+   "pdf": "https://arxiv.org/pdf/2612.19967"
+  },
+  {
+   "id": "2612.20699",
+   "type": "cross",
+   "title": "Counterexamples to the Unimodality Conjecture for $h$-Vectors of Standard Graded Gorenstein Domains",
+   "authors": [
+    "Takayuki Hibi",
+    "Sora Miyashita"
+   ],
+   "categories": [
+    "math.AC",
+    "math.CO"
+   ],
+   "primary": "math.AC",
+   "comments": "3 pages",
+   "abstract": "In this short note, we disprove the Stanley--Hibi conjecture by constructing two standard graded Gorenstein domains of dimension two over $\\mathbb Q$ with nonunimodal $h$-vectors. The first is normal and has an isolated singularity. The second is the homogeneous coordinate ring of a projective monomial curve.",
+   "abs": "https://arxiv.org/abs/2612.20699",
+   "pdf": "https://arxiv.org/pdf/2612.20699"
+  },
+  {
+   "id": "2612.20038",
+   "type": "cross",
+   "title": "Kusner's conjecture is false for $p=1$: Equilateral sets beyond every linear bound",
+   "authors": [
+    "Logan R. Chalmers",
+    "Aran S. Ziegler"
+   ],
+   "categories": [
+    "math.MG",
+    "math.CO"
+   ],
+   "primary": "math.MG",
+   "comments": "8 pages. Lean formalisation available at this https URL",
+   "abstract": "We disprove Kusner's conjecture that the maximum number of pairwise equidistant points in $\\mathbb{R}^d$ under the Manhattan metric is $2d$. We show that the number of such points can be arbitrarily large relative to the dimension of the ambient space. For every positive integer $r$, we construct $rd+1$ points in some $\\mathbb{R}^d$ with every pair of distinct points at Manhattan distance one. Quantitatively, we obtain $e(\\ell_1^d)\\geq c d\\sqrt{\\log\\log d}$ for infinitely many dimensions $d$, where $c>0$ is an absolute constant. This establishes that the $O(d\\log d)$ upper bound of Alon and Pudlák cannot be improved to a linear bound. We also disprove Alon's conjectured linear bound on the torus for $p=1$. Together with earlier results, this completes the resolution of Kusner's conjecture. Hence the conjecture holds in every dimension precisely for $2\\leq p\\leq4$. The counterexample is formalised in Lean.",
+   "abs": "https://arxiv.org/abs/2612.20038",
+   "pdf": "https://arxiv.org/pdf/2612.20038"
+  }
+ ],
+ "surveys": [
+  {
+   "id": "2612.20267",
+   "type": "cross",
+   "title": "A primer on the mathematics of signed networks",
+   "authors": [
+    "Fernando Diaz-Diaz",
+    "Renaud Lambiotte"
+   ],
+   "categories": [
+    "physics.soc-ph",
+    "cond-mat.dis-nn",
+    "cs.SI",
+    "math.CO"
+   ],
+   "primary": "physics.soc-ph",
+   "comments": "37 pages, 15 figures (11 in the main text, 4 in the Supplementary Information). Supplementary Information included",
+   "abstract": "Signed networks encode interactions of opposing types, such as trust and distrust or cooperation and conflict, with positive edges favouring agreement between their endpoints and negative edges favouring disagreement. In this primer, we develop the mathematics of signed networks around the simple observation that, unlike in unsigned networks, these local constraints on agreement and disagreement may be impossible to satisfy simultaneously. We show how structural balance characterizes whether these constraints are compatible and how the frustration index quantifies their incompatibility. Using the signed Laplacian, we then extend these ideas to continuous vertex states. Along the way, we connect classical combinatorial results on cycles, partitions, and switching with spectral methods and dynamical processes, including consensus, random walks, and coupled oscillators. Our aim is to provide a self-contained introduction that brings together mathematical tools developed across graph theory, social science, physics, and control theory.",
+   "abs": "https://arxiv.org/abs/2612.20267",
+   "pdf": "https://arxiv.org/pdf/2612.20267"
+  }
+ ],
+ "listed_new": 124,
+ "listed_cross": 57
+}
