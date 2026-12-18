@@ -1,0 +1,558 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T07:05:45Z",
+ "status": "final",
+ "source": "https://arxiv.org/list/math.CO/new",
+ "screened": 100,
+ "screened_new": 72,
+ "screened_cross": 28,
+ "scored": 100,
+ "shown": 30,
+ "order": "random",
+ "papers": [
+  {
+   "id": "2612.27081",
+   "type": "new",
+   "title": "Hypohamiltonian and hypotraceable graphs of arbitrarily high connectivity",
+   "authors": [
+    "Jorik Jooken"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "15 pages",
+   "abstract": "In 1978, Thomassen asked which integers occur as the connectivity or the minimum degree of a hypohamiltonian graph. We answer this question by showing that for every $k\\geq 3$ and every even $n\\geq 102k+140$ there exists a hypohamiltonian graph of order $n$ with connectivity and minimum degree $k$. For every $k\\geq 3$ we also construct hypotraceable graphs with connectivity and minimum degree $k$ of every sufficiently large even order, thereby answering a question of Zamfirescu. Together these two results settle a problem posed by Grünbaum in 1974 on the intersection of all longest cycles or all longest paths in graphs of high connectivity.",
+   "abs": "https://arxiv.org/abs/2612.27081",
+   "pdf": "https://arxiv.org/pdf/2612.27081"
+  },
+  {
+   "id": "2612.27199",
+   "type": "new",
+   "title": "A rank on order-$4$ tensors and exponentially small density for subsets of $\\mathbb{Z}_4^n$ without 4-term progressions",
+   "authors": [
+    "Thomas Karam"
+   ],
+   "categories": [
+    "math.CO",
+    "math.NT"
+   ],
+   "primary": "math.CO",
+   "comments": "13 pages",
+   "abstract": "We establish that if a subset $A$ of $\\mathbb{Z}_4^n$ contains no arithmetic progressions of length $4$ with pairwise distinct terms then $|A| \\le 3 e^{-n/200} 4^n$, overcoming the exponential barrier for this problem. The main auxiliary tool is a notion of rank on order-$4$ tensors defined by considering projections of that tensor. Here, this collection is chosen to satisfy a multilinear degree criterion, adjusted so that the indicator tensor of a progression-free subset of $\\mathbb{Z}_4^n$ simultaneously has rank no lower than the number of large mod-$2$ sections of $A$ and has rank at most $e^{-n/200} 2^n$.",
+   "abs": "https://arxiv.org/abs/2612.27199",
+   "pdf": "https://arxiv.org/pdf/2612.27199"
+  },
+  {
+   "id": "2612.26628",
+   "type": "new",
+   "title": "A proof of Snevily's rearrangement conjecture",
+   "authors": [
+    "Yaoxiang Di",
+    "Xing Peng"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "7 pages",
+   "abstract": "Let $n$ and $k$ be positive integers with $k<n$, and let $a_1,\\ldots,a_k$ be a sequence of not necessarily distinct elements of $\\mathbb Z_n$. Snevily (The Cayley Addition Table of $\\mathbb Z_n$, {\\it Amer.~Math.~Monthly,} {\\bf 106} (6) (1999), 584--585) conjectured that there is a permutation $\\pi \\in S_k$ such that the elements $i+a_{\\pi(i)}$ ($1 \\leq i \\leq k$) are pairwise distinct modulo $n$. Previously, Kézdy and Snevily verified this conjecture for the case $2k \\leq n+1$. In this paper, we resolve this conjecture completely.",
+   "abs": "https://arxiv.org/abs/2612.26628",
+   "pdf": "https://arxiv.org/pdf/2612.26628"
+  },
+  {
+   "id": "2612.27001",
+   "type": "cross",
+   "title": "Approximate slice rank at finite and infinite places",
+   "authors": [
+    "Ruiqing Yan",
+    "Ting Gan"
+   ],
+   "categories": [
+    "cs.CC",
+    "math.CO"
+   ],
+   "primary": "cs.CC",
+   "comments": "43 pages",
+   "abstract": "We determine the exponential growth rate of the least slice rank needed to approximate tensor powers. At a prime $\\ell$ we work modulo $\\ell^{q_N}$ with $q_N\\ge 1$ and $q_N/N$ converging to a finite limit. For unit complex tensors we allow Frobenius errors $0<\\delta_N<1$ with $-N^{-1}\\log\\delta_N$ converging to a finite limit and $-\\log(1-\\delta_N^2)=o(N)$. For each product basis on one copy, we maximize the least marginal entropy of a law on the nonzero coefficients subject to a precision budget. The infimum over bases gives the exact rate. The cost is an expected valuation at a prime and half the relative entropy with respect to the squared coefficients of the unit tensor at infinity. For a primitive integer tensor $T$, let $b_v(s)$ be the least precision budget at place $v$ that forces rate $s$, using $T/\\|T\\|_2$ at infinity. Whenever $b_\\infty(s)$ is finite, we prove $b_\\infty(s)+\\sum_\\ell(\\log\\ell)b_\\ell(s)\\le\\log\\|T\\|_2-s/2$. We compute the full-rate threshold for finite group multiplication tensors from the character degrees. For tensors of order at least three, equality in the budget bound at full entropy characterizes abelian groups. At a prime $\\ell$ we also determine the entire curve for semidirect products of a group of order prime to $\\ell$ by an elementary abelian $\\ell$-group. For every complex pure state, the measurement upper bound of Bugár and Vrana equals Vrana's logarithmic entanglement functional on one copy. The total loss in the local-contraction lower bound is either zero on all powers or of order $\\log N$ on $N$ copies. In the latter case we determine the leading coefficient when the active local surprisals of the optimally scaled state have covariance rank one.",
+   "abs": "https://arxiv.org/abs/2612.27001",
+   "pdf": "https://arxiv.org/pdf/2612.27001"
+  },
+  {
+   "id": "2612.26722",
+   "type": "cross",
+   "title": "Lorentzian polynomials from tautological intersections on moduli spaces of curves",
+   "authors": [
+    "Baran Hashemi"
+   ],
+   "categories": [
+    "math.AG",
+    "math.CO"
+   ],
+   "primary": "math.AG",
+   "comments": "Comments are welcome",
+   "abstract": "We prove that the exponential generating polynomials for mixed intersections of $\\psi$-, $\\kappa$- and $\\lambda$-classes on $\\overline{\\mathcal{M}}_{g,n}$ are Lorentzian. Transferring degree one unit at a time between any two classes gives a log-concave sequence of intersection numbers, which we call a Tautological seesaw. We also prove the balancing conjecture of Liu and Xu and determine exactly which mixed intersections vanish. For $\\psi$- and $\\kappa$-classes, a nonzero generating polynomial is strictly Lorentzian if and only if $g\\ne1$ or $n=1$. For the Tautological seesaw on $\\overline{\\mathcal{M}}_{g,1}$ starting at $\\psi_1^{2g-2}\\lambda_g$, we prove a central limit theorem for the distribution obtained by normalizing its terms. We conjecture that the largest term reached after a prime number of steps is asymptotic to the unrestricted maximum as $g\\to\\infty$. We prove that this conjecture is equivalent to the estimate $q-p=o(\\sqrt p)$ for consecutive primes $p<q$ as $p\\to\\infty$.",
+   "abs": "https://arxiv.org/abs/2612.26722",
+   "pdf": "https://arxiv.org/pdf/2612.26722"
+  },
+  {
+   "id": "2612.26103",
+   "type": "cross",
+   "title": "Hexagonal webs, Schubert torsion and Kazhdan-Lusztig coefficients",
+   "authors": [
+    "Tom Goertzen",
+    "Abel Lacabanne",
+    "Daniel Tubbenhauer",
+    "Pedro Vaz"
+   ],
+   "categories": [
+    "math.RT",
+    "math.AG",
+    "math.CO"
+   ],
+   "primary": "math.RT",
+   "comments": "64 pages, many figures, Lean verification available, comments welcome",
+   "abstract": "Hexagonal webs give a unified approach to growth phenomena. We obtain Schubert torsion at exponentially large primes, sharp bounds on dual canonical basis coefficients, large Kazhdan-Lusztig mu-coefficients and exponential lower bounds for finite group cohomology in varying degree.",
+   "abs": "https://arxiv.org/abs/2612.26103",
+   "pdf": "https://arxiv.org/pdf/2612.26103"
+  },
+  {
+   "id": "2612.25813",
+   "type": "cross",
+   "title": "A 17/13-Approximation for the Subcubic Graphic TSP",
+   "authors": [
+    "Michael Wigal",
+    "Youngho Yoo"
+   ],
+   "categories": [
+    "cs.DS",
+    "math.CO"
+   ],
+   "primary": "cs.DS",
+   "comments": "",
+   "abstract": "In the graphic traveling salesman problem we are given a connected graph and the goal is to find a minimum-length closed walk visiting every vertex. We give a polynomial-time algorithm that finds such a closed walk of length at most $\\frac{17}{13}\\approx 1.308$ times the optimum in a connected graph with maximum degree three, attaining an approximation ratio below the integrality gap $\\frac43$ of the subtour elimination relaxation of the subcubic graphic TSP.",
+   "abs": "https://arxiv.org/abs/2612.25813",
+   "pdf": "https://arxiv.org/pdf/2612.25813"
+  },
+  {
+   "id": "2612.26851",
+   "type": "new",
+   "title": "The Maximum Size of an $r$-wise $t$-Intersecting Family for $r\\ge5$",
+   "authors": [
+    "Peter Frankl",
+    "Jian Wang",
+    "Yaoran Yang",
+    "Yutong Zhang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "14 pages,4 pages",
+   "abstract": "A family $\\mathcal F\\subset 2^{[n]}$ is called $r$-wise $t$-intersecting if any $r$ members of $\\mathcal F$ have at least $t$ elements in common. For $r\\ge5$ and $1\\le t\\le n$, we prove that the maximum size of such a family is \\[ m(n,r,t)=\\max_{0\\le j\\le (n-t)/r}|\\mathcal A_j(n,r,t)|, \\] where $\\mathcal A_j(n,r,t)=\\{F\\subset[n]:|F\\cap[t+rj]|\\ge t+(r-1)j\\}$. Up to isomorphism, the extremal families are precisely the $\\mathcal A_j(n,r,t)$ for which the maximum is attained.",
+   "abs": "https://arxiv.org/abs/2612.26851",
+   "pdf": "https://arxiv.org/pdf/2612.26851"
+  },
+  {
+   "id": "2612.25806",
+   "type": "new",
+   "title": "A proof of Lovász's conjecture on minimal bricks",
+   "authors": [
+    "Guantao Chen",
+    "Xing Feng",
+    "Fuliang Lu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "A $3$-connected graph is a brick if the deletion of any two distinct vertices leaves a graph with a perfect matching. A brick $G$ is minimal if $G-e$ is not a brick for any edge $e$ of $G$. Lovász conjectured that every minimal brick has two adjacent vertices of degree three. We confirm the conjecture in this paper.",
+   "abs": "https://arxiv.org/abs/2612.25806",
+   "pdf": "https://arxiv.org/pdf/2612.25806"
+  },
+  {
+   "id": "2612.26211",
+   "type": "new",
+   "title": "The Multicolour Induced Size--Ramsey Numbers of Paths and Even Cycles",
+   "authors": [
+    "Xiaolin Wang",
+    "Guangmiao Yu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Recently, Wang and Wang determined the induced size--Ramsey numbers of odd cycles, showing that $\\widehat R_{\\mathrm{ind},k}(C_n)=e^{\\Theta(k)}n$ for sufficiently large odd $n$ and resolving a conjecture of Bradač, Draganić and Sudakov. This shows that the induced and ordinary size--Ramsey numbers of odd cycles have the same exponential dependence on $k$. In this paper, we prove that, for every $k\\ge3$ and every sufficiently large $n$, \\[ \\widehat R_{\\mathrm{ind},k}(P_n), \\ \\widehat R_{\\mathrm{ind},k}(C_{2n}) =\\Theta\\left(\\frac{k^2(\\log k)^2}{\\log\\log k}\\right)n. \\] Thus, compared with the ordinary size--Ramsey numbers $\\widehat R_k(P_n),\\widehat R_k(C_{2n})=\\Theta(k^2\\log k)n$, requiring induced copies of paths and even cycles leads to an additional factor of order $\\log k/\\log\\log k$. For the lower bound, we follow the strategy of Beke, Li and Sahasrabudhe for $\\widehat R_k(P_n)$. For the upper bound, we use random walks to grow and close an induced path, assigning weights to vertices and edges to control edge losses during the construction.",
+   "abs": "https://arxiv.org/abs/2612.26211",
+   "pdf": "https://arxiv.org/pdf/2612.26211"
+  },
+  {
+   "id": "2612.26370",
+   "type": "new",
+   "title": "Skew Characteristic Sets of Matroids",
+   "authors": [
+    "Yanru Chen",
+    "Ang Li",
+    "Suijie Wang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We answer Ingleton's question and classify the skew characteristic sets of finite matroids for every fixed fold. They are the finite sets of primes and the sets containing zero whose excluded primes are computably enumerable. For each such set and each rank at least three, a single simple connected matroid realizes the set at every fold. We encode an enumeration program by group equations and one addition. In rank three we can prescribe arbitrarily many disjoint circuit-hyperplanes so that relaxing any one yields a matroid representable over every infinite field. Answering a question of Bérczi et al., we prove that deciding skew representability in positive characteristic outside a fixed finite set of primes is $\\Sigma^0_2$-complete in each fixed rank at least three, both for ordinary skew representations and when the fold may vary. For sets containing zero, we determine the minimum realization size in a sparse rank-three class up to constant factors in terms of the length of a shortest program enumerating the excluded primes.",
+   "abs": "https://arxiv.org/abs/2612.26370",
+   "pdf": "https://arxiv.org/pdf/2612.26370"
+  },
+  {
+   "id": "2612.27169",
+   "type": "new",
+   "title": "A proof of the Frankl--Tokushige product conjecture for $r$-cross-intersecting families of subspaces",
+   "authors": [
+    "Jiang-Chao Wan",
+    "Yi Wang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $V$ be an $n$-dimensional vector space over the finite field $\\mathbb F_q$. Write $\\G{V}{k}$ for the set of its $k$-dimensional subspaces and $\\G{n}{k}$ for its cardinality. Let $r\\ge3$ and $n>k_1\\ge\\cdots\\ge k_r\\ge1$. Families $\\F_i\\subseteq\\G{V}{k_i}$ $(1\\le i\\le r)$ are $r$-cross-intersecting if $\\bigcap_{i=1}^r F_i\\ne\\{0\\}$ for every $F_i\\in\\F_i, 1\\le i\\le r$. In this paper, we prove that if $(r-1)n\\ge rk_1$ and $\\mathcal{F}_1, \\mathcal{F}_2, \\ldots, \\mathcal{F}_r$ are $r$-cross-intersecting, then $$ \\prod_{i=1}^r|\\F_i|\\le\\prod_{i=1}^r\\G{n-1}{k_i-1}. $$ Equality holds if and only if there is a one-dimensional subspace $T\\le V$ such that $\\F_i=\\{F\\in\\G{V}{k_i}:T\\le F\\}$ for every $i$. Together with the two-family theorem of Suda and Tanaka, this settles the product conjecture of Frankl and Tokushige for $r$-cross-intersecting families of subspaces. When $k_1=\\cdots=k_r$, the two theorems also confirm a recent conjecture of Shimizu and Tokushige. Our proof uses singular value bounds for the inclusion and disjointness matrices and a sharp upper bound on the number of common transversals.",
+   "abs": "https://arxiv.org/abs/2612.27169",
+   "pdf": "https://arxiv.org/pdf/2612.27169"
+  },
+  {
+   "id": "2612.25841",
+   "type": "cross",
+   "title": "Fraïssé limits of hereditary classes with free amalgamation are pseudofinite",
+   "authors": [
+    "Connor Martinez Lockhart"
+   ],
+   "categories": [
+    "math.LO",
+    "math.CO"
+   ],
+   "primary": "math.LO",
+   "comments": "",
+   "abstract": "We prove that the Fraïssé limit of every hereditary class of finite structures with free amalgamation in a finite relational language is pseudofinite. Following Carter's construction for the Henson graphs ( arXiv:2611.38718 , Section 2), we realize one-point extensions in a finite auxiliary structure. When the class has only finitely many minimal obstructions, we retain the required extensions in a substructure belonging to the class. The key is to construct maps onto the one-point extensions that fix the base and embed each irreducible substructure of their domains. In general, to obtain agreement with the limit through quantifier rank $d$, we forbid only those minimal obstructions for the class that have at most $d$ elements. Applying the theorem to oriented graphs omitting tournaments gives $2^{\\aleph_0}$ pairwise elementarily inequivalent homogeneous oriented graphs with the finite submodel property, answering Cherlin's Problems 5, 6 and 7 (1992, Section 2).",
+   "abs": "https://arxiv.org/abs/2612.25841",
+   "pdf": "https://arxiv.org/pdf/2612.25841"
+  },
+  {
+   "id": "2612.25870",
+   "type": "new",
+   "title": "Mader's conjecture on connectivity-keeping trees",
+   "authors": [
+    "Qinghai Liu",
+    "Bo Ning"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "14 pages",
+   "abstract": "Let $k\\ge 2$ and let $T$ be a tree of order $m$. In 2010, Mader conjectured that every $k$-connected graph $G$ with $\\delta(G)\\ge\\lfloor 3k/2\\rfloor+m-1$ contains a copy $T'$ of $T$ such that $G-V(T')$ is $k$-connected. We prove the conjecture and show that the bound is best possible for each $T$. If $G$ is triangle-free and $m\\ge 2$, we show that $\\delta(G)\\ge k+m-1$ suffices. This bound is sharp for stars. The proof uses an extension of the \\ES\\ theorem that allows us to change the images of some vertices of a partially embedded tree.",
+   "abs": "https://arxiv.org/abs/2612.25870",
+   "pdf": "https://arxiv.org/pdf/2612.25870"
+  },
+  {
+   "id": "2612.25900",
+   "type": "cross",
+   "title": "The critical connectivity of Kuramoto networks is 0.6929077...",
+   "authors": [
+    "Kevin P. O'Keeffe"
+   ],
+   "categories": [
+    "nlin.AO",
+    "math.CO",
+    "math.DS"
+   ],
+   "primary": "nlin.AO",
+   "comments": "15 pages, 3 tables; ancillary checker code included",
+   "abstract": "Networks of identical Kuramoto oscillators synchronize when they are densely wired: once every oscillator is coupled to more than a critical fraction $\\mu_c$ of the others, synchrony is the only stable state. That fraction was known only to lie between $0.6929$ and $0.717$. Here we prove that the lower end is exact. The threshold is an algebraic number, set by networks whose oscillators gather in four groups a quarter turn apart, three of them split slightly in two. The hardest cases lie at and near square states, in which every oscillator sits a whole number of quarter turns from every other. Square states other than synchrony can pass every second-order test of stability, yet a cubic calculation shows they are never stable. Certificates checked in exact arithmetic rule out all other states. The same number also governs the dynamics: above it, every network is globally synchronizing, with almost every initial condition ending in synchrony. Dense Kuramoto networks therefore have a sharp threshold for synchrony, known exactly.",
+   "abs": "https://arxiv.org/abs/2612.25900",
+   "pdf": "https://arxiv.org/pdf/2612.25900"
+  },
+  {
+   "id": "2612.26021",
+   "type": "new",
+   "title": "Avoidable digraphs",
+   "authors": [
+    "Micha Christoph",
+    "Raphael Steiner"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "7 pages",
+   "abstract": "For a (di)graph parameter $\\rho$, call a fixed (di)graph $F$ \\emph{$\\rho$-avoidable} if there exists a function $g_F:\\mathbb{N}\\rightarrow\\mathbb{N}$ such that every (di)graph $G$ with $\\rho(G)\\ge g_F(k)$ contains an $F$-free sub(di)graph $G'$ with $\\rho(G')\\ge k$. Characterizing avoidable graphs encodes several important local--global problems in graph theory. For example, the case when $\\rho$ is the chromatic number corresponds to the only recently resolved 1969 problem of Erdős and Hajnal on subgraphs of large girth that retain large chromatic number, and the case when $\\rho$ is the minimum degree corresponds to the still open conjecture of Thomassen from 1983 on subgraphs of large girth that retain high minimum degree. Addressing a problem raised in previous joint work with Janzer and Petrova, we present a full solution to the case when $\\rho$ is the minimum outdegree: We show that a digraph is $\\delta^+$-avoidable if and only if it is not contained in the blow-up of a directed path.",
+   "abs": "https://arxiv.org/abs/2612.26021",
+   "pdf": "https://arxiv.org/pdf/2612.26021"
+  },
+  {
+   "id": "2612.25517",
+   "type": "new",
+   "title": "Crossing Numbers of Complete Graphs with a Matching or a Hamiltonian Cycle Removed",
+   "authors": [
+    "Ankan Sadhu"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.DM"
+   ],
+   "primary": "math.CO",
+   "comments": "32 pages and 15 figures",
+   "abstract": "We determine the crossing number of a complete graph with a matching (a set of vertex-disjoint edges) of $t$ edges removed. On $2k$ and $2k+1$ vertices, the values are $\\binom{k}{2}\\binom{k-1}{2}-t\\binom{k-1}{2}$ and $\\binom{k}{2}^{2}-t\\binom{k}{2}+\\binom{t}{2}$, respectively. This resolves the conjectures of Mohar (2020) and Felsner (2026) and proves Harborth's 1971 conjecture for complete multipartite graphs with parts of size at most two. We also prove Guy and Hill's 1973 conjecture that deleting a Hamiltonian cycle (a cycle through every vertex) from a complete graph on $n\\geq 3$ vertices yields a graph with crossing number $(n-3)^2(n-5)^2/64$ for odd $n$ and $n(n-4)(n-6)^2/64$ for even $n$. The odd-order lower bounds use a signed intersection identity and polynomial interpolation. At even order, the proof for Hamiltonian cycle deletion reduces to odd order, and the matching proof uses deletion and induction.",
+   "abs": "https://arxiv.org/abs/2612.25517",
+   "pdf": "https://arxiv.org/pdf/2612.25517"
+  },
+  {
+   "id": "2612.26943",
+   "type": "new",
+   "title": "$3t-2$ colours suffice",
+   "authors": [
+    "Sergey Norin"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We prove that if a graph $G$ has no $K_{t+1}$ minor for an integer $t \\geq 1$, then $\\chi(G)\\le 3t-2$. The proof was obtained by GPT-6.3 Astra and builds on an argument of Reed and Seymour for fractional colouring.",
+   "abs": "https://arxiv.org/abs/2612.26943",
+   "pdf": "https://arxiv.org/pdf/2612.26943"
+  },
+  {
+   "id": "2612.26919",
+   "type": "new",
+   "title": "Colored tableaux and Kronecker coefficients",
+   "authors": [
+    "Peter L. Guo",
+    "Mingyang Kang",
+    "Rui Xiong"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "5 pages, 3 figures",
+   "abstract": "For partitions $\\lambda, \\mu, \\nu$ of $n$, the {Kronecker coefficient} $g(\\lambda,\\mu,\\nu)$ is the multiplicity of the irreducible complex representation of the symmetric group $S_n$ of shape $\\nu$ appearing in the tensor product of those of shapes $\\lambda$ and $\\mu$. In this note, we provide a combinatorial interpretation for $g(\\lambda,\\mu,\\nu)$ in terms of certain colored tableaux of shape $\\nu$.",
+   "abs": "https://arxiv.org/abs/2612.26919",
+   "pdf": "https://arxiv.org/pdf/2612.26919"
+  },
+  {
+   "id": "2612.25733",
+   "type": "cross",
+   "title": "Strict convexity of hive surface tension",
+   "authors": [
+    "Hariharan Narayanan",
+    "Truong Vu"
+   ],
+   "categories": [
+    "math.AP",
+    "math.CO",
+    "math.PR"
+   ],
+   "primary": "math.AP",
+   "comments": "58 pages, 14 figures",
+   "abstract": "We prove strict convexity throughout the positive orthant of the surface tension defined by normalized volumes of periodic hive polytopes. Consequently, uniform mean-zero periodic hives have height $o(n^2)$ and first differences $o(n)$ in probability for every positive curvature parameter; the corresponding normalized norms also converge to zero in every finite moment. The proof combines finite modifications with quadratic optimal transport between the uniform laws on periodic hive polytopes. A quadratic approximation of stationary curvature fields permits a finite modification that saturates any prescribed rhombus inequality. Forward and inverse flux estimates then turn an assumed affine segment of the entropy into equality of the sets of admissible finite perturbations in coupled local limits. This equality identifies their slacks and hence their parameters, without ergodicity or differentiability of the surface tension. A relative-energy identity controls singular curvature and gives stability of continuum periodic near minimizers in total variation of curvature and in $W^{1,\\infty}$, uniformly on compact parameter sets. For the triangular continuum variational problem, strict convexity identifies the absolutely continuous curvature of all minimizers. The boundary energy identifies their common diagonal trace and gives unconditional concentration of that trace. A single minimizer with no singular curvature in one rhombus orientation suffices for uniqueness of the full surface and a conditional limit shape. An explicit construction shows why strict convexity of the integrand alone does not establish strict convexity of the full functional on hives with measure-valued Hessians.",
+   "abs": "https://arxiv.org/abs/2612.25733",
+   "pdf": "https://arxiv.org/pdf/2612.25733"
+  },
+  {
+   "id": "2612.27190",
+   "type": "new",
+   "title": "On the Erdős matching conjecture and its rainbow version",
+   "authors": [
+    "Zhi Ling"
+   ],
+   "categories": [
+    "math.CO",
+    "math.PR"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We prove the rainbow Erdős matching conjecture (REMC) whenever $k+t$ is sufficiently large. We show that there is an absolute constant $K$ such that for all integers $k,t\\ge2$ with $k+t\\ge K$ and all $n\\ge kt$, if $\\mathcal{F}_1,\\ldots,\\mathcal{F}_t\\subseteq\\binom{[n]}k$ have no rainbow matching, then $\\min_i|\\mathcal{F}_i|\\le\\max\\{\\binom{kt-1}k,\\binom nk-\\binom{n-t+1}k\\}$. We characterise all equality cases and, for $t\\ge3$, establish uniform linear stability of REMC. Taking all colours equal gives the Erdős matching conjecture with the same threshold. As a consequence, both conjectures hold for all but finitely many triples $(n,k,t)$.",
+   "abs": "https://arxiv.org/abs/2612.27190",
+   "pdf": "https://arxiv.org/pdf/2612.27190"
+  },
+  {
+   "id": "2612.27040",
+   "type": "cross",
+   "title": "A Dichotomy for Sofic Approximations of Kazhdan Groups",
+   "authors": [
+    "Jonas Pinke",
+    "Andreas Thom"
+   ],
+   "categories": [
+    "math.GR",
+    "math.CO"
+   ],
+   "primary": "math.GR",
+   "comments": "",
+   "abstract": "We prove a dichotomy for expander sofic approximations of finitely generated groups with property $(T)$. Every such approximation is label-preservingly approximately isomorphic to one whose terms are either bipartite expanders or absolute expanders, with a uniform spectral gap. If no character sends every generator to $-1$, only the absolute alternative is needed. We apply Kun's expander decomposition to the square graphs. In the absolute case we show that the entire square graph is an expander for all sufficiently large indices. In the bipartite case we extract a bipartite expander core, balance its two parts and complete the missing labels according to the bipartition. We deduce consequences for independence ratios and local-global convergence, and give a residually finite example exhibiting both alternatives.",
+   "abs": "https://arxiv.org/abs/2612.27040",
+   "pdf": "https://arxiv.org/pdf/2612.27040"
+  },
+  {
+   "id": "2612.26140",
+   "type": "new",
+   "title": "Pattern-avoiding permutations and differential transcendence",
+   "authors": [
+    "Rong-Hua Wang",
+    "Michael X.X. Zhong"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "A permutation avoids a pattern if no subsequence of its entries has the same relative order as that pattern. We prove that the ordinary generating functions for permutations avoiding $\\{4123,4231,4312\\}$ and $\\{4123,4312\\}$ are differentially transcendental. These results settle Conjecture 5.3 and the second case of Conjecture 5.4 of Albert, Homberger, Pantone, Shar and Vatter, respectively. For $\\{4123,4231\\}$ we give an alternative proof of Nistal's result on the first case of Conjecture 5.4. For the two pairs, we bound the number of distinct leading exponential rates in differences of directional sums by the order of any algebraic differential equation. For the three forbidden patterns, a residue argument gives a general theorem on Ramanujan's entire function $\\mathcal{A}_q$. The quotient $\\mathcal{A}_q(q^\\sigma x(q))/\\mathcal{A}_q(x(q))$ is differentially transcendental in the base $q$ whenever $x$ is meromorphic with a pole of order at least two at $1$ and $\\sigma$ is a nonzero complex constant.",
+   "abs": "https://arxiv.org/abs/2612.26140",
+   "pdf": "https://arxiv.org/pdf/2612.26140"
+  },
+  {
+   "id": "2612.26954",
+   "type": "new",
+   "title": "Partitions of Digraphs with Prescribed Connectivity",
+   "authors": [
+    "Yumeng Jian",
+    "Yunshu Gao",
+    "Jia Zhou"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "15 pages, 3 figures",
+   "abstract": "We prove that for all integers $t\\ge2$ and positive integers $k_1,\\ldots,k_t,\\ell$, every strongly $100(\\ell+\\sum_{i=1}^t k_i)$-connected digraph $D$ in which every vertex has at most $\\ell-1$ non-neighbours admits a partition $V(D)=V_1\\mathbin{\\dot\\cup}\\cdots\\mathbin{\\dot\\cup}V_t$ such that each induced subdigraph $D[V_i]$ is strongly $k_i$-connected and the spanning subdigraph consisting of all arcs between distinct parts is strongly $(\\sum_{i=1}^t k_i)$-connected. For $\\ell=1$, this resolves Questions~5.1 and~5.3 of Girão and Letzter [Combinatorica \\textbf{45} (2025), 34] for tournaments; for $k_1=\\cdots=k_t$, it proves Conjecture~4.1 of Qi, Yan and Zhou [ arXiv:2402.16593v1 ] in a stronger form. The dependence on $\\ell+\\sum_{i=1}^t k_i$ is optimal up to an absolute constant factor for a bound uniform over $t\\ge2$. We also disprove Conjecture~4.2 of Qi, Yan and Zhou as originally stated.",
+   "abs": "https://arxiv.org/abs/2612.26954",
+   "pdf": "https://arxiv.org/pdf/2612.26954"
+  },
+  {
+   "id": "2612.26435",
+   "type": "new",
+   "title": "Ramsey threshold for matchings in random graphs",
+   "authors": [
+    "Zijian Ren",
+    "Zhifei Yan"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Cockayne and Lorimer proved that every $r$-edge-colouring of $K_n$ contains a monochromatic matching of size $\\lfloor(n+r-1)/(r+1)\\rfloor$. We determine the sharp threshold for this exact bound appearing in $G(n,p)$. For $r\\ge2$ and $n=(r+1)m$, the threshold for $G(n,p)$ containing a monochromatic matching of size $m$ in any $r$-edge-colouring is $$ p_0=1-\\left(\\frac{2}{r+1}\\right)^{1/r}. $$ The obstruction is an independent $r$-set with at least $2m-1$ common non-neighbours outside the set. We also give a hitting-time characterization: with high probability, the matching property first holds in the random graph process when the last such obstruction disappears.",
+   "abs": "https://arxiv.org/abs/2612.26435",
+   "pdf": "https://arxiv.org/pdf/2612.26435"
+  },
+  {
+   "id": "2612.25670",
+   "type": "new",
+   "title": "On the Ramsey number $r(4,t)$",
+   "authors": [
+    "Kaizhe Chen"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We prove that the off-diagonal Ramsey number $r(4,t)$ satisfies $r(4,t)=\\Omega\\!\\left(\\frac{t^3}{(\\log t)^2}\\right)$. Together with the upper bound of Ajtai, Komlós and Szemerédi, this shows that \\[ r(4,t)=\\Theta\\!\\left(\\frac{t^3}{(\\log t)^2}\\right).\\]",
+   "abs": "https://arxiv.org/abs/2612.25670",
+   "pdf": "https://arxiv.org/pdf/2612.25670"
+  },
+  {
+   "id": "2612.26393",
+   "type": "new",
+   "title": "Fibers of oriented matroids, gated amalgams, and Coxeter groups",
+   "authors": [
+    "Tilen Marc"
+   ],
+   "categories": [
+    "math.CO",
+    "math.GR",
+    "math.MG"
+   ],
+   "primary": "math.CO",
+   "comments": "45 pages, 3 figures. Code, data and a Lean 4 formalization: this https URL",
+   "abstract": "A complex of oriented matroids (COM) is a fiber of an oriented matroid if it consists of the covectors of an oriented matroid that are positive on a fixed set of elements, with these elements deleted. For simple COMs this means that the tope graph is a convex subgraph of the tope graph of an oriented matroid. We solve several open problems on which COMs, and which partial cubes, arise in this way. First, we disprove the conjecture of Bandelt, Chepoi and Knauer that every COM is a fiber of an oriented matroid. We give two COMs on six elements, of ranks $2$ and $3$, all of whose faces are realizable, that are not fibers of any oriented matroid. We also show that fibers are not closed under gated amalgamation: two realizable oriented matroids of rank $4$, glued along a common face, can form a COM that is not a fiber. For repeated gated amalgams of simple oriented matroids the rank threshold is sharp: the resulting COMs are fibers when all pieces have rank at most $2$, but six realizable pieces of rank $3$ give one that is not. Second, we show that gated amalgamation does preserve fibers when the pieces are Cayley graphs of finite Coxeter groups. The resulting graphs, which we call Coxeter amalgams, are exactly the finite gated subgraphs of Cayley graphs of Coxeter groups, and they are convex subgraphs of tope graphs of realizable oriented matroids. Every hypercellular graph is a gated subgraph of a Coxeter Cayley graph, a Coxeter amalgam when finite, and its cell complex is CAT(0). This answers a problem of Chepoi, Knauer and Marc and proves the CAT(0) part of their conjecture on these complexes, and it answers a question of Genevois for hypercellular graphs.",
+   "abs": "https://arxiv.org/abs/2612.26393",
+   "pdf": "https://arxiv.org/pdf/2612.26393"
+  },
+  {
+   "id": "2612.25865",
+   "type": "new",
+   "title": "A complete characterization of chromatic roots",
+   "authors": [
+    "Zhichao Qin",
+    "Meiqiao Zhang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "A complex number is called a chromatic root if it is a zero of the chromatic polynomial of some graph. It is well known that every chromatic root is an algebraic integer and the set of all chromatic roots is dense in the complex plane. In 2008, Wallace raised the fundamental problem of characterizing all algebraic integers that are chromatic roots, which was also highlighted by Jackson in 2015 and has remained open, even when restricted to real algebraic integers. In this paper, we prove that an algebraic integer is a chromatic root if and only if it is a nonnegative integer or a noninteger algebraic integer whose real conjugates all exceed $32/27$. In particular, we settle several open problems by explicitly constructing graphs whose chromatic polynomials have certain desired nonreal roots. Our construction is based on replacing the edges incident with a fixed vertex of a complete graph by suitably chosen two-terminal graphs.",
+   "abs": "https://arxiv.org/abs/2612.25865",
+   "pdf": "https://arxiv.org/pdf/2612.25865"
+  },
+  {
+   "id": "2612.25831",
+   "type": "new",
+   "title": "Graphs with the maximum number of spanning trees are almost regular",
+   "authors": [
+    "Gregory P. Constantine"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "34 pages, 3 figures. Lean proof: this https URL",
+   "abstract": "We prove that every simple graph that maximizes the number of spanning trees among graphs with $n\\ge3$ vertices and $m\\ge n$ edges is almost regular, that is, its maximum and minimum degrees differ by at most one. This is the degree conjecture attributed to Boesch. The theorem has also been formally proved in Lean. The proof compares a maximizer with the graphs obtained from it by replacing one edge, by switching two edges, and, when the minimum degree is two, by contracting an edge and splitting a vertex. Each comparison is expressed through the ratios $F_{xy}/\\tau(G)$, where $F_{xy}$ counts spanning forests with two components separating $x$ and $y$; on the Laplacian side these are effective resistances. Single replacements exclude a degree gap of three or more, and the complete bipartite graphs $K_{b,b+2}$ show that they cannot exclude a gap of two. For a gap of two we sum the inequalities coming from degree-preserving switches over a matching of the private neighbours of two vertices, and obtain an upper bound on the ratio of an arbitrary pair that improves with each common neighbour. Combining this with a variational lower bound yields a single inequality in the edge counts between the neighbourhoods of a vertex of maximum degree and a vertex of minimum degree. It is contradicted by a polynomial sign computation when the minimum degree is at least ten and by finite computations in exact rational arithmetic for minimum degrees three to nine.",
+   "abs": "https://arxiv.org/abs/2612.25831",
+   "pdf": "https://arxiv.org/pdf/2612.25831"
+  },
+  {
+   "id": "2612.26620",
+   "type": "new",
+   "title": "Universality thresholds in random graphs via polynomial transfer",
+   "authors": [
+    "Jie Han",
+    "Feihao Zhan"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "Preliminary version",
+   "abstract": "How large must $p$ be for one random graph $G(n,p)$ to contain every member of a family $\\mathcal H$? For a graph $H$ on at most $n$ vertices, let $q_n(H)$ be the least $p$ for which every subgraph of $H$ has expected copy count at least $1/2$. If the maximum degrees are at most $D$, we bound the median threshold for universality by $C_D\\max_{H\\in\\mathcal H}\\{q_n(H)\\log(2+e(H))\\}$. For monotone classes of bounded degree closed under adjoining isolated vertices, we determine the exponent of $n$ in the universality threshold. If the supremum of the $1$-densities of graphs that can be repeated arbitrarily often exceeds the supremum of the ordinary densities, we also determine the exponent of $\\log n$. In particular, the threshold for all spanning graphs of maximum degree at most $D$ has the order of the $K_{D+1}$-factor threshold. For planar graphs of maximum degree at most a fixed $D\\ge6$ the order is $n^{-1/3}$. We expand embedding counts in centred edge indicators and prove a single estimate on the host that makes all these counts positive.",
+   "abs": "https://arxiv.org/abs/2612.26620",
+   "pdf": "https://arxiv.org/pdf/2612.26620"
+  }
+ ],
+ "surveys": [
+  {
+   "id": "2612.26239",
+   "type": "new",
+   "title": "Partition identities and characters of affine Lie algebras",
+   "authors": [
+    "Nicholas Rohland"
+   ],
+   "categories": [
+    "math.CO",
+    "math.RT"
+   ],
+   "primary": "math.CO",
+   "comments": "MPhil thesis, University of Queensland, 2026, 65 pages, 2 figures. Includes a postscript not present in the official version, available at this https URL",
+   "abstract": "We study partition identities in the context of the representation theory of affine Lie algebras. The main example is the CMPP conjecture, which connects the generating functions for three families of coloured partitions to specialised characters for $\\mathrm{A}_{2n}^{(2)}$, $\\mathrm{C}_n^{(1)}$ and $\\mathrm{D}_{n+1}^{(2)}$ standard modules. M. Primc and G. Trupčević introduce a lifted version for $\\mathrm{C}_n^{(1)}$, in which weighting the coloured partitions lifts the specialised character to the full character. Inspired by this development, we formulate analogous lifted conjectures for types $\\mathrm{A}_{2n}^{(2)}$ and $\\mathrm{D}_{n+1}^{(2)}$. Our new conjectures involve specialised characters that substantially lift the original CMPP character identities for $\\mathrm{A}_{2n}^{(2)}$ and $\\mathrm{D}_{n+1}^{(2)}$.",
+   "abs": "https://arxiv.org/abs/2612.26239",
+   "pdf": "https://arxiv.org/pdf/2612.26239"
+  }
+ ],
+ "listed_new": 72,
+ "listed_cross": 28
+}
