@@ -1,0 +1,565 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T07:04:27Z",
+ "status": "final",
+ "source": "https://arxiv.org/list/math.CO/new",
+ "screened": 115,
+ "screened_new": 79,
+ "screened_cross": 36,
+ "scored": 115,
+ "shown": 30,
+ "order": "random",
+ "papers": [
+  {
+   "id": "2612.28215",
+   "type": "cross",
+   "title": "A counterexample to the Ramsey expansion conjecture",
+   "authors": [
+    "Manuel Bodirsky",
+    "Jan Hubička",
+    "Matěj Konečný"
+   ],
+   "categories": [
+    "math.LO",
+    "math.CO"
+   ],
+   "primary": "math.LO",
+   "comments": "8 pages, 1 figure",
+   "abstract": "We construct a relational finitely bounded strong amalgamation class with no precompact Ramsey expansion.",
+   "abs": "https://arxiv.org/abs/2612.28215",
+   "pdf": "https://arxiv.org/pdf/2612.28215"
+  },
+  {
+   "id": "2612.28629",
+   "type": "new",
+   "title": "Cycles with many chords: an inverse Ackermann bound",
+   "authors": [
+    "Xiaolin Wang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "Erdős Problem #642",
+   "abstract": "In 1996, Chen, Erdős and Staton considered the following natural question: how many edges in an $n$-vertex graph force the existence of a cycle with as many chords as it has vertices? In this paper, we resolve this problem up to an absolute constant factor. Let $f(n)$ be the maximum number of edges in an $n$-vertex graph in which every cycle has more vertices than chords. We prove that \\[ f(n)=\\Theta\\left(\\frac{\\mathcal{A}(n)}{\\log\\mathcal{A}(n)}\\right)n, \\] where $\\mathcal{A}(n)$ is the inverse Ackermann function. Our lower bound disproves the natural conjecture that $f(n)=O(n)$, while our upper bound improves the bound of $O(\\log^8 n)n$ due to Draganić, Methuku, Munhá Correia and Sudakov.",
+   "abs": "https://arxiv.org/abs/2612.28629",
+   "pdf": "https://arxiv.org/pdf/2612.28629"
+  },
+  {
+   "id": "2612.27940",
+   "type": "new",
+   "title": "Skew and symmetric Hadamard matrices with a prescribed odd part",
+   "authors": [
+    "Harshit Verma"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "17 pages. Lean proofs, data and verification programs are included as ancillary files",
+   "abstract": "We prove Seberry's conjecture from 1978 that for every odd number $v$ there is a skew Hadamard matrix of order $2^tv$ for some $t$. Every $t\\ge8w$ works, where $w$ is the number of ones in the binary expansion of $(v-1)/2$, and the matrix can be chosen amicable with a symmetric Hadamard matrix of the same order. The construction uses four matrices of order $16$ and Golay sequences. For symmetric matrices alone, where existence for some $t$ is due to Kolpakov, $t\\ge2w+1$ suffices. We also construct symmetric Hadamard matrices of order $6(q+1)$ for every prime power $q\\equiv3\\pmod4$, and of 79 orders below 10,000 that, to the best of our knowledge, were open. The main theorems have been formalized in Lean.",
+   "abs": "https://arxiv.org/abs/2612.27940",
+   "pdf": "https://arxiv.org/pdf/2612.27940"
+  },
+  {
+   "id": "2612.27630",
+   "type": "new",
+   "title": "Dense graphs of girth five",
+   "authors": [
+    "Zoltán Lóránt Nagy"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "6 pages",
+   "abstract": "Let $ex(n,\\{C_3,C_4\\})$ be the maximum number of edges in an $n$-vertex graph of girth at least five, and let $z(n,C_4)=(1+o(1))(n/2)^{3/2}$ be the Zarankiewicz number, the maximum number of edges in an $n$-vertex bipartite graph without four-cycles. Erdős and Simonovits conjectured that $ex(n,\\{C_3,C_4\\})=(1+o(1))\\,z(n,C_4)$. Allen, Keevash, Sudakov and Verstraëte conjectured the opposite, namely that $\\liminf_{n\\to\\infty}ex(n,\\{C_3,C_4\\})/z(n,C_4)>~1$. We prove their conjecture. For every sufficiently large $n$ we construct a graph of girth at least five on $n$ vertices with at least $(\\rho-o(1))(n/2)^{3/2}$ edges, where $\\rho>1.00078.$ The construction is coming from a perturbation of the incidence graph of the affine plane over a finite field.",
+   "abs": "https://arxiv.org/abs/2612.27630",
+   "pdf": "https://arxiv.org/pdf/2612.27630"
+  },
+  {
+   "id": "2612.27675",
+   "type": "new",
+   "title": "Cycle Factors in Large Strongly $k$-Connected Tournaments",
+   "authors": [
+    "Yangyang Cheng",
+    "Zhilan Wang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "18 pages",
+   "abstract": "We prove that for each fixed $k\\ge1$, every sufficiently large strongly $k$-connected tournament of order $n$ has a cycle factor with any prescribed cycle lengths $n_1,\\ldots,n_k\\ge3$ summing to $n$. This confirms a conjecture of Song [J. Combin. Theory Ser. B 57 (1993), 18--25]. We also show that strong $(k+10s)$-connectivity suffices if $s$ distinct vertices are prescribed on $s$ different cycles, where $0\\le s\\le k$. In particular, when every cycle is required to contain a prescribed vertex, our result improves the connectivity bound of Kang and Kim from $10^{50}k$ to $11k$ for sufficiently large tournaments.",
+   "abs": "https://arxiv.org/abs/2612.27675",
+   "pdf": "https://arxiv.org/pdf/2612.27675"
+  },
+  {
+   "id": "2612.28216",
+   "type": "cross",
+   "title": "Bootstrap percolation on Hamming graphs",
+   "authors": [
+    "Wanfang Chen",
+    "Jiabao Yang"
+   ],
+   "categories": [
+    "math.PR",
+    "math.CO"
+   ],
+   "primary": "math.PR",
+   "comments": "36 pages",
+   "abstract": "In $r$-neighbour bootstrap percolation on a finite graph $G$, we initially infect each vertex independently with probability $p$. At each subsequent step, we infect every healthy vertex with at least $r$ infected neighbours. Once infected, a vertex remains infected. We say that the initially infected set percolates if all vertices are eventually infected. For $0<\\eta<1$, we denote by $p_\\eta(G,r)$ the least $p$ for which the probability of percolation is at least $\\eta$. We call $p_c(G,r)=p_{1/2}(G,r)$ the critical probability. The Hamming graph $K_q^{\\square d}$ is the Cartesian product of $d$ copies of the complete graph $K_q$. In particular, for $q=2$ we obtain the hypercube $[2]^d$. For each integer $q\\ge2$, let $\\lambda_q$ be the smallest positive zero of $\\sum_{j\\ge0}(-1)^jz^j/(j!q^{j(j-1)})$. In this paper, we prove the following results as $d\\to\\infty$. For every fixed integer $q\\ge2$ and every fixed $0<\\eta<1$, we have $$p_\\eta(K_q^{\\square d},2)= \\frac{2q^3\\lambda_q}{(q-1)^2d^2}q^{-2\\sqrt d} \\left(1+\\frac{2\\ln d+O_{q,\\eta}(1)}{\\sqrt d}\\right).$$ In particular, we obtain a sharp threshold for every fixed $q\\ge3$, answering a question of Kang, Missethan, and Schmid. By taking $q=2$ and $q=3$, we also answer two questions of Balogh, Bollobás, and Morris on the relative error in $p_c([2]^d,2)$ and the critical probability on the torus $\\mathbb Z_3^d$, respectively. For every fixed integer $r\\ge2$, we prove that $p_c([2]^d,r)=\\exp\\left(-\\Theta_r(d^{1/2^{r-1}})\\right)$. This confirms a conjecture of Balogh, Bollobás, and Morris.",
+   "abs": "https://arxiv.org/abs/2612.28216",
+   "pdf": "https://arxiv.org/pdf/2612.28216"
+  },
+  {
+   "id": "2612.28627",
+   "type": "new",
+   "title": "The Erdős--Pósa property of long cycles",
+   "authors": [
+    "On-Hei Solomon Lo",
+    "Fuhong Ma"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "For an integer $\\ell\\ge3$, a cycle is long if it has at least $\\ell$ edges. Birmelé conjectured that in every graph without two vertex-disjoint long cycles, some set of at most $\\ell$ vertices intersects every long cycle. We prove this conjecture for all sufficiently large $\\ell$. The complete graph on $2\\ell-1$ vertices shows that the bound is sharp.",
+   "abs": "https://arxiv.org/abs/2612.28627",
+   "pdf": "https://arxiv.org/pdf/2612.28627"
+  },
+  {
+   "id": "2612.27872",
+   "type": "new",
+   "title": "Correspondence colourings of dense random graphs",
+   "authors": [
+    "Meng Chen",
+    "Ruifang Liu",
+    "Zhifei Yan"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "14 pages",
+   "abstract": "Correspondence colouring generalises list colouring by allowing the pairs of conflicting colours to be specified by a matching on each edge. The correspondence chromatic number $\\chi_{DP}(G)$ is the least list size that guarantees a colouring for every such assignment. We prove that, for every fixed $0<p<1$, with high probability, $$\\chi_{DP}(G(n,p))=\\Theta\\left(\\frac{n}{\\log n}\\right).$$ This confirms a conjecture of Dvo\\v rák and Yepremyan, who proved an upper bound of $O(n/\\sqrt{\\log n})$. As a consequence, with high probability a dense random graph satisfies the correspondence colouring analogue of Hadwiger's conjecture.",
+   "abs": "https://arxiv.org/abs/2612.27872",
+   "pdf": "https://arxiv.org/pdf/2612.27872"
+  },
+  {
+   "id": "2612.27446",
+   "type": "new",
+   "title": "Perfect rhythmic tilings",
+   "authors": [
+    "Hubert Grochowski",
+    "Jarosław Grytczuk",
+    "Jakub Przybyło"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "A perfect rhythmic tiling, in the sense of Tom Johnson, is a partition of $\\{1,\\ldots,kn\\}$ into $n$ arithmetic progressions of length $k$ with pairwise distinct positive common differences. Johnson asked whether such tilings exist for quintuplets and sextuplets. We prove that for every fixed $k\\ge 2$ such tilings exist for all sufficiently large $n$, answering a question of Alon, Dębski, Grytczuk and Przybylo, that was open even for $k=3$. More generally, for every $k\\ge 2$ there is an $\\varepsilon>0$ such that, for all sufficiently large $n$, an $n$-element set $D\\subseteq\\{1,\\ldots,\\lfloor(1+\\varepsilon)n\\rfloor\\}$ is the set of differences of such a tiling if and only if, for every prime power $p^j$ dividing $k$ with $j\\ge 1$, the number of elements of $D$ divisible by $p^j$ is divisible by $p$. For all large $n$ we determine the least possible largest difference. It equals $n$ plus an explicit periodic correction bounded by $B_k=\\max_{p^a\\parallel k} a(p-1)$, and this bound is sharp. We also prove that Langford and Skolem-type sequences of every fixed multiplicity $k$ exist for all sufficiently large admissible orders. For $k=3$ this establishes Levine's 1968 conjecture on perfect $3$-sequences for all large orders. For $k=2$ we confirm Nordh's conjecture on perfect Skolem sets for all $n$-element sets $D$ in the above range with $n$ large. The natural analogue based on congruence and density conditions fails for every $k\\ge 3$. Finally, for all sufficiently large $n$ we determine the length of the shortest interval containing pairwise disjoint $k$-term progressions with differences $1,\\ldots,n$, sharpening an asymptotic result of Mao, Wang, Wei and Yang. The proof combines explicit harmonic weights, Kahn's matching theorem, absorbers built on Montgomery's robust bipartite graphs and a lattice of residue profiles.",
+   "abs": "https://arxiv.org/abs/2612.27446",
+   "pdf": "https://arxiv.org/pdf/2612.27446"
+  },
+  {
+   "id": "2612.27523",
+   "type": "new",
+   "title": "The maximum chromatic number of $(P_6,K_4)$-free graphs",
+   "authors": [
+    "Jakub Zabrzeski"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "60 pages, 2 figures. Verification code and certificates are included as ancillary files",
+   "abstract": "We prove, with the aid of a computer, that every graph with no induced path on six vertices and no clique of size four is seven-colourable. This is best possible. Indeed, let $r$ be the vertex of degree five of the Grötzsch graph $W$. Substituting a copy of $W$ for each neighbour of $r$ gives a graph on $61$ vertices with chromatic number seven.",
+   "abs": "https://arxiv.org/abs/2612.27523",
+   "pdf": "https://arxiv.org/pdf/2612.27523"
+  },
+  {
+   "id": "2612.29376",
+   "type": "cross",
+   "title": "Distinct sums and arithmetic means of powers",
+   "authors": [
+    "André Hisatsuga",
+    "Rafael Miyazaki",
+    "Cosmin Pohoata",
+    "Channing Yang"
+   ],
+   "categories": [
+    "math.NT",
+    "math.CO"
+   ],
+   "primary": "math.NT",
+   "comments": "34 pages",
+   "abstract": "How large can a set $A\\subseteq\\{1^k,2^k,\\ldots,n^k\\}$ be if every $k$-term sum, with repetitions allowed, determines its summands up to permutation? For every fixed $k\\ge2$ we prove that any such $B_k$-set satisfies $|A|\\le n/(\\log n)^{1-o_k(1)}$. Even the bound $|A|=o(n)$ was previously known only for squares, by Alon and Erdős, and for cubes and fourth powers, by Croot, Mao, Pohoata, Sheffer, and Yip. In contrast, we conjecture that such a $o(n)$ result is no longer possible if we only require uniqueness for the sums $ky$ with $y\\in A$, or equivalently, if $x_1+\\cdots+x_k=ky$ has only diagonal solutions in $A$. We prove this for squares, answering a question of Gyarmati and Ruzsa. In fact, for every $\\varepsilon>0$ we can partition a subset of $\\mathbb{N}$ of natural density at least $1-\\varepsilon$ into finitely many classes of positive density so that squaring each class gives a set with no non-trivial three-term arithmetic progression. Finally, fix the number $\\ell\\ge2$ of summands and let the exponent grow. For every $\\varepsilon>0$, we find a single set $S\\subseteq\\mathbb{N}$ of natural density at least $1-\\varepsilon$ such that $\\{a^k:a\\in S\\}$ is a $B_\\ell$-set for every sufficiently large $k$. The proof combines the original idea of Gyarmati and Ruzsa, which also lies behind our three-term progression free construction above, together with a rather surprising application of the Pila-Wilkie o-minimal point counting theorem. Using a separate argument conditional on Vojta's truncated height inequality, we also argue that one can even take $S=\\mathbb{N}$.",
+   "abs": "https://arxiv.org/abs/2612.29376",
+   "pdf": "https://arxiv.org/pdf/2612.29376"
+  },
+  {
+   "id": "2612.27761",
+   "type": "new",
+   "title": "Proof of the Antimagic Labeling Conjecture for Graphs and Digraphs of Large Order",
+   "authors": [
+    "Yuping Gao",
+    "Songling Shan"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "37pages",
+   "abstract": "An antimagic labeling of a graph with $m$ edges is a bijection from its edge set to $\\{1,\\ldots,m\\}$ such that the sums of the labels at the vertices are pairwise distinct. In 1990, Hartsfield and Ringel conjectured that every connected graph other than $K_2$ has an antimagic labeling. For a digraph, the sum at a vertex is the sum of the labels on its incoming arcs minus the sum of the labels on its outgoing arcs. Hefetz, Mütze, and Schwartz conjectured that every connected graph has an orientation with an antimagic labeling, and they asked whether every orientation of a connected graph of order at least four has an antimagic labeling. In this paper, we give affirmative answers to all three problems for graphs of large order. More precisely, we prove that every connected graph and every connected digraph of order at least $10^{795}$ has an antimagic labeling, where the digraph may contain digons.",
+   "abs": "https://arxiv.org/abs/2612.27761",
+   "pdf": "https://arxiv.org/pdf/2612.27761"
+  },
+  {
+   "id": "2612.28170",
+   "type": "new",
+   "title": "Proof of Linial's conjectures on path partitions and colourings of digraphs",
+   "authors": [
+    "Hui Lei",
+    "Yongtang Shi",
+    "Zhenyu Yang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "17 pages",
+   "abstract": "Let $D$ be a digraph. For a positive integer $s$, the $s$-norm of a family of pairwise disjoint sets is the sum of $\\min\\{s,|A|\\}$ over its members $A$. Let $\\pi_s(D)$ denote the minimum $s$-norm of a partition of $V(D)$ into directed paths, and let $\\alpha_s(D)$ denote the maximum number of vertices of $D$ covered by $s$ stable sets. For a positive integer $k$, let $\\chi_k(D)$ denote the minimum $k$-norm of a proper colouring of $D$, and let $\\lambda_k(D)$ denote the maximum number of vertices of $D$ covered by at most $k$ vertex-disjoint directed paths. We prove that $\\pi_s(D)\\le\\alpha_s(D)$ and $\\chi_k(D)\\le\\lambda_k(D)$ for every digraph $D$ and all positive integers $s$ and $k$. This confirms two conjectures of Linial. The two conjectures have stronger versions, due to Berge and to Aharoni, Hartman and Hoffman, which ask for a colouring that is orthogonal to a given optimal path partition or to a given optimal family of paths. We prove that the conjecture of Aharoni, Hartman and Hoffman is equivalent to the conjecture of Berge restricted to path partitions in which every path with fewer than $s$ vertices has one vertex. This answers a question of Hartman. As a consequence, in a digraph with $n$ vertices every family of $k\\ge n/3$ vertex-disjoint paths which covers $\\lambda_k(D)$ vertices has an orthogonal colouring.",
+   "abs": "https://arxiv.org/abs/2612.28170",
+   "pdf": "https://arxiv.org/pdf/2612.28170"
+  },
+  {
+   "id": "2612.28297",
+   "type": "new",
+   "title": "Alon's conjecture on biclique partitions of random graphs",
+   "authors": [
+    "Zijian Deng",
+    "Qinfei Tang",
+    "Caihong Yang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $\\tau(G)$ denote the minimum number of complete bipartite subgraphs (bicliques) needed to partition the edge set $E(G)$. We prove that for every fixed $p\\in(0,1)$, the difference $n-\\tau(G(n,p))$ has order $\\log n$ with high probability. These bounds hold uniformly on every compact subinterval of $(0,1)$. In particular, setting $p=1/2$ resolves Alon's conjecture that $n-\\tau(G)$ has the same order of magnitude as the independence number of $G$. We also prove that a partition of $G(m,p)$ into at most $m$ nonstar bicliques exists with probability at most $\\exp(-c_p m^2)$. Here each biclique has at least two vertices in each part.",
+   "abs": "https://arxiv.org/abs/2612.28297",
+   "pdf": "https://arxiv.org/pdf/2612.28297"
+  },
+  {
+   "id": "2612.28471",
+   "type": "new",
+   "title": "A square-root bound for the peak sidelobe level of binary sequences",
+   "authors": [
+    "Yuuki Kasugai"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.IT",
+    "math.NT"
+   ],
+   "primary": "math.CO",
+   "comments": "34 pages, 2 figures. Includes ancillary Python code for the rational-arithmetic certificate and figure generation",
+   "abstract": "Let $b(n)$ denote the minimum peak sidelobe level (PSL) among binary sequences of length $n$. We prove that $b(n)=O(\\sqrt n)$, with $\\limsup_{n\\to\\infty}b(n)/\\sqrt n\\le(1+2^{-144})^{-1/2}<1$ and corresponding limsup at most $1/\\sqrt2$ along lengths $2^m-1$. Using a twisted fourth-moment estimate for Gauss sums, we obtain a uniform square-root bound for cyclic interval sums of suitable maximal-length sequences. We establish a functional limit theorem for these sums, prove Schmidt's Conjecture 3.4.9 with convergence of all fixed positive moments, and characterize the extremal limits of structured sequence families. Every rotation of a full-length Legendre sequence of odd prime length $p$ has PSL $\\Omega(\\sqrt p\\log\\log p)$. For independent random binary sequences, we obtain a joint limit law for the squared PSL divided by $2n$ and suitably centered, and the maximizing lag scaled by $(\\log n)/n$: a Gumbel variable and an independent mean-one exponential variable, respectively.",
+   "abs": "https://arxiv.org/abs/2612.28471",
+   "pdf": "https://arxiv.org/pdf/2612.28471"
+  },
+  {
+   "id": "2612.29241",
+   "type": "new",
+   "title": "Turán's conjecture for complete $3$-uniform hypergraphs is false",
+   "authors": [
+    "Jie Ma",
+    "Ziyuan Zhao"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We prove that $\\pi(K_k^3)>1-4/(k-1)^2$ for every $k\\ge 5$, disproving Turán's conjecture for complete $3$-uniform hypergraphs.",
+   "abs": "https://arxiv.org/abs/2612.29241",
+   "pdf": "https://arxiv.org/pdf/2612.29241"
+  },
+  {
+   "id": "2612.27709",
+   "type": "new",
+   "title": "Regular Graphs without Internal Partitions or External Bisections",
+   "authors": [
+    "Daniil Shapko",
+    "Egor Yurov",
+    "Dmitrii Iarochkin",
+    "Aleksandr Mamleev",
+    "Artem Solganik"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "84 pages, 1 figure, 5 numbered tables. Graph certificates and verification programs are included as ancillary files",
+   "abstract": "An internal partition divides the vertices of a graph into two nonempty classes so that each vertex has at least as many neighbours in its own class as in the other. Ban and Linial conjectured that every $d$-regular graph of even degree on at least $2d$ vertices has an internal partition. For every even $d\\ge10$ we construct a connected counterexample on $2d$ vertices with connected complement. For $d=10$ and every even $d\\ge14$ we attain every order from $2d$ to the order of Bryan's examples. We prove that every $8$-regular graph on $16$ vertices has an internal partition. We count, up to isomorphism, connected counterexamples with connected complement in which a nonempty set of at most $d$ vertices induces a subgraph of minimum degree at least $d/2$. For $d=2c$ the count at Bryan's order is $2^{(\\kappa+o(1))c^3}$, where $\\kappa\\simeq1.575616$. An entropy integral gives the leading term of the logarithm throughout the superlinear range up to this order. We disprove the regular case of the Bollobás-Scott bisection conjecture for both odd and even orders. We also refute two further conjectures of Ban and Linial concerning $(n-4)$-regular graphs and prescribed internal degree bounds.",
+   "abs": "https://arxiv.org/abs/2612.27709",
+   "pdf": "https://arxiv.org/pdf/2612.27709"
+  },
+  {
+   "id": "2612.29004",
+   "type": "new",
+   "title": "Arc-disjoint Hamilton cycles and $k$-linkedness in digraphs of bounded independence number",
+   "authors": [
+    "Jia Zhou",
+    "Yunshu Gao"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "22pages",
+   "abstract": "A directed analogue of the Chvátal--Erdős theorem is a well-known conjecture formulated by Jackson and Ordaz in [Discrete Mathematics 84 (1990), 241--254] (see also [European Journal of Combinatorics 33 (2012), 750--766]), asking whether every digraph with bounded independence number and sufficiently large connectivity admits a Hamilton cycle. In this paper, we resolve this problem by proving that, for all positive integers $a,t$, every $F(a,t)$-strong digraph with independence number at most $a$ contains $t$ pairwise arc-disjoint Hamilton cycles, where $F(a,t)=O(a^{10}\\log^3(a+1)t^2)$. For fixed $a$, the quadratic dependence on $t$ is best possible even for tournaments. Setting $t=1$, our result establishes weaker versions of two problems posed by Bessy [Discrete Mathematics 308 (2008), 4108--4115] under a stronger connectivity condition. We further show that, for all positive integers $a,k$, every $K(a,k)$-strong digraph with independence number at most $a$ is $k$-linked, where $K(a,k)=O(a^5\\log^2(a+1)k)$. This resolves two conjectures in [ arXiv:2610.36895 (2026)]. To prove these results, we extend the notions of almost dominating sets and linkage structures to digraphs with bounded independence number.",
+   "abs": "https://arxiv.org/abs/2612.29004",
+   "pdf": "https://arxiv.org/pdf/2612.29004"
+  },
+  {
+   "id": "2612.28575",
+   "type": "new",
+   "title": "A proof of the Additive Basis Conjecture",
+   "authors": [
+    "Peter Keevash"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "21 pages",
+   "abstract": "We prove the additive basis conjecture of Jaeger, Linial, Payan and Tarsi in the following stronger form: for any prime $p$, given $2(p-1)$ bases of $\\mathbb F_p^n$, one can select $(p-1)n$ of their vectors such that every vector in $\\mathbb F_p^n$ is a sum of some of the selected vectors.",
+   "abs": "https://arxiv.org/abs/2612.28575",
+   "pdf": "https://arxiv.org/pdf/2612.28575"
+  },
+  {
+   "id": "2612.29404",
+   "type": "new",
+   "title": "The Weisfeiler--Leman dimension of strongly regular graphs",
+   "authors": [
+    "Tomáš Novotný"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.DM",
+    "cs.DS"
+   ],
+   "primary": "math.CO",
+   "comments": "35 pages. This is a preliminary version intended for dissemination",
+   "abstract": "We show that the Weisfeiler--Leman dimension of strongly regular graphs of order $n$ is $\\Theta(\\log n)$. Every strongly regular graph of order $n$ is identified by the $O(\\log n)$-dimensional Weisfeiler--Leman algorithm, and for infinitely many $n$ there are non-isomorphic strongly regular graphs of order $n$ that the $k$-dimensional algorithm cannot distinguish for some $k=\\Omega(\\log n)$. For the upper bound we prove that every primitive strongly regular graph, apart from the triangular graphs, the square lattice graphs and their complements, has a set of $O(\\log n)$ vertices whose individualisation, followed by colour refinement, produces a discrete colouring. In particular, these graphs have bases of logarithmic size and automorphism groups of order $n^{O(\\log n)}$, as conjectured by Babai. The lower bound is attained by the Latin square graphs of two groups of nilpotency class two that are separated by a trace identity. Symmetric dimension expanders over $\\mathbb F_2$ allow Duplicator to maintain a local group isomorphism throughout the bijective pebble game.",
+   "abs": "https://arxiv.org/abs/2612.29404",
+   "pdf": "https://arxiv.org/pdf/2612.29404"
+  },
+  {
+   "id": "2612.29222",
+   "type": "new",
+   "title": "Linear Bounds for Unimodular Covers",
+   "authors": [
+    "Timm Oertel",
+    "Nicola Wengiel"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We show that $kP$ has a unimodular cover for every lattice $d$-polytope $P$ and every integer $k \\ge 2d$. The same bound holds for covers of rational pointed $d$-cones by unimodular cones, where the size of the generators takes the role of $k$. The previous upper bounds, due to Bruns, Gubeladze, and von Thaden, were $O(d^{7.38})$ for polytopes and $O(d^{5.88})$ for cones. In view of the known lower bound $d-1$, these bounds are optimal up to a constant factor.",
+   "abs": "https://arxiv.org/abs/2612.29222",
+   "pdf": "https://arxiv.org/pdf/2612.29222"
+  },
+  {
+   "id": "2612.27594",
+   "type": "new",
+   "title": "A gap above one third in the balance constants of finite posets",
+   "authors": [
+    "Andres Aguilera"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "30 pages, no figures. Ancillary files include the direct integer check. Lean proof and verification materials at this https URL",
+   "abstract": "Let $P$ be a finite poset that is not a chain. In a uniformly random linear extension of $P$, write $p(x,y)$ for the probability that $x$ precedes $y$. The balance constant is $\\delta(P)=\\max_{x\\ne y}\\min\\{p(x,y),p(y,x)\\}$. We prove that $\\delta(P)=1/3$ precisely when $P$ is an ordinal sum of singletons and three-element posets with one comparable pair. In all other cases $\\delta(P)>1/3+10^{-8}$. This answers a question of Brightwell and proves Sah's Conjecture 5.2. The proof combines bounds on expected ranks with an induction on the length of the order into which we insert a small ideal. A formal proof in Lean includes the finite calculations.",
+   "abs": "https://arxiv.org/abs/2612.27594",
+   "pdf": "https://arxiv.org/pdf/2612.27594"
+  },
+  {
+   "id": "2612.28486",
+   "type": "cross",
+   "title": "Undecidability of tiling the plane by translations of two tiles",
+   "authors": [
+    "Chao Yang",
+    "Jian Shen"
+   ],
+   "categories": [
+    "cs.CG",
+    "cs.CC",
+    "math.CO",
+    "math.MG"
+   ],
+   "primary": "cs.CG",
+   "comments": "",
+   "abstract": "Given two nonempty finite subsets of the integer lattice $\\mathbb{Z}^2$, can their translates tile $\\mathbb{Z}^2$? We prove that this problem is co-RE-complete. The two tiles may be taken to consist of three disjoint translates of the same finite set, equally spaced horizontally in one tile and vertically in the other. We reduce the completion of a periodic placement of straight trominoes to this problem. The main step is to encode the prescribed trominoes by several periodic colorings, each of which must admit a tiling by monochromatic trominoes. We combine the resulting equations in the plane while retaining two tiles.",
+   "abs": "https://arxiv.org/abs/2612.28486",
+   "pdf": "https://arxiv.org/pdf/2612.28486"
+  },
+  {
+   "id": "2612.28834",
+   "type": "new",
+   "title": "A Proof of the Cayley Lattice Polytope Conjecture",
+   "authors": [
+    "Johannes Hofscheier",
+    "Vadym Kurylenko"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "15 pages. Comments are welcome!",
+   "abstract": "We prove the Cayley Lattice Polytope Conjecture first predicted by Batyrev and Nill in 2006. That is, we show that a lattice polytope $P$ with $\\dim(P) > 2 \\operatorname{deg}(P)$ is a Cayley polytope. Our approach relies on establishing a bijective correspondence between lattice polytopes and certain locally compact abelian groups which allows us to make use of methods from harmonic analysis.",
+   "abs": "https://arxiv.org/abs/2612.28834",
+   "pdf": "https://arxiv.org/pdf/2612.28834"
+  },
+  {
+   "id": "2612.28414",
+   "type": "cross",
+   "title": "An asymptotic formula for subset sums avoiding a prescribed value, with an extremal theorem on finite abelian groups",
+   "authors": [
+    "Zhong Zhuang",
+    "Shisheng Li",
+    "Haijiao Cai",
+    "Xicheng Yang"
+   ],
+   "categories": [
+    "math.NT",
+    "math.CO"
+   ],
+   "primary": "math.NT",
+   "comments": "105 pages, 3 figures. Ancillary files: Python scripts (standard library, exact rational arithmetic) for the finite checks, with the certificate data of Appendix B and recorded outputs. Lean 4 formalization: this https URL",
+   "abstract": "For real $c>0$ and a positive integer $n$, let $F_c(n)$ be the largest size of a set $A \\subseteq \\{1,\\dots,\\lfloor cn\\rfloor\\}$ no subset of which sums to $n$. Answering a question of Erdős and Graham (Erdős Problem #361), we prove that $F_c(n) = n\\Gamma_n(c) + o(n)$, where for $0<c<1$ the coefficient $\\Gamma_n(c)$ is given explicitly in terms of $c$, the least positive integer not dividing $n$ and the least prime not dividing $n$, while $\\Gamma_n(c) = c-1/2$ for $c \\ge 1$. We also show that $F_c(n) \\ge n\\Gamma_n(c) - 2$ for all $c$ and $n$. For fixed $c$ the coefficient $\\Gamma_n(c)$ is periodic in $n$ with an explicit minimal period, giving the limiting distribution of $F_c(n)/n$. A single round of the arithmetic removal lemma, applied to boundedly many equations, reduces the upper bound to an extremal problem for admissible families, that is, closed additive monoids in $[0,\\infty)\\times G$ avoiding a point $(1,\\nu)$. We solve this problem exactly for every finite abelian group $G$ and every cutoff $0<d\\le1/2$: the extremal value, a supremum over admissible families, equals the largest of the values given by three explicit constructions. The proof tracks a monoid together with its safe points, those whose reflection about the target lies outside the monoid, and inducts on $|G|$ along kernels of prime order. Kneser's theorem in cylinder quotients and a window inequality for the one-dimensional problem supply the basic estimates, and finite checks in exact rational arithmetic settle finitely many explicit comparisons. The main theorem, its corollaries and the extremal theorem for finite abelian groups have been formally verified in Lean 4, following the structure of the proof given here and using only Lean's standard axioms.",
+   "abs": "https://arxiv.org/abs/2612.28414",
+   "pdf": "https://arxiv.org/pdf/2612.28414"
+  },
+  {
+   "id": "2612.29322",
+   "type": "new",
+   "title": "Universality of bounded degree transversal spanning trees and optimal spanners in Dirac-type temporal graphs",
+   "authors": [
+    "Candida Bowtell",
+    "Natasha Morrison",
+    "Shannon Ogden"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "In 1995, Komlós, Sárközy and Szemerédi proved that, for sufficiently large $n$, any host graph $G$ on $n$ vertices with minimum degree at least $(1/2+o(1))n$ admits a copy of every bounded degree tree $T$ on $n$ vertices. We extend this result to collections of graphs, showing that, for any collection of graphs $G_1, \\ldots, G_m$ on a common vertex set of size $n$ sufficiently large, each with minimum degree at least $(1/2+o(1))n$, given any bounded degree tree $T$ with a labelling of the edges $\\chi:E(T) \\rightarrow [m]$, there exists an embedding $T'$ of $T$ in $\\bigcup_{i \\in [m]} G_i$ such that $e \\in G_{\\chi(e)}$ for each $e \\in T'$. This can be understood as a temporal analogue to Komlós, Sárközy and Szemerédi's original theorem, which not only generalises their result, but also yields a new proof that relies on a novel strategy for decomposing trees, and also resolves a problem of Bowtell, Morris, Pehova, and Staden. Our methods also prove a directed analogue and, moreover, we prove that a large class of dense temporal graphs admit optimal spanners.",
+   "abs": "https://arxiv.org/abs/2612.29322",
+   "pdf": "https://arxiv.org/pdf/2612.29322"
+  },
+  {
+   "id": "2612.29378",
+   "type": "new",
+   "title": "Proof of the Weighted Permanent Conjecture",
+   "authors": [
+    "Hehui Wu",
+    "Ningyuan Yang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "13 pages",
+   "abstract": "We prove that an $r\\times n$ matrix over a field of characteristic zero contains an $r\\times r$ submatrix with nonzero permanent if, for every $1\\leq k\\leq r$, any $k$ rows together have nonzero entries in at least $2k-1$ columns. Furthermore, it is extended to a weighted version conjectured by Yu. This proves a conjecture of Saxton and implies the permanent conjecture of Kahn and Tarsi in characteristic zero. The proof is obtained by ChatGPT 6.2 Astra.",
+   "abs": "https://arxiv.org/abs/2612.29378",
+   "pdf": "https://arxiv.org/pdf/2612.29378"
+  },
+  {
+   "id": "2612.27602",
+   "type": "cross",
+   "title": "Locality for modified two-neighbour bootstrap percolation",
+   "authors": [
+    "Ivailo Hartarsky",
+    "Christian Maura",
+    "Augusto Teixeira"
+   ],
+   "categories": [
+    "math.PR",
+    "math.CO"
+   ],
+   "primary": "math.PR",
+   "comments": "65 pages, 12 figures, 1 table",
+   "abstract": "Consider the modified two-neighbour bootstrap percolation model defined as follows. Sites of $\\mathbb Z^2$ are initially infected independently with probability $p$. At each time step, each 4-cycle of $\\mathbb Z^2$ with two opposite infected corners becomes fully infected. We prove that the infection time of the origin $\\tau$ satisfies \\[\\frac{\\lambda_1}{p}-\\frac{\\lambda_2\\log(1/p)}{\\sqrt p}-\\frac{C}{\\sqrt p}\\le \\log \\tau \\le \\frac{\\lambda_1}{p}-\\frac{\\lambda_2\\log(1/p)}{\\sqrt p}-\\frac{\\lambda_3}{\\sqrt p}+p^{-9/20} \\] with high probability as $p\\to 0$, for \\begin{align*} \\lambda_1&{}=\\frac{\\pi^2}{6},& \\lambda_2&{}=\\frac{\\sqrt{2+\\sqrt 2}}{2},&\\lambda_3&{}=\\sqrt{2+\\sqrt2}\\left(2\\log2+1-\\log\\sqrt{2+\\sqrt2}\\right) \\end{align*} and some $C>0$. The constant $\\lambda_3$ in the upper bound is expected to be sharp for the local version of the model only. This answers several questions in the literature and confirms recent numerical predictions, while improving on Holroyd's result from 2003 determining the first oder term $\\pi^2/(6p)$. Our proof extends the scope of the locality approach recently proposed by two of the authors for two related but better behaved models. Importantly, the modified model only satisfies a weak form of locality and proving this weak locality requires the development of new and more robust a priori bounds, containing a new proof of Holroyd's result.",
+   "abs": "https://arxiv.org/abs/2612.27602",
+   "pdf": "https://arxiv.org/pdf/2612.27602"
+  },
+  {
+   "id": "2612.28645",
+   "type": "new",
+   "title": "Almost all Kronecker coefficients have a combinatorial interpretation",
+   "authors": [
+    "Igor Pak",
+    "Zachary Slonim"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "27 pages. Includes an AI disclosure",
+   "abstract": "We give a combinatorial interpretation of almost all Kronecker coefficients. A single $\\#\\mathrm{P}$ function agrees with the coefficient on a fraction $1-O(1/n)$ of all triples of partitions of $n$, and with probability tending to one under Plancherel measure. We also prove that every row sum of the character table of $S_n$ has a combinatorial interpretation. Our results prove a positivity conjecture of Pak--Panova and disprove a conjecture of Pak. The proofs are based on the effective subtraction of Pak--Robichaux (2025).",
+   "abs": "https://arxiv.org/abs/2612.28645",
+   "pdf": "https://arxiv.org/pdf/2612.28645"
+  },
+  {
+   "id": "2612.28292",
+   "type": "cross",
+   "title": "Weighted Triangle-Free 2-Matchings",
+   "authors": [
+    "Tobias Mömke"
+   ],
+   "categories": [
+    "cs.DS",
+    "math.CO"
+   ],
+   "primary": "cs.DS",
+   "comments": "81 pages, 10 figures. Lean formalization (v1.0.1) available at this https URL",
+   "abstract": "A simple $2$-matching is a collection of vertex-disjoint paths and cycles. In 1984, Hartvigsen gave a polynomial-time algorithm for finding a triangle-free $2$-matching of maximum cardinality and conjectured that the weighted problem can also be solved in polynomial time. We prove this conjecture for arbitrary simple graphs with rational edge weights. We also obtain a polynomial-time algorithm for finding a maximum-weight triangle-free $2$-factor or deciding that none exists. Our main result is a polynomial-size extended formulation for the cone of feasible directions at any given triangle-free $2$-matching. Optimizing over a section of this cone allows us to maximize the gain per edge changed. The main difficulty is that an edge may belong to arbitrarily many triangles. We show that if we forbid an inclusion-minimal family of triangles that preserves the optimum, the edges shared by these triangles form a forest. We use this structure to prove that the formulation gives exactly the desired cone. We have verified in Lean the cone equality over the rationals and the correctness of both optimization algorithms given an exact rational LP solver. The verification includes polynomial bounds on the number of LP calls and the total encoding length of the queries and replies.",
+   "abs": "https://arxiv.org/abs/2612.28292",
+   "pdf": "https://arxiv.org/pdf/2612.28292"
+  }
+ ],
+ "surveys": [
+  {
+   "id": "2612.29269",
+   "type": "new",
+   "title": "A simple and full proof of termination of Buchholz hydras",
+   "authors": [
+    "Gabriel Nivasch",
+    "Lior Shiboli"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.LO",
+    "math.LO"
+   ],
+   "primary": "math.CO",
+   "comments": "9 pages, 4 figures",
+   "abstract": "Buchholz introduced in 1987 a generalization of the Kirby-Paris hydra mathematical game. He proved that in his hydra game, the battle will always terminate if Hercules always chops off the rightmost head. In 1988, Okada gave a short alternative proof of termination, which relies on the well-ordering of Takeuti's ordinal diagrams. Okada's argument applies to any sequence of head choices by Hercules, but it assumes a more restrictive replication rule than the one given by Buchholz. In this paper we present a simple, self-contained, ordinal-free proof of termination of the Buchholz hydra battle, for Buchholz's original rule and with no rightmost-head restriction. We also show that termination under Okada's rule implies termination under the Buchholz rule, so Okada's ordinal-diagram-based proof can be easily completed.",
+   "abs": "https://arxiv.org/abs/2612.29269",
+   "pdf": "https://arxiv.org/pdf/2612.29269"
+  }
+ ],
+ "listed_new": 79,
+ "listed_cross": 36
+}
