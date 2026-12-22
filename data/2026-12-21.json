@@ -1,0 +1,557 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T07:03:28Z",
+ "status": "final",
+ "source": "https://arxiv.org/list/math.CO/new",
+ "screened": 88,
+ "screened_new": 65,
+ "screened_cross": 23,
+ "scored": 88,
+ "shown": 30,
+ "order": "random",
+ "papers": [
+  {
+   "id": "2612.30790",
+   "type": "new",
+   "title": "Growth rates for infinite sumsets in sets with positive density",
+   "authors": [
+    "Joel Moreira",
+    "Leo Versteegen"
+   ],
+   "categories": [
+    "math.CO",
+    "math.DS"
+   ],
+   "primary": "math.CO",
+   "comments": "18 pages",
+   "abstract": "A theorem of Richter, Robertson and the first author states that every set $A\\subset{\\mathbb N}$ of positive upper density contains a sumset $B+C$ where $B,C\\subset{\\mathbb N}$ are infinite. We address the natural question of whether this result can be strengthened by imposing growth rate conditions on the summands $B$ and $C$ and consider several variants of this question. Among other things we show that for any $H:{\\mathbb N}\\to{\\mathbb N}$ with $H(N)\\to\\infty$ there exists a syndetic set $A\\subset{\\mathbb N}$ such that whenever $A\\supset B+C$ and $|B|\\geq2$, then $|C\\cap[N]|\\leq H(N)$ infinitely often. In the opposite direction, we show that for any $H:{\\mathbb N}\\to{\\mathbb N}$ with $H(N)/N\\to0$ and any set $A\\subset{\\mathbb N}$ with $\\bar d(A)>0$ there exists a sumset $B_1+B_2$ contained in $A$ with both summands satisfying $|B_i\\cap[N]|\\geq H(N)$ infinitely often.",
+   "abs": "https://arxiv.org/abs/2612.30790",
+   "pdf": "https://arxiv.org/pdf/2612.30790"
+  },
+  {
+   "id": "2612.30855",
+   "type": "cross",
+   "title": "A duality theorem for infinite tree-width",
+   "authors": [
+    "Nathan Bowler",
+    "Nicola Lorenz",
+    "Max Pitz",
+    "Jacob Stegemann"
+   ],
+   "categories": [
+    "math.LO",
+    "math.CO"
+   ],
+   "primary": "math.LO",
+   "comments": "",
+   "abstract": "We investigate how the known characterisation of graphs of tree-width $\\leq \\aleph_0$ extends to larger infinite cardinals $\\tau$ that are regular. For these cases, we introduce explicit $\\tau$-obstructions and show, assuming GCH, that a graph has tree-width $\\leq \\tau$ exactly when it is $\\tau$-unobstructed, that is, when it contains none of these obstructions as minors. One implication, that every $\\tau$-unobstructed graph has tree-width $\\leq \\tau$, holds in ZFC, and the converse holds if and only if $\\tau^{\\aleph_0} = \\tau$.",
+   "abs": "https://arxiv.org/abs/2612.30855",
+   "pdf": "https://arxiv.org/pdf/2612.30855"
+  },
+  {
+   "id": "2612.30945",
+   "type": "new",
+   "title": "Looms of uniformity four",
+   "authors": [
+    "He Guo"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.DM"
+   ],
+   "primary": "math.CO",
+   "comments": "56 pages",
+   "abstract": "Aharoni et al. initiated the study of looms. A loom is a pair of hypergraphs $(\\mathcal{A},\\mathcal{B})$ such that each is the family of all minimum covers of the other and the two are orthogonal, i.e., $|A\\cap B|=1$ for every $A\\in\\mathcal{A}$ and every $B\\in\\mathcal{B}$. Aharoni conjectured that if both hypergraphs in a loom have uniformity $r$, then each has fractional matching number $r$. The author, together with Aharoni, Berger, Briggs, and Zerbib, proved the conjecture when $r=3$ by showing that the matching number of each hypergraph is $3$. In this note, we prove a stronger form of the conjecture for $r=4$. We show that every $(4,4)$-loom has exactly $16$ vertices and that both components admit perfect half-integral fractional matchings. Furthermore, we determine all possible pairs of matching numbers of the two components. Up to interchanging the components, these are $(4,4)$ and $(2,4)$. In the latter case, the component with matching number $2$ contains eight edges covering each vertex exactly twice, and the maximum size of the union of four edges of that component is $14$. One motivation for studying looms is that they arise naturally in the context of a conjecture of Gyárfás and Lehel on the covering number of cross-intersecting hypergraphs. If the loom conjecture is true for some uniformity $r$, then the Gyárfás--Lehel conjecture is true for the same uniformity.",
+   "abs": "https://arxiv.org/abs/2612.30945",
+   "pdf": "https://arxiv.org/pdf/2612.30945"
+  },
+  {
+   "id": "2612.30281",
+   "type": "new",
+   "title": "$P$-stability outside fully graphic regions",
+   "authors": [
+    "Péter L. Erdős",
+    "István Miklós"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "26 pages, 3 figures",
+   "abstract": "We disprove a conjecture of Erdős, Miklós and Soukup on the existence of a common polynomial bound for all $P$-stable simple degree-sequence regions. The counterexamples exclude both zero and full degrees. For every real $\\alpha>2$, we show that there is a sparse $P$-stable simple region whose downward perturbation ratios are bounded by $n^\\alpha$, with the maximum ratio asymptotic to $n^\\alpha$ along an infinite sequence of lengths. A key tool is a bound of the form $\\exp(c\\sqrt{n+e})$ on the upward perturbation ratio of every graphic degree sequence with $n$ entries and $e$ edges. We also investigate the relation between perturbation ratios and the distance from non-graphic degree sequences, showing that even a growing distance need not prevent superpolynomial ratios.",
+   "abs": "https://arxiv.org/abs/2612.30281",
+   "pdf": "https://arxiv.org/pdf/2612.30281"
+  },
+  {
+   "id": "2612.30204",
+   "type": "new",
+   "title": "Completing the solution of the uniform Oberwolfach problem for the complete equipartite symmetric digraph",
+   "authors": [
+    "Alice Lacaze-Masmonteil",
+    "Tommaso Traetta"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "26 pages. Alice Lacaze-Masmonteil is supported by the CNRS/PIMS Postdoctoral Fellowship PIMS-20261216-PDF",
+   "abstract": "We resolve the last outstanding case of the directed Oberwolfach problem for the complete symmetric equipartite digraph $K^*_{n[m]}$ with $n$ parts of size $m$ and cycles of uniform length. We achieve this result by showing that, for every odd $t\\geqslant 5$ and every $n\\geqslant 5$ such that $t\\geqslant 15$ when $n=8$, the digraph $K^*_{2n[t]}$ admits a decomposition into spanning subdigraphs whose components are directed $t$-cycles. This result is obtained by means of a variant of the cross product of graphs, which allows us to blow up 2-factorisations of the complete symmetric digraph $K^*_{2n}$ into the desired decomposition of $K^*_{2n[t]}$. The decompositions that cannot be obtained by this method are constructed using directed cycle frames, which are generalisations of resolvable holey Mendelsohn designs.",
+   "abs": "https://arxiv.org/abs/2612.30204",
+   "pdf": "https://arxiv.org/pdf/2612.30204"
+  },
+  {
+   "id": "2612.30228",
+   "type": "new",
+   "title": "A counterexample to the Fomin--Kirillov nonnegativity conjecture",
+   "authors": [
+    "Seung Jin Lee"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "16 pages",
+   "abstract": "We give a computer-assisted counterexample to the nonnegativity conjecture of Fomin and Kirillov. In the ordinary Fomin--Kirillov algebra $\\E_8$, the element $s_{(4,4)}(\\theta_1,\\theta_2,\\theta_3)$ has no expression as a nonnegative real linear combination of words in the positive generators. We prove this by constructing a linear functional that is nonnegative on every such word and takes the value $-1$ on this Schur element. The functional is specified by 137 terminal commutation classes and a terminating recursion. Exact integer computation reconstructs its 17,149 nonzero commutation classes and verifies all defining relations through their 716,860 representatives. We prove why these finite checks annihilate the entire defining ideal and include the complete input and a reconstruction program. We also identify a nonzero homogeneous component in the kernel of the Bruhat representation and determine, for the fixed shape $(4,4)$, precisely which initial sets of Dunkl elements give nonnegative evaluations. evaluations.",
+   "abs": "https://arxiv.org/abs/2612.30228",
+   "pdf": "https://arxiv.org/pdf/2612.30228"
+  },
+  {
+   "id": "2612.30981",
+   "type": "new",
+   "title": "Weighted Ehrhart theory for symmetric decompositions of $h^\\ast$-polynomials: An algebraic approach",
+   "authors": [
+    "Martina Juhnke",
+    "Steffen Schlie"
+   ],
+   "categories": [
+    "math.CO",
+    "math.AC"
+   ],
+   "primary": "math.CO",
+   "comments": "76 pages, 7 figures",
+   "abstract": "In classical Ehrhart theory, the connection to commutative algebra arises from interpreting the Ehrhart series of a rational polytope $P$ as the Hilbert series of its Ehrhart ring. In this paper, we establish an analogous connection between weighted Ehrhart theory and commutative algebra by realizing weighted Ehrhart series as Hilbert series of so-called relative toric face modules. This algebraic perspective allows us to investigate the coefficientwise non-negativity and monotonicity of weighted $h^\\ast$-polynomials and to derive relative versions of a famous theorem by Betke and McMullen. In doing so, we extend the non-negativity and monotonicity results of Bajo et al. and further characterize the conditions under which the weighted $h^\\ast$-vector is an $M$-sequence. Moreover, we turn to symmetric decompositions of weighted $h^\\ast$-polynomials, which naturally lead us to investigate their two components, namely the weighted boundary $h^\\ast$-polynomial and the weighted interior polynomial. Here, our algebraic approach proves particularly fruitful, as it overcomes limitations of classical geometric and combinatorial methods, allowing us, among other results, to establish the coefficientwise non-negativity of both components for a distinguished class of weight functions. We also show that the weighted $h^\\ast$-polynomial and its two symmetric components can be recognized as classical $h^\\ast$-polynomials of half-open chimney polytopes and associated polyhedral complexes.",
+   "abs": "https://arxiv.org/abs/2612.30981",
+   "pdf": "https://arxiv.org/pdf/2612.30981"
+  },
+  {
+   "id": "2612.31060",
+   "type": "new",
+   "title": "Superpolynomially many nonisotopic semifields of odd characteristic",
+   "authors": [
+    "Lukas Kölsch",
+    "Paolo Santonastaso",
+    "Yue Zhou"
+   ],
+   "categories": [
+    "math.CO",
+    "math.RA"
+   ],
+   "primary": "math.CO",
+   "comments": "16 pages",
+   "abstract": "For a prime power $N$, let $s(N)$ be the number of isotopy classes of finite semifields of order $N$ or, equivalently, the number of isomorphism classes of semifield planes of order $N$. Kantor conjectured that $s(N)$ is not bounded above by any polynomial in $N$. For even $N$ this follows from a construction of Kantor and Williams. We prove the conjecture in every odd characteristic. For every odd prime power $q$ and every integer $r\\geq5$, we show that $s(N)>N^{r-4}$ for $N=q^{2^{r+1}}$. Using a tower of quadratic extensions, we construct $N^r$ distinct spread sets associated with semifields of order $N$ that are two-dimensional over their right nucleus. We show that fewer than $N^4$ of these spread sets belong to any given isotopy class.",
+   "abs": "https://arxiv.org/abs/2612.31060",
+   "pdf": "https://arxiv.org/pdf/2612.31060"
+  },
+  {
+   "id": "2612.30376",
+   "type": "new",
+   "title": "Anti-Ramsey problems for matchings, partitions and linear equations",
+   "authors": [
+    "Ivan Janjić",
+    "Nina Kamčev",
+    "Tadej Petar Tukara"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Consider an edge-coloured complete $k$-uniform hypergraph on $n$ vertices. How many colours are needed to force a rainbow perfect matching? This anti-Ramsey problem is closely related to the Erdős matching conjecture. We show that, for sufficiently large $n$, the problem reduces to an extremal question on just $k+1$ points. More specifically, it reduces to determining $\\operatorname{ar}^*(k+1)$, where $\\operatorname{ar}^*(k+1)$ is the minimal number of colours on the non-empty proper subsets of $[k+1]$ which force a rainbow partition. Using the reduction to $\\operatorname{ar}^*(k+1)$, we obtain new lower bounds that improve on the construction of Guo, Lu and Peng for $k>5$. We show that these bounds are asymptotically optimal in terms of $k$. We conjecture that determining $\\operatorname{ar}^*$ is equivalent to a corresponding additive anti-Ramsey problem which can be solved exactly.",
+   "abs": "https://arxiv.org/abs/2612.30376",
+   "pdf": "https://arxiv.org/pdf/2612.30376"
+  },
+  {
+   "id": "2612.29841",
+   "type": "new",
+   "title": "On the Steiner ratio conjecture of Gilbert and Pollak",
+   "authors": [
+    "Ji Zeng"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.CG",
+    "math.MG"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $P$ be a finite set of points in the Euclidean plane, and let $L_s(P)$ and $L_m(P)$ denote the lengths of a Steiner minimum tree and a minimum spanning tree on $P$, respectively. In 1968, Gilbert and Pollak conjectured that $L_s(P)\\geq (\\sqrt{3}/2)L_m(P)$. In this paper, we report a proof of this conjecture discovered by ChatGPT.",
+   "abs": "https://arxiv.org/abs/2612.29841",
+   "pdf": "https://arxiv.org/pdf/2612.29841"
+  },
+  {
+   "id": "2612.30888",
+   "type": "new",
+   "title": "Deleting trees in $k$-edge-connected graphs",
+   "authors": [
+    "Peichao Wei"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "7 pages",
+   "abstract": "Let $k\\ge2$ and let $T$ be a tree of order $m$. We prove that every $k$-edge-connected graph $G$ with $\\delta(G)\\ge k+m$ contains a subtree $T'\\cong T$ such that $G-V(T')$ is $k$-edge-connected. This proves the case $k\\ge2$ of a conjecture stated by Hasunuma~\\cite{H}. For every $v\\in V(G)$, we may choose $T'$ in $G-v$. Moreover, if $\\lambda(G)=k$ and $S$ is a fragment of $G$ with $d_G(u)\\ge k+m$ for every $u\\in S$, then $G[S]$ contains a subtree $T'\\cong T$ such that $\\lambda(G-V(T'))\\ge k$ and $e_G(V(T'),V(G)\\setminus S)=0$. Both degree bounds are sharp.",
+   "abs": "https://arxiv.org/abs/2612.30888",
+   "pdf": "https://arxiv.org/pdf/2612.30888"
+  },
+  {
+   "id": "2612.29659",
+   "type": "new",
+   "title": "The Erdős--Frankl conjecture on multiple intersections in the Boolean cube",
+   "authors": [
+    "Yulai Ma"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "A family of sets is \\(r\\)-wise \\(t\\)-intersecting if any \\(r\\) of its members have at least \\(t\\) elements in common. Let \\(M\\) be a \\((t+ri)\\)-subset of an \\(n\\)-element set \\(X\\), where \\(i\\ge0\\) is an integer. The family of all subsets of \\(X\\) missing at most \\(i\\) elements of \\(M\\) is \\(r\\)-wise \\(t\\)-intersecting. Erdős and Frankl conjectured that for some \\(i\\) this construction gives a family of maximum size. In this paper, we prove the conjecture for all \\(r\\ge3\\) and characterize all extremal families. Moreover, for fixed \\(r\\) and \\(t\\), every nearly extremal family is contained in a unique extremal family. In the proof we take complements and project away \\(r\\) coordinates at a time. A weighted exchange argument allows us to treat the Boolean cube and uniform families simultaneously. For families of \\(k\\)-sets, we prove the uniform analogue when \\(t\\le k\\le (r-1)n/r\\) and \\(2k\\le n+t+r-3\\). For fixed \\(r\\) and \\(t\\), we extend this result to \\(k\\le(1/2+\\eta)n\\) for some \\(\\eta=\\eta(r,t)>0\\). We also show that if \\(r\\ge180t\\), then the only extremal families are the full \\(t\\)-stars for all \\(t\\le k\\le (r-1)n/r\\).",
+   "abs": "https://arxiv.org/abs/2612.29659",
+   "pdf": "https://arxiv.org/pdf/2612.29659"
+  },
+  {
+   "id": "2612.31164",
+   "type": "cross",
+   "title": "A sharp dimension bound for the space of Lipschitz harmonic functions on a vertex-transitive graph",
+   "authors": [
+    "Sean Eberhard",
+    "Freddie Manners"
+   ],
+   "categories": [
+    "math.GR",
+    "math.CO",
+    "math.PR"
+   ],
+   "primary": "math.GR",
+   "comments": "11 pages",
+   "abstract": "Kleiner gave a new proof of Gromov's theorem on groups of polynomial growth by demonstrating directly that the space of Lipschitz harmonic functions on an infinite finitely generated group of polynomial growth contains nonconstant functions and is finite-dimensional. In this paper, adapting some ideas of Ozawa, we present a new and shorter proof of Kleiner's finite-dimensionality theorem. For a vertex-transitive graph $\\Gamma$ of weakly polynomial growth of degree $d$, our proof gives the optimal bound $\\dim \\mathcal{H}_{\\operatorname{Lip}}(\\Gamma) \\le d+1$, while Kleiner's original argument gives only an exponential bound.",
+   "abs": "https://arxiv.org/abs/2612.31164",
+   "pdf": "https://arxiv.org/pdf/2612.31164"
+  },
+  {
+   "id": "2612.30023",
+   "type": "new",
+   "title": "A Fixed Point Proof of the Directed Grid Theorem",
+   "authors": [
+    "Yongqi Luo",
+    "Mi Pan",
+    "Yueqiang Zhao"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We show that directed treewidth at least $Ck^{92}\\log^{15}(2k)$ forces a cylindrical grid of order $k$ as a butterfly minor, for an absolute constant $C$. A fixed point matches the endpoint laws of successive flows. A uniform routing estimate serves both to find and to close a path of well-linked sets. To extract the grid, we track the positions of just two labelled paths. As a consequence, if $\\nu(D)$ is the maximum number of disjoint directed cycles and $\\tau(D)$ is the minimum size of a feedback vertex set, then $\\tau(D)=O((\\nu(D)+1)^{93}\\log^{15}(2\\nu(D)+2))$.",
+   "abs": "https://arxiv.org/abs/2612.30023",
+   "pdf": "https://arxiv.org/pdf/2612.30023"
+  },
+  {
+   "id": "2612.30939",
+   "type": "new",
+   "title": "Resolvability of random Steiner triple systems",
+   "authors": [
+    "Qian Bao",
+    "Yaojun Chen",
+    "Liangdong Fan"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "A Steiner triple system is resolvable if its edges can be partitioned into perfect matchings. Fix $\\kappa>0$ and let $H$ be a Steiner triple system of order $n$. We prove that, for sufficiently large $n\\equiv3\\pmod6$, $H$ is resolvable provided that the following holds: after the deletion of any set of at most $\\kappa n$ points and of the edges of any subgraph of maximum degree at most $\\kappa n$, every triple of surviving points has an absorber using eighteen additional points in the remaining subgraph. Together with a result of Ferber and Kwan, this confirms their conjecture (Forum Math. Sigma, 2020) that a uniformly random labelled Steiner triple system of order $n\\equiv3\\pmod6$ is resolvable with high probability.",
+   "abs": "https://arxiv.org/abs/2612.30939",
+   "pdf": "https://arxiv.org/pdf/2612.30939"
+  },
+  {
+   "id": "2612.30206",
+   "type": "new",
+   "title": "Topological Tverberg theorems with tolerance",
+   "authors": [
+    "Minki Kim",
+    "Aleksey Lopez",
+    "Jaehyeon Seo",
+    "Pablo Soberón"
+   ],
+   "categories": [
+    "math.CO",
+    "math.AT"
+   ],
+   "primary": "math.CO",
+   "comments": "35 pages, 8 figures",
+   "abstract": "We study the topological version of Tverberg's theorem with tolerance. Namely, for integers $r\\geq2$, $d\\geq1$, and $t\\geq0$, we give upper bounds on the minimum positive integer $N=N_{\\mathrm{top}}(r,d,t)$ such that the following holds: for every continuous map from a simplex with $N$ vertices to $\\mathbb{R}^d$, the vertices of the simplex can be partitioned into $r$ parts so that, even after the removal of any $t$ vertices, the images of the faces spanned by the remaining vertices of each part have a point in common. We extend known results for affine maps by showing that $N\\leq (t+1)(r-1)(d+1)+1$ when $t$ is small and $r$ is a prime power, and that $N = rt+\\Theta_{r,d}(t^{1/2 - 1/(2d)})$ when $r$ and $d$ are fixed and $t \\to \\infty$. We also prove colorful versions of both cases.",
+   "abs": "https://arxiv.org/abs/2612.30206",
+   "pdf": "https://arxiv.org/pdf/2612.30206"
+  },
+  {
+   "id": "2612.30944",
+   "type": "new",
+   "title": "Oddomorphing a Vortex: A Proof of the Weak Roberson Conjecture",
+   "authors": [
+    "Arnar Kristjánsson",
+    "Benjamin Moore",
+    "Daniel Neuen",
+    "David E. Roberson",
+    "Tim Seppelt",
+    "Ben Young"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.DM",
+    "math.GR"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Two graphs $G$ and $H$ are homomorphism indistinguishable over a graph class $\\mathcal{F}$ if $G$ and $H$ admit the same number of homomorphisms from every graph $F \\in \\mathcal{F}$. A classical result by Lovász (1967) shows that two graphs $G$ and $H$ are isomorphic if and only if they are homomorphism indistinguishable over all graphs. More recently, characterisations of quantum isomorphism and logical equivalences as homomorphism indistinguishability relations over natural graph classes have motivated building a theory of homomorphism indistinguishability. A cornerstone of this theory is a conjecture of Roberson asserting that homomorphism indistinguishability over every proper minor-closed graph class is a relation strictly coarser than graph isomorphism. We prove this conjecture using Roberson's oddomorphisms and the graph minor structure theory of Robertson--Seymour.",
+   "abs": "https://arxiv.org/abs/2612.30944",
+   "pdf": "https://arxiv.org/pdf/2612.30944"
+  },
+  {
+   "id": "2612.30243",
+   "type": "new",
+   "title": "The Asymptotic Domination Number of the Square Queens Graph",
+   "authors": [
+    "Babichev Dmitry",
+    "Babicheva Tatiana"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $\\gamma(n)$ be the minimum number of queens needed to dominate an $n\\times n$ chessboard, with mutual attacks allowed. We prove that $\\gamma(n)/n$ converges to an algebraic number $C\\approx 0.500458$ specified by an isolated solution of six equations. For all sufficiently large $n$, the two bounds are $\\lfloor Cn\\rfloor\\le\\gamma(n)\\le\\lceil Cn\\rceil$. For the upper bound we construct a measure with prescribed line projections and realise the required lines by a finite placement. For the lower bound we show that every sufficiently small dominating placement occupies all rows of one parity and all columns of one parity. We locate the first missing diagonal labels in eight directions and assign weights to occupied lines. At equality the limiting positions of all eight endpoints are determined. To obtain the two integer bounds we count the contributions of these endpoints and construct matchings that leave no prescribed line uncovered.",
+   "abs": "https://arxiv.org/abs/2612.30243",
+   "pdf": "https://arxiv.org/pdf/2612.30243"
+  },
+  {
+   "id": "2612.30807",
+   "type": "new",
+   "title": "A short proof of the cycle--clique Ramsey conjecture",
+   "authors": [
+    "Yaojun Chen",
+    "Yanbo Zhang",
+    "Yunqing Zhang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "In a 41-page manuscript, OpenAI recently proved the conjecture of Erdős, Faudree, Rousseau, and Schelp that $R(C_m,K_n)=(m-1)(n-1)+1$ for $m\\ge n\\ge 3$, except when $m=n=3$. We give a shorter proof that avoids OpenAI's computer check of $3{,}099$ cases.",
+   "abs": "https://arxiv.org/abs/2612.30807",
+   "pdf": "https://arxiv.org/pdf/2612.30807"
+  },
+  {
+   "id": "2612.30886",
+   "type": "new",
+   "title": "Cycles of length $n-1$ in Hamiltonian graphs with small independence number",
+   "authors": [
+    "Zhen Liu",
+    "Caihong Yang",
+    "Qinghou Zeng"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Keevash and Sudakov asked whether every Hamiltonian graph on $n$ vertices with independence number at most $n/C$ contains a cycle of length $n-1$, for some absolute constant $C$. The question was restated by Draganić, Munhá Correia and Sudakov and by Letzter. We give an affirmative answer. In fact, if $G$ has a Hamilton path with ends $s$ and $t$, then for all but $O(\\alpha(G))$ vertices $v$ other than $s$ and $t$, the graph $G-v$ has a Hamilton path with the same ends. The order of this bound is best possible. Our proof uses a construction of Chen, Folz and Shan for highly tough graphs. We adapt it to find a cycle containing a prescribed matching, and use two spanning trees to join pieces of the original path.",
+   "abs": "https://arxiv.org/abs/2612.30886",
+   "pdf": "https://arxiv.org/pdf/2612.30886"
+  },
+  {
+   "id": "2612.29989",
+   "type": "new",
+   "title": "The Erdős-Nešetřil conjecture for graphs of large maximum degree",
+   "authors": [
+    "Jiawei Cheng",
+    "Runze Wang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $G$ be a graph, let $\\Delta$ denote the maximum degree of $G$, and let $\\chi'_s(G)$ denote the strong chromatic index of $G$. Erdős and Nešetřil conjectured that $\\chi'_s(G)\\le\\frac54\\Delta^2$ if $\\Delta$ is even, and $\\chi'_s(G)\\le\\frac54\\Delta^2-\\frac12\\Delta+\\frac14$ if $\\Delta$ is odd. We prove this conjecture for $\\Delta\\ge 1275$.",
+   "abs": "https://arxiv.org/abs/2612.29989",
+   "pdf": "https://arxiv.org/pdf/2612.29989"
+  },
+  {
+   "id": "2612.30251",
+   "type": "new",
+   "title": "The homogeneous dual Ramsey theorem via Hales-Jewett with prescribed variable density",
+   "authors": [
+    "Jan Hubička",
+    "Matěj Konečný",
+    "Miodrag Sokić",
+    "Stevo Todorčević"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.DM",
+    "math.LO"
+   ],
+   "primary": "math.CO",
+   "comments": "12 pages. Lean formalization included as ancillary material and available at this https URL",
+   "abstract": "We prove the homogeneous dual Ramsey theorem: for every pair of positive integers $k,m$ with $k\\mid m$ and every finite number of colors, there is a finite set such that every coloring of its equipartitions into $k$ classes admits an equipartition into $m$ classes all of whose equipartition coarsenings into $k$ classes have the same color. This answers questions of Kechris, Sokić and Todorčević and of Ferenczi, López-Abad, Mbombo and Todorčević. Our proof is based on a generalization of the Hales-Jewett theorem to finite group actions, with prescribed rational variable density and equal frequencies of the formal variable symbols. We also show that the size of the ground set cannot always be chosen to be a power of two, even when both $k$ and $m$ are powers of two. The main results and their proofs are formalized in Lean.",
+   "abs": "https://arxiv.org/abs/2612.30251",
+   "pdf": "https://arxiv.org/pdf/2612.30251"
+  },
+  {
+   "id": "2612.29846",
+   "type": "new",
+   "title": "Three-colour Ramsey numbers for even cycles versus a clique",
+   "authors": [
+    "Yuang Yang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "11 pages. A revised version with a more polished exposition will follow",
+   "abstract": "For $\\ell\\in\\{2,3,5\\}$, we prove that the three-colour Ramsey number $r(C_{2\\ell},C_{2\\ell},K_m)$ has order $(m/\\log m)^{\\ell/(\\ell-1)}$. The lower bound follows from a spectral estimate for the number of independent sets. Fix $0<\\varepsilon,\\beta<1/2$ and $c\\ge1$. There is a constant $K=K(\\varepsilon,c,\\beta)>0$ such that the following holds for all sufficiently large $n$. Let $n^\\varepsilon\\le q\\le\\sqrt n$ and let $G$ be an $n$-vertex graph with adjacency matrix $A$ satisfying $\\|A-(q/n)J\\|\\le c\\sqrt q$. Then $G$ has at most $(\\log q)^{-\\beta m}\\binom{n}{m}^{1/2}$ independent sets of size $m=\\lceil K(n/q)\\log q\\rceil$.",
+   "abs": "https://arxiv.org/abs/2612.29846",
+   "pdf": "https://arxiv.org/pdf/2612.29846"
+  },
+  {
+   "id": "2612.29559",
+   "type": "new",
+   "title": "Matching extensions and vertex cuts in strongly regular graphs",
+   "authors": [
+    "Federico Romaniello"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "26 pages",
+   "abstract": "Let $G$ be a graph of order $v$ and let $u,m$ be non-negative integers such that $v-u$ is even and $u+2m\\le v-2$. We say that $G$ is $(u,m)$-extendable if, for every set $U$ of $u$ vertices, $G-U$ contains a matching of size $m$ and every such matching extends to a perfect matching of $G-U$. We determine all pairs $(u,m)$ for which a strongly regular graph is $(u,m)$-extendable. For a fixed admissible pair and a primitive strongly regular graph containing triangles, the answer depends only on the valency and the largest matching number of a local graph. In the triangle-free case, the parameters of the graph suffice. In particular, we determine the extendability of primitive strongly regular graphs of even order and the near-extendability of those of odd order. This settles a conjecture of Cioabă and Li. We prove that every vertex cut leaving $c$ components in a primitive strongly regular graph of valency $k$ has size at least $k+c-2$ and characterise equality. Finally, we determine all minimum matching preclusion sets and all minimum strong matching preclusion sets of these graphs.",
+   "abs": "https://arxiv.org/abs/2612.29559",
+   "pdf": "https://arxiv.org/pdf/2612.29559"
+  },
+  {
+   "id": "2612.31342",
+   "type": "cross",
+   "title": "Beyond Cohn-Elkies",
+   "authors": [
+    "Nina Zubrilina"
+   ],
+   "categories": [
+    "math.NT",
+    "math.CO"
+   ],
+   "primary": "math.NT",
+   "comments": "",
+   "abstract": "We give an exponential improvement to the Cohn--Elkies upper bound on sphere packing densities in high dimensions.",
+   "abs": "https://arxiv.org/abs/2612.31342",
+   "pdf": "https://arxiv.org/pdf/2612.31342"
+  },
+  {
+   "id": "2612.30075",
+   "type": "cross",
+   "title": "Upper Quantum Turán Numbers",
+   "authors": [
+    "Abdulrahman Sahmoud"
+   ],
+   "categories": [
+    "math.OA",
+    "math.CO"
+   ],
+   "primary": "math.OA",
+   "comments": "11 pages",
+   "abstract": "Operator systems are exactly the noncommutative confusability graphs of quantum channels, and a quantum clique is a code space on which zero-error correction is impossible. A quantum $k$-clique of an operator system $V\\subseteq M_n(\\mathbb{C})$ is a rank-$k$ projection $P$ with $PVP=PM_n(\\mathbb{C})P$. Weaver defined the upper quantum Turán number $T^{\\uparrow}(n,k)$, the largest dimension of an operator system in $M_n(\\mathbb{C})$ with no quantum $(k+1)$-clique, and showed $2(k-1)n-(k-1)^2+3 \\le T^{\\uparrow}(n,k) < 16(k+1)^8 n$. Our main result computes $T^{\\uparrow}(n,k)$ exactly in every nontrivial case: $T^{\\uparrow}(n,k)=2(k-1)n-(k-1)^2+3$ for all $n\\ge 3$ and $1\\le k\\le n-2$. Together with the case $k=n-1$, this shows that Weaver's lower bound is attained for every $1\\le k\\le n-1$. Passing to the Hermitian part $W$ of $V^{\\perp}$, the absence of a quantum $(n-q)$-clique becomes the condition that every $q$-dimensional subspace of $\\mathbb{C}^n$ is annihilated by a nonzero element of $W$. We bound $\\dim W$ from below using a semialgebraic stratification of the incidence set $\\{(H,K): HK=0\\}$, Sard's theorem, and a second-order analysis along curves through a regular point.",
+   "abs": "https://arxiv.org/abs/2612.30075",
+   "pdf": "https://arxiv.org/pdf/2612.30075"
+  },
+  {
+   "id": "2612.31157",
+   "type": "new",
+   "title": "A combinatorial formula for modified $(q,t)$-Kostka polynomials",
+   "authors": [
+    "Feng Gu",
+    "Peter L. Guo",
+    "Dun Qiu",
+    "Minhao Zhang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "43 pages",
+   "abstract": "We give a combinatorial formula for the modified $(q,t)$-Kostka polynomials $\\widetilde K_{\\lambda\\mu}(q,t)$ as a sum over standard Young tableaux of shape $\\lambda$. To each such tableau $T$ we associate a set $D_\\mu(T)$ of descents in the Young diagram of $\\mu$. The exponent of $q$ is obtained from the cocharge of $T$ by subtracting a weighted sum over $D_\\mu(T)$, and the exponent of $t$ is the major index associated with $D_\\mu(T)$. As a consequence, we obtain a new proof of the Macdonald positivity conjecture, first proved by Haiman.",
+   "abs": "https://arxiv.org/abs/2612.31157",
+   "pdf": "https://arxiv.org/pdf/2612.31157"
+  },
+  {
+   "id": "2612.29842",
+   "type": "cross",
+   "title": "On the isomorphism problem for finite power semigroups",
+   "authors": [
+    "Lingxi Li",
+    "Salvatore Tringali",
+    "Chen Wang"
+   ],
+   "categories": [
+    "math.GR",
+    "math.CO",
+    "math.RA"
+   ],
+   "primary": "math.GR",
+   "comments": "11 pages, no figures. This is a preliminary version",
+   "abstract": "The (large) power semigroup of a semigroup $S$ is the semigroup of all non-empty subsets of $S$, equipped with the setwise extension of its operation. A long-standing problem, independently posed by Schein and Tamura in the 1960s, asks whether two finite semigroups $H$ and $K$ must be isomorphic whenever their power semigroups are isomorphic. We provide a counterexample.",
+   "abs": "https://arxiv.org/abs/2612.29842",
+   "pdf": "https://arxiv.org/pdf/2612.29842"
+  },
+  {
+   "id": "2612.30373",
+   "type": "new",
+   "title": "On the density of connected sets of graphs",
+   "authors": [
+    "Huiting Cai",
+    "Hangdi Chen",
+    "Yaojun Chen"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "13pages",
+   "abstract": "For a connected graph $G$ of order $n$, let $D(G)$ be the average size of a nonempty connected vertex set divided by $n$. Jamison (JCT-B, 1983) proved that $D(G)>\\frac{1}{3}$ for trees, and Haslegrave (DM, 2022) and Vince (JCT-B, 2022) independently extended this bound to all connected graphs. For connected graphs of minimum degree at least three, Vince conjectured that $D(G)> \\frac{1}{2}$ (JGT, 2020) and asked for the best upper bound on $D(G)$ (JCT-B, 2022). Chen and Ma (arXiv, 2026) proved the conjectured lower bound. We give a short double-counting proof of their result and prove that $D(G)\\le\\frac{5}{6}-\\frac{6}{5n}$, with equality if and only if $G\\cong K_4$. Since the densities of Vince's cubic necklace graphs tend to $\\frac{5}{6}$, this answers the open question of Vince (JCT-B, 2022) and both questions of Haslegrave (JGT, 2022) on the asymptotic maximum density.",
+   "abs": "https://arxiv.org/abs/2612.30373",
+   "pdf": "https://arxiv.org/pdf/2612.30373"
+  },
+  {
+   "id": "2612.30631",
+   "type": "new",
+   "title": "A quasi-polynomial chromatic bound for graphs with no long induced path",
+   "authors": [
+    "Yidong Zhou",
+    "Shenwei Huang",
+    "Yuwen Zhou"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "For each integer $t\\ge 3$, we prove that every nonempty graph $G$ with no induced path on $t$ vertices satisfies $\\chi(G)\\le w^{c_t\\log_2 w}$, where $w=\\omega(G)$ and $c_t$ depends only on $t$. This extends the quasi-polynomial bounds for $P_5$-free and $P_6$-free graphs to every fixed path.",
+   "abs": "https://arxiv.org/abs/2612.30631",
+   "pdf": "https://arxiv.org/pdf/2612.30631"
+  }
+ ],
+ "surveys": [],
+ "listed_new": 65,
+ "listed_cross": 23
+}
