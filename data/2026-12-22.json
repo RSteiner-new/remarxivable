@@ -1,0 +1,553 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T14:06:31Z",
+ "status": "final",
+ "source": "https://arxiv.org/list/math.CO/new",
+ "screened": 194,
+ "screened_new": 145,
+ "screened_cross": 49,
+ "scored": 194,
+ "shown": 30,
+ "order": "random",
+ "papers": [
+  {
+   "id": "2612.33692",
+   "type": "new",
+   "title": "Asymptotic enumeration of unlabelled planar graphs",
+   "authors": [
+    "Benedikt Stufler"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We resolve the classical and fundamental asymptotic enumeration problem of unlabelled planar graphs, which remained open for over seven decades. For explicit constants $\\kappa, \\rho>0$ we establish the formula \\[ g_n \\sim \\kappa n^{-7/2} \\rho^{-n} \\] for the number $g_n$ of unlabelled planar graphs with a given number $n$ of vertices that tends to infinity. Our approach yields similar formulas for the classes of connected and two-connected unlabelled planar graphs.",
+   "abs": "https://arxiv.org/abs/2612.33692",
+   "pdf": "https://arxiv.org/pdf/2612.33692"
+  },
+  {
+   "id": "2612.34094",
+   "type": "new",
+   "title": "Polynomial $χ$-boundedness of $P_7$-free graphs",
+   "authors": [
+    "Shenwei Huang",
+    "Yidong Zhou"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We prove that the chromatic number of a graph with no induced path on seven vertices is bounded by a fixed power of its clique number.",
+   "abs": "https://arxiv.org/abs/2612.34094",
+   "pdf": "https://arxiv.org/pdf/2612.34094"
+  },
+  {
+   "id": "2612.35147",
+   "type": "new",
+   "title": "The inducibility of long paths and cycles",
+   "authors": [
+    "Heng Li",
+    "Xizhi Liu",
+    "Zhiwei Zhang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "19 pages",
+   "abstract": "The inducibility $i(H)$ of a graph $H$ is its maximum asymptotic induced density. In 1975, Pippenger and Golumbic conjectured that $i(C_k)=k!/(k^k-k)$ for every $k\\ge5$. For all sufficiently large $k$, we prove this conjecture and show that $i(P_{k-1})=(k-1)!/(k^{k-2}-1)$, matching Exoo's lower bound. Fix a sufficiently large $k$. When $n$ is a power of $k$, the balanced iterated blow-up of $C_k$ is the unique extremal graph on $n$ vertices for both problems, up to isomorphism. We give a recursive characterization of all extremal graphs for $n\\ge C_0k^{3/2}$, where $C_0$ is an absolute constant. Every nearly extremal graph for either problem differs from a balanced iterated blow-up of $C_k$ in $o(n^2)$ edges.",
+   "abs": "https://arxiv.org/abs/2612.35147",
+   "pdf": "https://arxiv.org/pdf/2612.35147"
+  },
+  {
+   "id": "2612.33470",
+   "type": "new",
+   "title": "A proof of the Borodin--Kostochka conjecture",
+   "authors": [
+    "Hongyang Wang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "In 1977 Borodin and Kostochka conjectured that every finite simple graph of maximum degree $\\Delta\\ge9$ with no clique of order $\\Delta$ is $(\\Delta-1)$-colorable. We prove this conjecture.",
+   "abs": "https://arxiv.org/abs/2612.33470",
+   "pdf": "https://arxiv.org/pdf/2612.33470"
+  },
+  {
+   "id": "2612.33339",
+   "type": "new",
+   "title": "A proof of the Bollobás--Leader conjecture on subsequence sums",
+   "authors": [
+    "Jiangtao Peng",
+    "Guoqing Wang",
+    "Xiangneng Zeng"
+   ],
+   "categories": [
+    "math.CO",
+    "math.NT"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $G$ be a finite abelian group. For a sequence $S$ over $G$, let $\\Sigma(S)$ denote the set of all sums of nonempty subsequences of $S$. We call $S$ \\emph{zero-sum-free} if $0\\notin\\Sigma(S)$. Write $C_n$ for the cyclic group of order $n$. Bollobás and Leader [\\emph{Journal of Number Theory}, 1999] conjectured that, for $n\\ge2$ and $0\\le k\\le n-2$, the minimum of $|\\Sigma(S)|$ among all zero-sum-free sequences $S$ of length $n+k$ over $C_n\\oplus C_n$ is $(k+2)n-1$. In this paper we prove this conjecture in full. Furthermore, we show that for all positive integers $a$ and $b$ with $a\\mid b$, every zero-sum-free sequence $S$ of length $L$ over $G=C_a\\oplus C_b$ satisfies $|\\Sigma(S)|\\ge b(L-b+2)-1.$",
+   "abs": "https://arxiv.org/abs/2612.33339",
+   "pdf": "https://arxiv.org/pdf/2612.33339"
+  },
+  {
+   "id": "2612.34200",
+   "type": "new",
+   "title": "A polynomial lower bound for halving pseudolines",
+   "authors": [
+    "Andreas F. Holmsen",
+    "Dohyeon Lee"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We construct simple arrangements of $n=2r$ pseudolines with $\\Omega(n^\\gamma)$ halving crossings, where $\\gamma=\\log 26/\\log 13 = 1.2702 \\cdots$. This is the first polynomial improvement over the previous lower bounds of the form $n\\,e^{\\Omega(\\sqrt{\\log n})}$.",
+   "abs": "https://arxiv.org/abs/2612.34200",
+   "pdf": "https://arxiv.org/pdf/2612.34200"
+  },
+  {
+   "id": "2612.33245",
+   "type": "cross",
+   "title": "An FPT $2$-approximation algorithm for clique-width",
+   "authors": [
+    "O-joung Kwon"
+   ],
+   "categories": [
+    "cs.DS",
+    "math.CO"
+   ],
+   "primary": "cs.DS",
+   "comments": "29 pages, 9 figures. Comments are welcome. Lean formalization: this https URL",
+   "abstract": "We present an algorithm that, given an $n$-vertex graph $G$ and an integer $k>0$, runs in time $2^{O(k^{10})}n^2$ and either correctly reports that the clique-width of $G$ is larger than $k$ or constructs a clique-expression for $G$ with at most $2k$ labels. This is the first fixed-parameter algorithm to approximate clique-width within a constant factor. The previous best bound, obtained via rank-width, was $2^{k+1}-1$ labels. We obtain this approximation by giving an exact fixed-parameter algorithm for module-width.",
+   "abs": "https://arxiv.org/abs/2612.33245",
+   "pdf": "https://arxiv.org/pdf/2612.33245"
+  },
+  {
+   "id": "2612.32057",
+   "type": "new",
+   "title": "Spherical $t$-Designs on $\\mathbb{S}^2$ for Every $N\\ge(\\frac{4}{π\\sqrt{3}}+o(1))t^2$",
+   "authors": [
+    "Zhiqiang Xu",
+    "Zili Xu"
+   ],
+   "categories": [
+    "math.CO",
+    "math.MG"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "For any $c>\\frac{4}{\\pi\\sqrt3}\\approx 0.7351$, we prove that for all sufficiently large integers $t$ and every integer $N\\ge ct^2$, the unit sphere in $\\mathbb{R}^3$ admits a spherical $t$-design consisting of exactly $N$ distinct points. Taking $c=1$ and $N=(t+1)^2$ establishes the conjecture of Chen, Frommer and Lang for all sufficiently large $t$. Our proof refines the Brouwer degree argument of Bondarenko, Radchenko and Viazovska by constructing initial point configurations with a substantially smaller quadrature error.",
+   "abs": "https://arxiv.org/abs/2612.32057",
+   "pdf": "https://arxiv.org/pdf/2612.32057"
+  },
+  {
+   "id": "2612.34528",
+   "type": "new",
+   "title": "Freeness and Modular Projections of Hyperplane Arrangements",
+   "authors": [
+    "Weikang Liang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $X$ be a flat of a central hyperplane arrangement $\\mathcal{A}$ in a complex vector space $V$. The hyperplanes of $\\mathcal{A}$ containing $X$ induce an arrangement $\\overline{\\mathcal{A}_X}$ in $V/X$. For any $v$ in the complement of $\\overline{\\mathcal{A}_X}$, let $\\mathcal{F}_v$ be the affine arrangement cut out on the fiber over $v$ by the remaining hyperplanes. If $X$ is modular, we prove that $\\mathcal{A}$ is free if and only if $\\overline{\\mathcal{A}_X}$ and the cone over $\\mathcal{F}_v$ are both free. This settles a conjecture of Falk and Proudfoot and establishes its converse. If $\\mathcal{A}$ is free, we prove that $X$ is modular if and only if every logarithmic derivation of $\\overline{\\mathcal{A}_X}$ lifts to $\\mathcal{A}$. More precisely, the locus where local lifting fails is the union of all flats $Y$ for which $X+Y$ is not a flat. We also reduce Terao's conjecture over $\\mathbb{C}$ to arrangements with only trivial modular flats.",
+   "abs": "https://arxiv.org/abs/2612.34528",
+   "pdf": "https://arxiv.org/pdf/2612.34528"
+  },
+  {
+   "id": "2612.32313",
+   "type": "new",
+   "title": "A proof of Graver's maximality conjecture",
+   "authors": [
+    "Bill Jackson",
+    "Shin-ichi Tanigawa"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "The use of generative AI in this work is described at the end of the paper",
+   "abstract": "We prove that on the edge set of every finite complete graph, the generic three-dimensional rigidity matroid is the unique maximal abstract 3-rigidity matroid under the weak order. This verifies Graver's maximality conjecture for abstract $3$-rigidity matroids and, together with the combinatorial rank formula for the maximal abstract 3-rigidity matroid given by Clinch, Jackson and Tanigawa (2022), yields a good characterization of independence in the generic three-dimensional rigidity matroid.",
+   "abs": "https://arxiv.org/abs/2612.32313",
+   "pdf": "https://arxiv.org/pdf/2612.32313"
+  },
+  {
+   "id": "2612.32334",
+   "type": "new",
+   "title": "Infinite sets with monochromatic sums and products",
+   "authors": [
+    "Hui Zhang",
+    "Yuxiao Zhuge"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We prove that for every finite colouring of $\\mathbb{N}$ there are a colour class $C$ and two disjoint infinite sets $A,B\\subset\\mathbb{N}$ such that $a+b\\in C$ and $ab\\in C$ for all $a\\in A$ and $b\\in B$. This answers a question that goes back to Erdős and was raised again by Kra, Moreira, Richter and Robertson and by Richter. By a theorem of Hindman the two sets cannot be taken equal. The proof is ergodic-theoretic. We sample an integer with probability $n^{-\\sigma}/\\zeta(\\sigma)$ at $n$, where $\\sigma\\downarrow1$, and independently sample a point from a limiting distribution of affine observations. We reduce the theorem to the positivity of an integral comparing the two orders in which the sets are built. On the additive side a Kátai--Bourgain--Sarnak--Ziegler argument and the Host--Kra structure theory reduce the sum to quadratic phases, and an average over the divisors of a product removes the phases whose frequencies move. On the multiplicative side the observations that see o",
+   "abs": "https://arxiv.org/abs/2612.32334",
+   "pdf": "https://arxiv.org/pdf/2612.32334"
+  },
+  {
+   "id": "2612.32517",
+   "type": "new",
+   "title": "Boundary classes of unbounded treewidth",
+   "authors": [
+    "Sepehr Hajebi"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We prove a conjecture of Cocks, that the class of all complete graphs and the class of all complete bipartite graphs are the only minimal hereditary graph classes of unbounded treewidth.",
+   "abs": "https://arxiv.org/abs/2612.32517",
+   "pdf": "https://arxiv.org/pdf/2612.32517"
+  },
+  {
+   "id": "2612.34447",
+   "type": "new",
+   "title": "Coefficient-wise upper bounds for matroid Kazhdan--Lusztig and $Z$-polynomials",
+   "authors": [
+    "Shiqi Cao",
+    "Jiaqiang Hu",
+    "Ruiqi Mao"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Gedeon conjectured that for any matroid with fixed ground set and rank, the uniform matroid maximizes every coefficient of the Kazhdan--Lusztig polynomial and $Z$-polynomial. This conjecture has been proved by Ferroni, Nasr, and Vecchi for paving matroids, and later by Ferroni and Schröter for coloopless matroids of corank two. In this paper, we prove this conjecture for all matroids using combinatorial methods.",
+   "abs": "https://arxiv.org/abs/2612.34447",
+   "pdf": "https://arxiv.org/pdf/2612.34447"
+  },
+  {
+   "id": "2612.33973",
+   "type": "new",
+   "title": "Factors of Independent Transversals in Locally Sparse Multipartite Graphs",
+   "authors": [
+    "Yantao Tang",
+    "Yi Zhao"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "27 pages",
+   "abstract": "Let $G$ be a $k$-partite graph with parts of size $n$. An independent transversal of $G$ is an independent set meeting each part in exactly one vertex. Fix $0<\\varepsilon<1$ and suppose that $G$ has maximum degree at most $(1-\\varepsilon)n$ and every vertex has at most $\\gamma n$ neighbors in any one part, where $\\gamma>0$ is sufficiently small in terms of $\\varepsilon$. Loh and Sudakov proved that $G$ contains an independent transversal. We prove their conjecture that, for sufficiently large $n$, $G$ contains $n$ pairwise disjoint independent transversals. The maximum degree condition is asymptotically best possible. We further show that there exists an $(A_\\varepsilon/n)$-spread distribution on partitions of $V(G)$ into $n$ labelled independent transversals, where $A_\\varepsilon$ depends only on $\\varepsilon$. Consequently, $G$ has at least $(n!)^{k-1}\\exp(-O_\\varepsilon(kn))$ unlabelled factors. We also obtain applications to modified Fischer's conjecture, correspondence packing and rainbow matchings.",
+   "abs": "https://arxiv.org/abs/2612.33973",
+   "pdf": "https://arxiv.org/pdf/2612.33973"
+  },
+  {
+   "id": "2612.32861",
+   "type": "cross",
+   "title": "The Favard Length of the Four-Corner Cantor Set",
+   "authors": [
+    "Caleb Marshall",
+    "Ignacio Uriarte-Tuero"
+   ],
+   "categories": [
+    "math.CA",
+    "math.CO",
+    "math.MG"
+   ],
+   "primary": "math.CA",
+   "comments": "64 pages, 1 figure. Comments welcome! For the Lean 4 formalization of an earlier version of the argument and verification instructions, see this https URL",
+   "abstract": "Let $K_N \\subset \\mathbb{R}^2$ denote the $N$-th iterate in the construction of the four-corner Cantor set. We prove that the Favard length $\\mathrm{Fav}(K_N)$ of $K_N$ (which is the average value of its length when projected onto lines) satisfies the estimate $\\mathrm{Fav}(K_N) \\leq C \\log^A(N+2)/N$ for all $N \\geq 1$, with absolute constants $A,C>0$. The proof incorporates new combinatorial and Fourier analytic arguments which have their genesis in the seminal work of Nazarov, Peres and Volberg. In particular, our work centres on coordinating a new stopping-time argument with a refinement of Salem's trick. A key observation is that the descendants of each square at which we stop give rise to a prescribed subproduct of the Riesz product associated to $K_N$. In an extended appendix, the Collaboration Diary, we trace the development of the argument, beginning with the first author's earlier $N^{-1/5+\\varepsilon}$ estimate. We describe, idea by idea, those contributions we brought to the problem, those suggested by GPT-6.3 Astra, and those we developed together with GPT-6.3 Astra.",
+   "abs": "https://arxiv.org/abs/2612.32861",
+   "pdf": "https://arxiv.org/pdf/2612.32861"
+  },
+  {
+   "id": "2612.31389",
+   "type": "cross",
+   "title": "Symmetry Breaking and Phase Transitions in Gaussian Noise Stability",
+   "authors": [
+    "ZeHua Lu"
+   ],
+   "categories": [
+    "math.PR",
+    "math.CO"
+   ],
+   "primary": "math.PR",
+   "comments": "224 pages. Extremal equal-measure Gaussian partitions and low-influence voting. Four optional verification programs are included at the end of the TeX source",
+   "abstract": "We study Gaussian noise stability for $m$ cells of equal measure, optimizing over all finite dimensions. We disprove the Standard Simplex and Plurality is Stablest conjectures for positive correlations. For every fixed $0<r<1$ and all sufficiently large $m$, replacing one Gaussian score by a constant improves on the regular simplex. For large $m$ we determine how the simplex first loses optimality. At a correlation asymptotic to $\\log 2/\\log\\log m$, it coexists with exactly one other maximizer up to isometries and relabeling. This partition has a curved exceptional cell and uses one fewer dimension. A sequence of transitions, growing in length with $m$, adds one exceptional cell at a time. At fixed positive correlation we determine the sharp asymptotic agreement probability and characterize all asymptotically optimal sequences. The limiting relative gain over the simplex is strictly positive but less than $3\\times10^{-41}$. For large $m$, transitivity on unordered pairs of labels restores exact simplex optimality and yields the corresponding plurality bound for low-influence voting rules.",
+   "abs": "https://arxiv.org/abs/2612.31389",
+   "pdf": "https://arxiv.org/pdf/2612.31389"
+  },
+  {
+   "id": "2612.32683",
+   "type": "cross",
+   "title": "On the Modularity of Eulerian Series",
+   "authors": [
+    "Ken Ono"
+   ],
+   "categories": [
+    "math.NT",
+    "math.CO"
+   ],
+   "primary": "math.NT",
+   "comments": "This paper gives a new and more elementary solution to the Ehrenpreise-Andrews and Andrews conjectures on the modularity of classical q-series than the author offered in arXiv:2509.20316 , where q-differential equations and monodromy were implemented. Here modularity is directly obtained combinatorially from the q-series summands directly. The paper is fully formalized in Lean. Comments welcomed",
+   "abstract": "The Durfee square identity for $p(n)$ and the two Rogers--Ramanujan identities, among the most celebrated in the theory of partitions, express three Eulerian series as infinite products. Up to powers of $q$, the first is the Fourier expansion of a weight $-1/2$ modular form, and the other two form a vector-valued modular function. The shape of the infinite products explains their modularity. In 2003, Andrews asked for a direct proof of modularity from the Durfee square sum. The analogous Ehrenpreis--Andrews problem for the Rogers--Ramanujan series dates to the 1970s. We solve both problems by adapting, via combinatorics, a method that Bringmann and the author applied to the mock theta functions arising from Dyson's ranks. In place of a contour integral, we use the symmetry of the determinant of a discrete Laplacian on a finite rectangular lattice. Interchanging the two lattice directions realizes the modular substitution $\\tau\\mapsto-1/\\tau$. Averaging over the boundary conditions leads to a direct proof of the modularity of the Durfee square series. Conveniently, two choices of these same boundary conditions, together with the Durfee result, yield the full vector-valued modularity of the Rogers--Ramanujan series. These results have been formalized in Lean by AxiomProver.",
+   "abs": "https://arxiv.org/abs/2612.32683",
+   "pdf": "https://arxiv.org/pdf/2612.32683"
+  },
+  {
+   "id": "2612.34985",
+   "type": "new",
+   "title": "A leaf condition for the Bukh-Conlon conjecture",
+   "authors": [
+    "Chang Liu",
+    "Jue Dai"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $(T,R)$ be a balanced rooted tree whose root set is precisely its set of leaves, put $I=V(T)\\setminus R$ and $\\rho=e(T)/|I|$, and let $T_R^k$ be the $k$-fold rooted blow-up of $T$. We prove that if every non-root vertex of $T$ has at least two root neighbours, then $\\mathrm{ex}(n,T_R^k)=O_{T,k}\\bigl(n^{2-1/\\rho}\\bigr)$ for every fixed $k\\ge1$. This is the upper bound conjectured by Bukh and Conlon \\cite{BC18} and, with their lower bound, gives $\\mathrm{ex}(n,T_R^k)=\\Theta_{T,k}\\bigl(n^{2-1/\\rho}\\bigr)$ for all sufficiently large fixed $k$. The theorem recovers and extends the known bounds for complete bipartite graphs \\cite{KST54}, the trees of Kang, Kim and Liu \\cite{KKL21}, the height-two trees of Jiang, Jiang and Ma \\cite{JJM22} and of Conlon and Janzer \\cite{CJ22}, and the double stars of Jiang, Ma and Yepremyan \\cite{JMY22}; it applies to the trees $T_{a,b}$ of Bukh and Conlon with $b\\ge3a$ and realises every rational exponent in $[5/3,2)$ and every exponent $2-m/(3m-1)$. Finally, we reduce the Bukh-Conlon upper bound for balanced rooted trees to the case where the roots are precisely the leaves, using finitely many balanced trees of the same density. Hence, for each fixed $k$, the conjectured upper bound in the leaf-rooted case implies it in general.",
+   "abs": "https://arxiv.org/abs/2612.34985",
+   "pdf": "https://arxiv.org/pdf/2612.34985"
+  },
+  {
+   "id": "2612.35167",
+   "type": "new",
+   "title": "The pseudorandomness threshold for the triangle removal lemma and Roth's theorem from discrete Knapp caps",
+   "authors": [
+    "Hiep Han"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "For $n=q^{5}$, $q$ an odd prime power, we construct a set $\\Lam\\subseteq\\F_q^{5}$ of size $d\\sim n^{4/5}$ whose non-trivial Fourier coefficients are bounded by $\\lambda=\\Theta(\\sqrt d)=\\Theta(d^{3}/n^{2})$, and a subset $\\Eps\\subset\\Lam$ which contains at most $d^{3}/n^{1+1/5}$ three-term arithmetic progressions but cannot be made progression-free by deleting $o(d)$ elements. Moreover, $\\Gamma=\\Cay(\\F_q^{5},\\Lam)$ is an $(n,d,\\lambda)$-graph and its subgraph $G=\\Cay(\\F_q^{5},\\Eps)$ has at most $d^{3}/n^{1/5}$ triangles but cannot be made triangle-free by deleting $o(nd)$ edges. This shows that the condition $\\lambda=o(d^{3}/n^{2})$ in the sparse triangle removal lemma in pseudorandom graphs of Kohayakawa, Rödl, Schacht and Skokan, and in the robust version of Roth's theorem it implies, is best possible. It settles a question of these authors and confirms a conjecture of Conlon, Fox and Zhao. The construction is a discrete analogue of Knapp's cap for the Stein--Tomas restriction estimate for the sphere.",
+   "abs": "https://arxiv.org/abs/2612.35167",
+   "pdf": "https://arxiv.org/pdf/2612.35167"
+  },
+  {
+   "id": "2612.32993",
+   "type": "new",
+   "title": "The inducibility of long cycles",
+   "authors": [
+    "Mei Lu",
+    "Haixiang Zhang",
+    "Xiamiao Zhao"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Pippenger and Golumbic conjectured that the inducibility of $C_k$ is $k!/(k^k-k)$ for every $k\\ge 5$. We prove this conjecture for all sufficiently large $k$. For each such $k$ and every $n\\ge 1$, an $n$-vertex graph contains at most $(n^k-n)/(k^k-k)$ induced copies of $C_k$. For the same range of $k$, we prove the bound $(n/k)^k$ conjectured by Grzesik and Kielak for triangle-free graphs. We characterize equality in both bounds. To recover the parts of a weighted extremal graph, we study which vertices can replace a given vertex on a random induced cycle. The key step counts pairs of possible successors according to their first neighbors along a path.",
+   "abs": "https://arxiv.org/abs/2612.32993",
+   "pdf": "https://arxiv.org/pdf/2612.32993"
+  },
+  {
+   "id": "2612.34858",
+   "type": "cross",
+   "title": "Additive and multiplicative irreducibility of arithmetic sets under small perturbations",
+   "authors": [
+    "Boyang Hu",
+    "Chi Hoi Yip"
+   ],
+   "categories": [
+    "math.NT",
+    "math.CO"
+   ],
+   "primary": "math.NT",
+   "comments": "35 pages, preliminary version",
+   "abstract": "Erdős conjectured that if we change $o(\\sqrt X)$ elements of the set of squares up to $X$, then the resulting set is still additively irreducible. We prove that any finite union of nontrivial sumsets differs from the set of squares in at least $(1-o(1))\\sqrt X$ elements up to $X$. This bound is best possible. We obtain the corresponding result for polynomial sequences by proving an inverse theorem for finite sumsets. Hajdu and Sárközy proposed a multiplicative analogue of the conjecture of Erdős. For each $k\\ge2$, they conjectured that $\\{x^k+1:x\\in\\mathbb{N}\\}$ remains multiplicatively irreducible if we change $o(X^{1/k})$ elements up to $X$. We settle the remaining case $k=2$ and prove a more general result for finite unions of shifts. We also confirm their conjecture on shifted monomials, answer their question on the values of $x(y^2+2)+1$, and extend Elsholtz's results on shifts of primes and of integers with restricted prime factors to small perturbations.",
+   "abs": "https://arxiv.org/abs/2612.34858",
+   "pdf": "https://arxiv.org/pdf/2612.34858"
+  },
+  {
+   "id": "2612.35504",
+   "type": "new",
+   "title": "Resolutions of random designs and regular hypergraphs",
+   "authors": [
+    "Jianfeng Hou",
+    "Yixiao Zhang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "48 pages, comments are welcome",
+   "abstract": "A resolution of a hypergraph is a partition of its edge set into perfect matchings. We give a general criterion for a regular $k$-uniform hypergraph to admit a resolution. Under the same assumptions, we also obtain an asymptotically sharp lower bound on the number of resolutions. Our results have the following applications. (i) For fixed $2\\le t<k<2t$, almost every Steiner system $S(t,k,n)$ is resolvable as $n$ tends to infinity through admissible multiples of $k$. In particular, almost every Steiner triple system of order $n\\equiv3\\pmod6$ is resolvable, proving a conjecture of Ferber and Kwan. (ii) For the same $t$ and $k$, a uniformly random orthogonal array $\\operatorname{OA}(q^t,k,q,t)$ decomposes into $q^{t-1}$ transversals with high probability. This extends the result of Bowtell and Montgomery on Latin squares to Latin hypercubes and more general orthogonal arrays. (iii) For fixed $1\\le\\ell<k$, we give asymptotically sharp Dirac conditions for the resolvability of regular $k$-uniform hypergraphs in terms of the minimum $\\ell$-degree and the minimum positive $\\ell$-degree. We also treat the balanced $k$-partite case. These results answer a question of Cheng, Glock and Lane and confirm their conjecture on $1$-factorizations of regular $k$-partite hypergraphs. (iv) In each case, our lower bound on the number of resolutions matches the entropy upper bound of Dai, Divoux and Kelly up to a factor of $\\exp(o(m))$, where $m$ is the number of edges. This confirms the counting conjecture of Cheng, Glock and Lane for Dirac hypergraphs and answers two questions of Tang and Zhao on random Steiner triple systems and Latin squares.",
+   "abs": "https://arxiv.org/abs/2612.35504",
+   "pdf": "https://arxiv.org/pdf/2612.35504"
+  },
+  {
+   "id": "2612.35182",
+   "type": "new",
+   "title": "An Aperiodic Set of Two Convex Polygons",
+   "authors": [
+    "Andrew Bayly"
+   ],
+   "categories": [
+    "math.CO",
+    "math.MG"
+   ],
+   "primary": "math.CO",
+   "comments": "8 pages, 3 figures - An earlier version with a computer-assisted proof appeared on Zenodo (October 2026)",
+   "abstract": "Croft, Falconer and Guy asked whether there is an aperiodic set of two, or even one, convex polygons with no matching rules. To our knowledge, the smallest such sets known until now have three tiles. We give a set of two: a convex pentagon and a convex heptagon. They are obtained by cutting Tile(4,3), a member of the family of aperiodic monotiles found by Smith, Myers, Kaplan and Goodman-Strauss, into four copies of the pentagon and one of the heptagon. We prove that in every tiling by the two polygons the tiles group uniquely into copies of Tile(4,3). This step uses only the angles and side lengths of the two polygons, and the aperiodicity of the pair then follows from that of Tile(4,3).",
+   "abs": "https://arxiv.org/abs/2612.35182",
+   "pdf": "https://arxiv.org/pdf/2612.35182"
+  },
+  {
+   "id": "2612.32737",
+   "type": "new",
+   "title": "On the Alon-Krivelevich-Sudakov Conjecture for Spanning Trees",
+   "authors": [
+    "Zhengbo Chen",
+    "Xiao-Dong Zhang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "12pages",
+   "abstract": "Let $G$ be a simple $d$-regular graph on $n$ vertices with $d>0$ and adjacency eigenvalues $d=\\lambda_1\\ge\\cdots\\ge\\lambda_n$. Write $\\lambda(G)=\\max_{2\\le i\\le n}|\\lambda_i|$. We prove the conjecture of Alon, Krivelevich and Sudakov on spanning trees in pseudorandom graphs. There is an absolute constant $C>0$ such that, for every integer $\\Delta\\ge2$, if $d/\\lambda(G)\\ge C\\Delta^4$, then $G$ contains every $n$-vertex tree of maximum degree at most $\\Delta$.",
+   "abs": "https://arxiv.org/abs/2612.32737",
+   "pdf": "https://arxiv.org/pdf/2612.32737"
+  },
+  {
+   "id": "2612.35056",
+   "type": "new",
+   "title": "Schubert Positivity for the Inhomogeneous TASEP on a Ring",
+   "authors": [
+    "Colin Defant"
+   ],
+   "categories": [
+    "math.CO",
+    "math.AG",
+    "math.PR"
+   ],
+   "primary": "math.CO",
+   "comments": "17 pages, 4 figures",
+   "abstract": "In the inhomogeneous multispecies TASEP, $n$ particles labeled $1,\\ldots,n$ occupy $n$ sites on a ring. Whenever particle $i$ is immediately followed in clockwise order by particle $j$ with $i<j$, the two particles swap positions at rate $x_i+u_{n+1-j}$. We prove that each suitably normalized steady state probability is a nonnegative integer linear combination of products $\\mathfrak S_\\sigma(\\mathbf x)\\mathfrak S_\\tau(\\mathbf u)$ of Schubert polynomials. This continues to hold after we divide out the largest product of jump rates. This proves conjectures of Lam and Williams and of Cantini. We use Cantini's exchange equations to obtain a coefficient formula for a deformation of the steady state probabilities. We then construct a tower of projective bundles that allows us to interpret the coefficient extraction in our formula as a pushforward. This leads to a geometric interpretation of the Schubert coefficients and to a Schubert positivity result for multiline queues with marked vacancies. The main results in this paper were formalized in Lean by AxiomProver.",
+   "abs": "https://arxiv.org/abs/2612.35056",
+   "pdf": "https://arxiv.org/pdf/2612.35056"
+  },
+  {
+   "id": "2612.32632",
+   "type": "new",
+   "title": "Weak and strong edge weightings of hypergraphs and the list 1-2-3 conjecture via Saxton's permanent conjecture",
+   "authors": [
+    "Alex Koutsoutis",
+    "Joseph Koutsoutis"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We use the recent resolution of Saxton's permanent conjecture to prove list versions of two conjectures of Bennett, Dudek, Frieze and Helenius. Color each vertex of an $r$-uniform hypergraph by the sum of its incident edge weights. If there are no isolated edges, lists of three positive real numbers per edge suffice to avoid monochromatic edges. For arbitrary real lists, $r$ choices suffice when $r\\geq3$, but three can fail for every $r\\geq4$, and asymptotically, some $r$-uniform hypergraphs require lists of size $\\Omega(r^{1/4})$. If no two adjacent vertices belong to exactly the same edges, lists of $r^{2}-r+1$ real numbers suffice to make every edge rainbow. This bound is sharp whenever a projective plane of order $r-1$ exists. For $r=2$, the strong weighting bound gives the list 1-2-3 conjecture. We also obtain additive colorings of graphs from real lists of size $d(v)+1$ at each vertex $v$.",
+   "abs": "https://arxiv.org/abs/2612.32632",
+   "pdf": "https://arxiv.org/pdf/2612.32632"
+  },
+  {
+   "id": "2612.33039",
+   "type": "new",
+   "title": "Extending Mason's Conjecture to Polymatroids",
+   "authors": [
+    "Qilin Hou",
+    "Warut Thawinrak"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "25 pages",
+   "abstract": "The second author extended the strong Mason conjecture for matroids to integral polymatroids in his recent work. Specifically, he introduced the support enumerator of an integral polymatroid as the polynomial $c_0 + c_1 t + \\cdots$, where $c_k$ counts the lattice points in the polymatroid with exactly $k$ positive coordinates, and conjectured that these coefficients form an ultra log-concave sequence. In this paper, we resolve this conjecture in full. More strongly, we associate a homogeneous polynomial to every integral polymatroid and prove that it is Lorentzian. Specializing this homogeneous polynomial recovers the support enumerator and establishes the ultra log-concavity of its coefficients.",
+   "abs": "https://arxiv.org/abs/2612.33039",
+   "pdf": "https://arxiv.org/pdf/2612.33039"
+  },
+  {
+   "id": "2612.32112",
+   "type": "new",
+   "title": "A positive tableau formula for Macdonald-Kostka polynomials",
+   "authors": [
+    "Ziyang Jiang",
+    "Naihuan Jing",
+    "Ning Liu"
+   ],
+   "categories": [
+    "math.CO",
+    "math.RT"
+   ],
+   "primary": "math.CO",
+   "comments": "44 pages, 1 figure",
+   "abstract": "In his 1988 paper, Macdonald asked for a natural pair of statistics on standard Young tableaux whose joint generating function is the two-parameter Kostka polynomial $K_{\\lambda\\mu}(q,t)$. For arbitrary partitions $\\lambda,\\mu\\vdash n$, we construct a permutation $\\pi_\\mu$ of $\\operatorname{SYT}(\\lambda)$ such that $K_{\\lambda\\mu}(q,t)=\\sum_{T\\in\\operatorname{SYT}(\\lambda)}q^{A_\\mu(T)}t^{n(\\mu)-A_{\\mu'}(\\pi_\\mu T)}$. Here $A_\\mu$ is a weighted descent statistic, $\\mu'$ is the conjugate of $\\mu$, and $n(\\mu)=\\sum_i(i-1)\\mu_i$. We give an algebraic proof using two degree filtrations on a finite orbit and a purely combinatorial proof using signed matchings. The latter yields a weight-preserving bijection between fillings of $\\mu$ and pairs of tableaux of the same shape.",
+   "abs": "https://arxiv.org/abs/2612.32112",
+   "pdf": "https://arxiv.org/pdf/2612.32112"
+  },
+  {
+   "id": "2612.32681",
+   "type": "new",
+   "title": "On the asymptotic number of Latin rectangles",
+   "authors": [
+    "Kevin Leckey",
+    "Anita Liebenau",
+    "Nick Wormald"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Estimates of the number of $k\\times n$ Latin rectangles have appeared, with ever-increasing upper bounds on $k$, for the past 80 years. The last published result was by Godsil and McKay in 1990, for $k=o(n^{6/7})$. We show that their formula also holds for all $k=o(n/\\log^2 n)$. All the previous milestones were achieved by estimating the number of ways of adding a new compatible row to a random $(k-1)\\times n$ Latin rectangle. Our method is completely different, and gives additionally a more general formula for the number of $k\\times n$ matrices with entries from $\\{1,\\ldots, n\\}$, with distinct entries in each column, and with given frequencies of each entry in each row.",
+   "abs": "https://arxiv.org/abs/2612.32681",
+   "pdf": "https://arxiv.org/pdf/2612.32681"
+  },
+  {
+   "id": "2612.32144",
+   "type": "new",
+   "title": "A Polynomial Removal Lemma for Induced Four-Cycles",
+   "authors": [
+    "Yongchun Lu",
+    "Ao Fan",
+    "Junpeng Zhou"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "This work was completed on December 8, 2026 and has been publicly available since then, independently of arXiv:2612.23899 . For details, see this https URL",
+   "abstract": "Let $H$ be a graph on at least two vertices. An $n$-vertex graph is $\\varepsilon$-far from being induced $H$-free if at least $\\varepsilon n^2$ edge additions or deletions are needed to make it induced $H$-free. By the induced removal lemma of Alon, Fischer, Krivelevich and Szegedy~[\\emph{Combinatorica} \\textbf{20} (2000), 451--476], every such graph contains at least $\\delta_H(\\varepsilon)n^{|V(H)|}$ induced copies of $H$, where $\\delta_H(\\varepsilon)>0$ depends only on $H$ and $\\varepsilon$. Alon and Shapira~[\\emph{Combin. Probab. Comput.} \\textbf{15} (2006), 791--805] showed that $\\delta_H(\\varepsilon)$ can be taken to be polynomial in $\\varepsilon$ only if $H$ or its complement is a path on two, three or four vertices or the four-cycle $C_4$. They also proved a polynomial bound for the paths on two and three vertices, and Alon and Fox~[\\emph{Combin. Probab. Comput.} \\textbf{24} (2015), 646--657] proved one for the path on four vertices. For $C_4$, the only remaining case up to complementation, Gishboliner and Shapira~[\\emph{Combinatorica} \\textbf{39} (2019), 639--658] obtained an exponential bound and conjectured a polynomial bound. We prove that every $n$-vertex graph which is $\\varepsilon$-far from being induced $C_4$-free contains at least $c\\,\\varepsilon^{14568}n^4$ induced copies of $C_4$, where $c>0$ is an absolute constant. This settles the conjecture of Gishboliner and Shapira and completes the characterization of the graphs $H$ for which the induced removal lemma admits polynomial bounds.",
+   "abs": "https://arxiv.org/abs/2612.32144",
+   "pdf": "https://arxiv.org/pdf/2612.32144"
+  }
+ ],
+ "surveys": [
+  {
+   "id": "2612.33474",
+   "type": "new",
+   "title": "Almost All Bi-Steiner Triple Systems Are Uncolorable",
+   "authors": [
+    "Vitaly I. Voloshin"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "8 pages",
+   "abstract": "We survey the coloring properties of Steiner triple systems whose blocks are interpreted as D-edges, C-edges or bi-edges of a mixed hypergraph. The first two classes are always colorable, whereas the third contains uncolorable systems. We prove that almost all bi-Steiner triple systems are uncolorable.",
+   "abs": "https://arxiv.org/abs/2612.33474",
+   "pdf": "https://arxiv.org/pdf/2612.33474"
+  }
+ ],
+ "listed_new": 145,
+ "listed_cross": 49
+}
