@@ -1,0 +1,575 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T07:05:25Z",
+ "status": "final",
+ "source": "https://arxiv.org/list/math.CO/new",
+ "screened": 121,
+ "screened_new": 84,
+ "screened_cross": 37,
+ "scored": 121,
+ "shown": 30,
+ "order": "random",
+ "papers": [
+  {
+   "id": "2612.36882",
+   "type": "new",
+   "title": "The hypergraph Oberwolfach problem and the wreath conjecture",
+   "authors": [
+    "Liangdong Fan",
+    "Yongchun Lu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "The hypergraph Oberwolfach problem asks whether the complete $k$-uniform hypergraph $K_n^{(k)}$ can be decomposed into copies of a given tight cycle factor, a spanning union of vertex-disjoint tight cycles. The edges of a tight cycle are the sets of $k$ consecutive vertices in a cyclic order. For $k=2$, Glock, Joos, Kim, Kühn and Osthus solved the problem for all sufficiently large odd $n$, and Keevash and Staden extended their result to arbitrary lists of $2$-factors. Fix $k\\ge3$. We prove that for all sufficiently large $n$ with $n\\mid\\binom nk$, $K_n^{(k)}$ decomposes into any prescribed list of $\\binom nk/n$ tight cycle factors on $n$ vertices whose cycles all have length at least $k+2$. When all factors are isomorphic, this proves the Ehard--Joos conjecture. The case of tight Hamilton cycles settles the Bailey--Stevens conjecture. We also decompose $K_n^{(k)}$ into wreaths for all sufficiently large $n$, without any divisibility assumption, as conjectured by Baranyai and Katona. A wreath is formed by repeatedly taking the next $k$ vertices in a cyclic order as an edge until the first edge recurs. It is a perfect matching if $k\\mid n$ and a tight Hamilton cycle if $\\gcd(k,n)=1$. Both results follow from our main theorem. For every $0<\\beta\\le1$, there exists $\\varepsilon>0$ such that every sufficiently large $kM$-regular $k$-uniform hypergraph on $n$ vertices with minimum codegree at least $(1-\\varepsilon)n$ decomposes into any list of $M$ tight cycle factors on $n$ vertices, provided that at least $\\beta nM$ vertices, counted across the list, lie on cycles of length at least $k+2$. We show that this condition cannot be omitted. For the lists in our first result, every packing of at most $cn$ of the prescribed factors in $K_n^{(k)}$ extends to a decomposition into the full list, where $c=c(k)>0$. This linear bound is sharp up to a constant factor.",
+   "abs": "https://arxiv.org/abs/2612.36882",
+   "pdf": "https://arxiv.org/pdf/2612.36882"
+  },
+  {
+   "id": "2612.35666",
+   "type": "cross",
+   "title": "Tiling the Plane by a Single Disconnected Polyomino is Undecidable",
+   "authors": [
+    "Erik D. Demaine",
+    "Stefan Langerman"
+   ],
+   "categories": [
+    "cs.CG",
+    "math.CO",
+    "math.MG"
+   ],
+   "primary": "cs.CG",
+   "comments": "16 pages, 8 figures, 1 table, 15 Lean snippets. Formalization and companion paper at this https URL",
+   "abstract": "We prove co-RE-completeness, and thus undecidability, of the following problem: given a single finite (possibly disconnected) polyomino, decide whether it tiles the Euclidean plane $\\mathbb{R}^2$ by translations and rotations, with or without reflections. More generally, co-RE-hardness holds for any set of Euclidean motions of $\\mathbb{R}^2$ containing all translations and quarter-turns, as well as for tiling the integer grid $\\mathbb{Z}^2$ by lattice translations and quarter-turns (optionally with lattice reflections). The prototile can be taken to be centrally symmetric. The same construction yields a single centrally symmetric disconnected polyomino that tiles $\\mathbb{R}^2$ by translations and quarter-turns, yet admits no periodic tiling even under arbitrary Euclidean motions (including reflections). Our results contrast sharply with translational monotiling in $\\mathbb{Z}^2$ or $\\mathbb{R}^2$, which is decidable and always admits a periodic tiling whenever a tiling exists.",
+   "abs": "https://arxiv.org/abs/2612.35666",
+   "pdf": "https://arxiv.org/pdf/2612.35666"
+  },
+  {
+   "id": "2612.36828",
+   "type": "new",
+   "title": "Induced minors, tree-independence number, and even-hole-free layered wheels",
+   "authors": [
+    "Amir Nikabadi",
+    "Paweł Rzążewski"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.DM"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $W_{t\\times t}$ denote the $t$-by-$t$ hexagonal grid, and let $K_{t,t}$ denote the complete bipartite graph with both sides of size $t$. For some fixed positive integer $t$, we construct a hereditary class of triangle-free graphs, each of which contains neither $K_{t,t}$ nor $W_{t\\times t}$ as an induced minor, while the class contains graphs with superpolylogarithmic tree-independence number. From our construction, we deduce the following result: We refute the conjecture of Chudnovsky, Codsi, Lokshtanov, Milanič, and Sivashankar that, for every positive integer $t$, every graph with no induced minor isomorphic to $K_{t,t}$ or to $W_{t\\times t}$ has polylogarithmic tree-independence number. Furthermore, we build an even-hole-free variant of the \\emph{layered wheels} of Chudnovsky and Trotignon, from which we deduce the following: We answer in the negative a question of Chudnovsky and Trotignon asking whether every hereditary class of graphs that is linearly $(\\tw,\\omega)$-bounded has bounded tree-independence number. We disprove the conjecture of Hajebi that, for every positive integer $t$, every even-hole-free graph of sufficiently large treewidth has an induced subgraph of treewidth $t$ that is either complete or $K_4$-free.",
+   "abs": "https://arxiv.org/abs/2612.36828",
+   "pdf": "https://arxiv.org/pdf/2612.36828"
+  },
+  {
+   "id": "2612.37176",
+   "type": "new",
+   "title": "The number of antichains in $[t]^n$",
+   "authors": [
+    "Rotem Ashkenazi"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "46 pages, 1 figure. Ancillary scripts included",
+   "abstract": "An antichain in $[t]^n=\\{0,\\dots,t-1\\}^n$ is a set of pairwise incomparable vectors. For $t=2$, counting antichains is Dedekind's problem, solved asymptotically by Korshunov; for $t=3$ the asymptotics are due to Jenssen, Park and Sarantis. We determine their number $\\alpha([t]^n)$ up to a factor $1+\\varepsilon$ with $|\\varepsilon|\\le e^{-n/3}$, uniformly for $3\\le t\\le n/(C_0\\log^4 n)$ with an absolute constant $C_0$: it is $2^{\\ell}$ (or $2^{\\ell+1}$ when $(t-1)n$ is odd) times the exponential of a truncated cluster expansion, where $\\ell$ is the size of a middle layer. Hence $\\log_2\\alpha([t]^n)=(1+2^{-\\Theta(n)})\\ell$ in this range, as suggested by Falgas-Ravry, Räty and Tomon. The proof combines graph containers, the cluster expansion and normalized matching flows.",
+   "abs": "https://arxiv.org/abs/2612.37176",
+   "pdf": "https://arxiv.org/pdf/2612.37176"
+  },
+  {
+   "id": "2612.37026",
+   "type": "new",
+   "title": "Ramsey numbers for color-avoiding monotone paths",
+   "authors": [
+    "Qizhong Lin",
+    "Lin Niu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "33 pages,3 figures",
+   "abstract": "The classical monotone subsequence theorem of Erdos and Szekeres can be viewed as a Ramsey-type result for monochromatic monotone paths in ordered graphs. We study a color-avoiding generalization to ordered hypergraphs. Let $N_k(n;q,p)$ be the least $N$ such that every $q$-coloring of the $k$-element subsets of $[N]$ contains an $n$-edge tight monotone path using at most $p$ colors. For fixed integers $k\\ge2$ and $q>p\\ge1$, write $k-1=p(s-1)+r$ with $1\\le r\\le p$, so that $s=\\lceil(k-1)/p\\rceil$. We prove that $N_k(n;q,p)$ has tower height exactly $s$. The key step is the lower bound $N_k(n;p+1,p)\\ge\\mathrm{twr}_s(\\Omega(n))$, where $\\mathrm{twr}_1(x)=x$ and $\\mathrm{twr}_{j+1}(x)=2^{\\mathrm{twr}_j(x)}$. This confirms a conjecture of Choi, Lee, and Tran. We further determine the order of growth of $N_k(n;q,p)$ for a wide range of parameters. For every $s\\ge3$, we prove that $N_k(n;p+1,p)=\\mathrm{twr}_s(\\Theta(n^r))$. More generally, writing $D=\\binom{q-p+r}{r}$, we show that $N_k(n;q,p)\\le\\mathrm{twr}_s(O(n^{D-1}))$ for every $s\\ge2$. For $s\\ge3$, we establish a matching lower bound whenever $s+r\\ge p+1$ or $q$ is sufficiently large in terms of $p$. In the polynomial range $s=1$, we prove that $N_k(n;q,p)=\\Theta(n^b)$ whenever there exists a Steiner system $S(k-1,p,q)$ with $b$ blocks. In particular, $N_k(n;k,k-1)=\\Theta(n^k)$ for every fixed $k\\ge2$. The first nontrivial case, $N_3(n;3,2)=\\Theta(n^3)$, answers a question of Mulrenin, Pohoata, and Zakharov.",
+   "abs": "https://arxiv.org/abs/2612.37026",
+   "pdf": "https://arxiv.org/pdf/2612.37026"
+  },
+  {
+   "id": "2612.37713",
+   "type": "new",
+   "title": "A proof of the Hakimi-Schmeichel-Thomassen Conjecture on Hamiltonian cycles",
+   "authors": [
+    "Xiaonan Liu",
+    "Zhiyu Wang",
+    "Xingxing Yu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "A Lean formalization of the proofs is available upon request",
+   "abstract": "We prove that every 4-connected planar triangulation on $n$ vertices has at least $2(n-2)(n-4)$ Hamiltonian cycles, with equality if and only if it is a double wheel. This settles a conjecture of Hakimi, Schmeichel, and Thomassen [J. Graph Theory, 1979].",
+   "abs": "https://arxiv.org/abs/2612.37713",
+   "pdf": "https://arxiv.org/pdf/2612.37713"
+  },
+  {
+   "id": "2612.35997",
+   "type": "new",
+   "title": "Counting labelled copies of tight trees",
+   "authors": [
+    "Peiru Kuang",
+    "Dhruv Mubayi",
+    "Yan Wang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $n\\ge r\\ge 2$ and $d\\ge t-1\\ge 0$. Let $T$ be an $r$-uniform tight tree with $t$ edges and let $H$ be an $n$-vertex $r$-uniform hypergraph with at least $\\frac{d}{r}\\binom{n}{r-1}$ edges. We prove that $H$ contains at least $(r-1)!\\binom{n}{r-1}(d)_t$ labelled copies of $T$, where $(d)_t=d(d-1)\\cdots(d-t+1)$. This is tight, and settles a conjecture of the second author and Verstraëte that strengthens Kalai's conjecture. The latter, recently settled by the second author and Verstraëte, generalizes the Erdős--Sós conjecture to tight trees in uniform hypergraphs. In particular, our argument gives a new proof of the Erdős--Sós conjecture without induction on the number of edges of the tree.",
+   "abs": "https://arxiv.org/abs/2612.35997",
+   "pdf": "https://arxiv.org/pdf/2612.35997"
+  },
+  {
+   "id": "2612.36101",
+   "type": "new",
+   "title": "The Erdős--Szekeres Problem in Higher Dimensions",
+   "authors": [
+    "Yinghan Andie Shao"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $ES_d(n)$ be the smallest integer such that any set in $\\mathbb{R}^d$ containing $ES_d(n)$ points in general position contains $n$ points in convex position. In this paper, we prove that \\[ES_d(n)\\leqslant 2^{O(n^{32/33}\\log n)}\\] for all $d \\geqslant 3$, improving the upper bound $ES_d(n)\\leqslant 2^{o(n)}$ established by Pohoata and Zakharov in 2022.",
+   "abs": "https://arxiv.org/abs/2612.36101",
+   "pdf": "https://arxiv.org/pdf/2612.36101"
+  },
+  {
+   "id": "2612.37083",
+   "type": "new",
+   "title": "The Alon--Tarsi number of planar graphs without adjacent triangles",
+   "authors": [
+    "Chenglong Deng",
+    "Xuding Zhu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "16 pages, 6 figures",
+   "abstract": "The Alon--Tarsi number $\\AT(G)$ of a graph $G$ is the least positive integer $k$ such that the graph polynomial of $G$ has a monomial with nonzero coefficient in which every exponent is less than $k$. We prove that $\\AT(G)\\le4$ for every planar graph $G$ without adjacent triangles. Consequently, every such graph is $4$-choosable, as conjectured by Wang and Lih, and is also $4$-paintable.",
+   "abs": "https://arxiv.org/abs/2612.37083",
+   "pdf": "https://arxiv.org/pdf/2612.37083"
+  },
+  {
+   "id": "2612.35578",
+   "type": "cross",
+   "title": "Exponential lower bounds for linear and semidefinite formulations and their approximations via bounded independence",
+   "authors": [
+    "Nico Pelleriti",
+    "Sebastian Pokutta"
+   ],
+   "categories": [
+    "cs.DS",
+    "math.CO",
+    "math.OC"
+   ],
+   "primary": "cs.DS",
+   "comments": "67 pages, 4 figures, 4 tables",
+   "abstract": "A linear or semidefinite formulation of an optimization problem represents every feasible solution by one fixed point of a convex set and every instance by an affine function that takes the exact objective value at these points. We give a new lower bounding technique for the size of such formulations, exact or approximate. It bounds the nonnegative and the positive semidefinite rank of slack matrices simultaneously and rests on a local-versus-global phenomenon. We encode the instances and a subset of selected solutions by strings that look uniformly random on every small set of coordinates. Nevertheless, the slack of each selected solution, a low-degree polynomial in the instance's string, is negative at the solution's own string, even under small noise, and small factorizations cannot reproduce such a global feature from local information. Instances of Max-E3-LIN-2 with one fixed sparse system matrix and varying right-hand sides provide such encodings. As applications we obtain size bounds $\\exp(\\Omega(N))$ for linear and semidefinite formulations of: symmetric $(1,2)$-TSP within factor $1.0088$, and graphic TSP within $1.00588$ on subcubic and $1.00353$ on cubic graphs; maximum-weight stable set within any fixed factor on one bounded-degree graph per order, with $0/1$ weights; and Max-E3-LIN-2 below factor $2$ and Max-3-SAT below $8/7$ with one fixed system matrix per size. At factor one the stable-set result proves the Sparse Graph Conjecture of Braun, Fiorini and Pokutta. It gives, to our knowledge, the first explicit $0/1$-polytopes whose linear and semidefinite extension complexities are exponential in the dimension: stable-set polytopes of bounded-degree graphs and knapsack polytopes. We also construct matroids with polynomial-time independence oracles whose formulations within any fixed factor below two have size $\\exp(\\Omega(N/((\\log N)^{5/2}(\\log\\log N)^3)))$.",
+   "abs": "https://arxiv.org/abs/2612.35578",
+   "pdf": "https://arxiv.org/pdf/2612.35578"
+  },
+  {
+   "id": "2612.36091",
+   "type": "new",
+   "title": "Determinantal identities and negative coefficients in Schur and Schur $Q$ expansions",
+   "authors": [
+    "Naihuan Jing",
+    "Ning Liu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "30 pages",
+   "abstract": "We use a three-row Jacobi--Trudi determinant to study negative coefficients in Schur and Schur $Q$ expansions. More precisely, we give a weighted-degree criterion for detecting negative terms in a Schur coefficient expressed as the negative of this determinant with one entry modified. For the $(1,n)$-Macdonald polynomials introduced by Blasiak--Haiman--Morse--Pun--Seelinger (2025), the criterion gives a condition on the indexing partition under which, for every $n\\ge3$, the Schur coefficients indexed by at least $n-2$ distinct partitions each contain a monomial of maximal weight with coefficient $-1$, disproving their Schur positivity conjecture. For the $Q$-Kostka polynomials introduced by Tudose--Zabrocki (2003) as the coefficients in the Schur $Q$-expansions of the $Q$-Hall--Littlewood functions, we exhibit a two-parameter family whose lowest nonzero coefficient is $-4$. This disproves their positivity conjecture. We also disprove three further conjectures of Tudose--Zabrocki concerning parabolic positivity, monotonicity of the reversed polynomials, and monotonicity under insertion of a common part.",
+   "abs": "https://arxiv.org/abs/2612.36091",
+   "pdf": "https://arxiv.org/pdf/2612.36091"
+  },
+  {
+   "id": "2612.36961",
+   "type": "new",
+   "title": "A proof of the Norine-Thomas conjecture on minimal bricks",
+   "authors": [
+    "Xing Feng"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "A $3$-connected graph is a brick if the deletion of any two distinct vertices leaves a graph with a perfect matching. A brick $G$ is minimal if $G-e$ is not a brick for any edge $e$ of $G$. Norine and Thomas [Minimal bricks, J. Combin. Theory, Ser. B, 96 (2006), 505-513] proved that each minimal brick contains at least three vertices of degree three and made a stronger conjecture: there exists $\\alpha>0$ such that every minimal brick $G$ has at least $\\alpha|V(G)|$ cubic vertices. We confirm this conjecture by proving that every minimal brick on $n$ vertices has at least $2n/5$ vertices of degree three.",
+   "abs": "https://arxiv.org/abs/2612.36961",
+   "pdf": "https://arxiv.org/pdf/2612.36961"
+  },
+  {
+   "id": "2612.35780",
+   "type": "new",
+   "title": "The lonely runner conjecture for speeds slightly above twice the number of runners",
+   "authors": [
+    "Bogdan Dumitru",
+    "Mihai Nacu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "The lonely runner conjecture asserts that for every set $V$ of $k$ distinct positive integers there is a real number $t$ with $\\|vt\\|\\ge 1/(k+1)$ for all $v\\in V$, where $\\|x\\|$ denotes the distance from $x$ to the nearest integer. Tao proved the conjecture when every speed is at most $1.2k$. Bohman and Peng reached $2k-\\exp(C(\\log\\log k)^2)$ for large $k$, and Pomerance improved the deficit to $c(\\log k)^2$. We prove that there are absolute constants $\\epsilon>0$ and $k_0$ such that whenever $k\\ge k_0$ and every speed is at most $(2+\\epsilon)k$, a rational time satisfies the conjecture. The proof classifies the configurations near height $2k$ for which strict inequality becomes rare. If all but $o(k)$ speeds are at most $2k+2$ and the measure of times in $[0,1]$ with $\\min_{v\\in V}\\|vt\\|>1/(k+1)$ tends to zero, then $o(k)$ replacements suffice to obtain either $\\{1,\\dots,k\\}$ or $\\{2,4,\\dots,2k\\}$. We prove this stability statement by counting residues on grids on both sides of $2(k+1)$. For all sufficiently large $k$, replacing at most $\\alpha(k+1)$ speeds in either configuration preserves a lonely time if the resulting speeds are at most $7(k+1)/3$, where $\\alpha>0$ is computable. The compactness argument gives no numerical values for $\\epsilon$ or $k_0$. The main theorem and both intermediate statements have been formally verified in the Lean proof assistant.",
+   "abs": "https://arxiv.org/abs/2612.35780",
+   "pdf": "https://arxiv.org/pdf/2612.35780"
+  },
+  {
+   "id": "2612.36785",
+   "type": "new",
+   "title": "Legitimate six-colorings of large projective planes and the Alon-Füredi conjecture",
+   "authors": [
+    "Peter Sziklai"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "28 pages, 1 figure. The ancillary files include the 32-page companion paper \"Legitimate colorings of Desarguesian and translation planes\" ( this http URL ), which disproves the lower half of the conjecture, as well as verification code and certificates",
+   "abstract": "A point coloring of a projective plane is legitimate if the numbers of points of the different colors on a line determine the line. We prove that every projective plane of order $q\\ge10^{50}$ admits a legitimate six-coloring in which every line contains at least $q/100$ points of each color. There are at least $2^{1.858(q^2+q+1)}$ such colorings with labelled colors. Together with a lower bound of Alon and Füredi, the least number of colors is five or six for these orders. This proves the upper half of their conjecture in a stronger form. We use probabilistic methods and the Combinatorial Nullstellensatz.",
+   "abs": "https://arxiv.org/abs/2612.36785",
+   "pdf": "https://arxiv.org/pdf/2612.36785"
+  },
+  {
+   "id": "2612.35776",
+   "type": "new",
+   "title": "Equality in the centrally symmetric lower bound theorem",
+   "authors": [
+    "Wenle Shi",
+    "Lijie Wang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "For a $(d-1)$-dimensional simplicial complex $\\Delta$, let $g_2(\\Delta)=f_1(\\Delta)-df_0(\\Delta)+\\binom{d+1}{2}$, where $f_0(\\Delta)$ and $f_1(\\Delta)$ denote the numbers of vertices and edges of $\\Delta$, respectively. Klee, Nevo, Novik, and Zheng conjectured that every centrally symmetric normal $(d-1)$-pseudomanifold $\\Delta$ with $d\\geq4$ satisfies $g_2(\\Delta)\\geq\\binom{d}{2}-d$, with equality if and only if $\\Delta$ is the boundary complex of a centrally symmetric $d$-polytope obtained from the $d$-dimensional cross-polytope by symmetric stackings. Cruickshank, Jackson, and Tanigawa proved the inequality in this conjecture. In this paper, we establish the conjectured characterization of the equality case, thereby settling the conjecture.",
+   "abs": "https://arxiv.org/abs/2612.35776",
+   "pdf": "https://arxiv.org/pdf/2612.35776"
+  },
+  {
+   "id": "2612.37087",
+   "type": "new",
+   "title": "Directed girth in bipartite digraphs",
+   "authors": [
+    "Jiangdong Ai",
+    "Gregory Gutin",
+    "Yiming Hao",
+    "Xiangzhou Liu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "The Caccetta--Häggkvist conjecture states that every digraph of order $n$ with minimum out-degree at least $d\\ge 1$ contains a directed cycle of length at most $\\lceil n/d\\rceil$. A digraph is bipartite if its underlying graph is bipartite. We prove that every bipartite digraph $D$ of order $n$ with minimum out-degree at least $d\\ge 1$ satisfies $n\\ge g(D)\\,d$, where $g(D)$ is the length of a shortest directed cycle of $D$. No assumption is made on the orders of the two parts, and the bound is attained for every even value of $g(D)$. Hence the Caccetta--Häggkvist conjecture holds for all bipartite digraphs. This confirms a conjecture of Seymour and Spirkl on bipartite digraphs with two parts of equal order. Our proof uses a weighted counterexample of minimum order. We project two steps onto one part and bound the mass of the projection by an order estimate for digraphs of given girth, which we prove by counting the walks that return to the first few distance layers. We then compare the surpluses and the deficits of the distance layers at two complementary radii, and count pairs of vertices after excluding a set of endpoints.",
+   "abs": "https://arxiv.org/abs/2612.37087",
+   "pdf": "https://arxiv.org/pdf/2612.37087"
+  },
+  {
+   "id": "2612.37337",
+   "type": "cross",
+   "title": "The critical activity of the lattice hard-core model",
+   "authors": [
+    "Peter Keevash"
+   ],
+   "categories": [
+    "math.PR",
+    "math.CO"
+   ],
+   "primary": "math.PR",
+   "comments": "38 pages",
+   "abstract": "We prove that for every fixed $\\varepsilon>0$ and all sufficiently large $d$, the hard-core model on $\\mathbb Z^d$ has multiple Gibbs measures at every activity $\\lambda\\ge(e/2+\\varepsilon)/d$. Together with Weitz's uniqueness bound, this gives the asymptotic critical activity conjectured by Hadas and Peled.",
+   "abs": "https://arxiv.org/abs/2612.37337",
+   "pdf": "https://arxiv.org/pdf/2612.37337"
+  },
+  {
+   "id": "2612.37665",
+   "type": "new",
+   "title": "Independent sets in hypergraphs with forbidden intersections and degree bounds",
+   "authors": [
+    "Nikita Lebedev"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "62 pages. Lean 4 formal proofs and finite verification programs included as ancillary files",
+   "abstract": "If every edge of an $n$-vertex hypergraph has size $k$ and no two edges meet in exactly $\\ell$ vertices, how large an independent set must it contain? We determine the exponent of $n$ for every $1\\le\\ell<k$. For $k=6$ and $\\ell=2$ the sharp order is $n^{5/7}(\\log n)^{2/7}$. For odd $\\ell\\ge3$ and $k=2\\ell$ we disprove a conjecture of Bohman, Liu and Mubayi by attaining order $n^{\\ell/(2\\ell-1)}$. When the forbidden sizes form an interval, the exponent is given by an optimization over binary subspaces, and relaxing to polymatroids leaves the value unchanged. For every interval of at least two sizes we determine the order up to constants, including the logarithmic factor. An entropy formula covers arbitrary lists, simultaneous degree bounds and forbidden sunflower kernels. Without degree bounds, every list containing two but not one gives a logarithmic gain over the power bound. Two examples on thirteen positions separate the three optima. One disproves a conjecture of Kupavskii and Terekhov on the number of edges. With only a maximum $j$-degree bound $D$, the sharp order is $(y\\log(\\mathrm e y))^{1/(k-1)}$ for $y=n^{k-j}/D$, $2\\le j<k$ and $1\\le D\\le n^{k-j}$. We also show that the normalized minimum $j$-degree threshold for partitioning the vertices into $q$-cliques is $1-\\Theta_k((\\log q)/q^{k-1})$ as $q\\to\\infty$.",
+   "abs": "https://arxiv.org/abs/2612.37665",
+   "pdf": "https://arxiv.org/pdf/2612.37665"
+  },
+  {
+   "id": "2612.37192",
+   "type": "new",
+   "title": "Existence of incomplete block designs",
+   "authors": [
+    "Jack Allsop",
+    "Stefan Glock"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We resolve the asymptotic existence of incomplete pairwise balanced designs of any index with a single block size. As a consequence, we prove a 2016 conjecture of Dukes, Lamken, and Ling.",
+   "abs": "https://arxiv.org/abs/2612.37192",
+   "pdf": "https://arxiv.org/pdf/2612.37192"
+  },
+  {
+   "id": "2612.36592",
+   "type": "cross",
+   "title": "SMITH Is PPA-Complete",
+   "authors": [
+    "Zhengyang Liu"
+   ],
+   "categories": [
+    "cs.CC",
+    "math.CO"
+   ],
+   "primary": "cs.CC",
+   "comments": "",
+   "abstract": "Given one Hamiltonian cycle in a graph whose vertices all have odd degree, how hard is it to find another? We prove that this problem, SMITH, is PPA-complete even when all but one vertex have degree three, answering a question of Papadimitriou (1994). Our reduction takes a circuit describing a graph of maximum degree two with $k$ leaves and constructs an explicit graph with exactly $k^2$ Hamiltonian cycles, one for each ordered pair of leaves. In an intermediate graph, exactly $k$ Hamiltonian paths start at a designated vertex and end at a vertex of degree two. We force all $k$ paths to end at the same vertex, so every Hamiltonian cycle in the final graph uses the same two edges at the exceptional vertex.",
+   "abs": "https://arxiv.org/abs/2612.36592",
+   "pdf": "https://arxiv.org/pdf/2612.36592"
+  },
+  {
+   "id": "2612.36749",
+   "type": "new",
+   "title": "A disconnected flip graph for $31$ points in $\\mathbb R^4$ via toric fivefolds",
+   "authors": [
+    "Osamu Fujino",
+    "Hiroshi Sato"
+   ],
+   "categories": [
+    "math.CO",
+    "math.AG",
+    "math.MG"
+   ],
+   "primary": "math.CO",
+   "comments": "23 pages. Verification code and data: this https URL",
+   "abstract": "We construct a set of $31$ lattice points in $\\mathbb R^4$ with a disconnected flip graph, answering the four-dimensional part of a question of Santos. Both the flip graph and its induced subgraph on triangulations using all $31$ points have at least five connected components, including four $18$-dimensional cubes. Starting from Santos's rigidly oriented triangulation of the $3$-sphere, we construct a smooth complete toric fivefold that cannot be made projective by toric flips, flops, and anti-flips. This disproves the Fujino--Sato conjecture in dimension five. Our fivefold shares its $32$ rays and its anticanonical model with a smooth projective toric fivefold. Eighteen independent flops give $2^{18}$ fans, from which we construct triangulations of the $31$ points. We show that every geometric flip from any of these triangulations induces an elementary contraction of the corresponding fivefold. By classifying all such contractions, we prove that these triangulations form an entire connected component of the flip graph.",
+   "abs": "https://arxiv.org/abs/2612.36749",
+   "pdf": "https://arxiv.org/pdf/2612.36749"
+  },
+  {
+   "id": "2612.37165",
+   "type": "new",
+   "title": "A proof of the Häggkvist--Jackson conjecture on long cycles",
+   "authors": [
+    "Weihua He",
+    "Xia Li",
+    "Weihua Yang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "In 1985, Häggkvist and Jackson proposed a strengthening of Woodall's conjecture on long cycles in 2-connected graphs. We prove their conjecture that every 2-connected graph of order n with at least max{2k-1,(n+k+2)/2} vertices of degree at least k contains a cycle of length at least min{n,2k}.",
+   "abs": "https://arxiv.org/abs/2612.37165",
+   "pdf": "https://arxiv.org/pdf/2612.37165"
+  },
+  {
+   "id": "2612.36405",
+   "type": "new",
+   "title": "Exact minimum codegree thresholds for Steiner triple systems in 3-uniform hypergraphs",
+   "authors": [
+    "Menglong Zhang",
+    "Gennian Ge"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "A Steiner triple system (STS($n$)) is a collection of $3$-element subsets of $n$ vertices such that every pair of vertices is contained in exactly one subset. This paper proves that for all sufficiently large $n\\equiv1,3\\pmod6$, if $H$ is a $3$-uniform hypergraph on $n$ vertices with minimum codegree $\\delta_2(H)\\geq \\frac{3n}{4}-2$, then $H$ contains an STS($n$). This resolves a conjecture posed by Lee [SIAM J. Discrete Math., 39 (2025) 657--680]. Moreover, this paper refines the construction of Lee and shows that the bound $\\frac{3n}{4}-2$ is sharp.",
+   "abs": "https://arxiv.org/abs/2612.36405",
+   "pdf": "https://arxiv.org/pdf/2612.36405"
+  },
+  {
+   "id": "2612.36080",
+   "type": "new",
+   "title": "A proof of the Average Degree Conjecture for edge-$Δ$-critical multigraphs",
+   "authors": [
+    "Guantao Chen",
+    "Yuying Ma",
+    "Yimo Su",
+    "Shengze Wang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "13 pages",
+   "abstract": "Let $G$ be a loopless multigraph with maximum degree $\\Delta(G)$ and chromatic index $\\chi'(G)$. We call $G$ \\emph{edge-$\\Delta$-critical} if $\\Delta(G)=\\Delta$, $\\chi'(G)=\\Delta+1$, and $\\chi'(H) \\le \\Delta$ for every proper subgraph $H$ of $G$. We prove that every edge-$\\Delta$-critical multigraph $G$ with $\\Delta\\geq 2$ has average degree at least $(2\\Delta+2)/3$, confirming a conjecture we previously proposed. This bound is best possible.",
+   "abs": "https://arxiv.org/abs/2612.36080",
+   "pdf": "https://arxiv.org/pdf/2612.36080"
+  },
+  {
+   "id": "2612.37345",
+   "type": "cross",
+   "title": "Shattering, Stars, and Thresholds",
+   "authors": [
+    "Steve Hanneke",
+    "Amirreza Shaeiri"
+   ],
+   "categories": [
+    "cs.LG",
+    "math.CO",
+    "stat.ML"
+   ],
+   "primary": "cs.LG",
+   "comments": "",
+   "abstract": "We prove that every finite binary concept class of VC dimension $d$, star number $\\mathfrak{s}$, and threshold dimension $\\mathfrak{t}$ has at most $(2+\\mathfrak{s}+\\mathfrak{t})^{O(d)}$ concepts, and that the linear dependence on $d$ in the exponent cannot be improved. These three parameters are tied to PAC, active, and online learning, respectively. On a domain of $m$ points, both $\\mathfrak{s}$ and $\\mathfrak{t}$ are at most $m$, so we recover the polynomial growth in the Sauer-Shelah-Perles Lemma. However, our bound goes further by extending the lemma to infinite domains and giving improved bounds for classes with more structure. Our bound is equivalent to a Ramsey theorem for bipartite graphs of bounded VC dimension on one side, which sharpens the polynomial bound of Hons (2026). Moreover, by adapting our proof technique, we determine the Erdős-Hajnal exponent of graphs of VC dimension $d$ to be $\\Theta(1/d)$, improving the lower bounds of Nguyen et al. (2025) and Sun et al. (2026). For these graphs, we also obtain the optimal dependence on the VC dimension in polynomial versions of the theorems of Rödl and Nikiforov, both closely connected to the Erdős-Hajnal conjecture. Finally, our cardinality bound proves a conjecture of Balogh and Bollobás (2005) on unavoidable traces, improving the bound of Anstee and Lu (2014).",
+   "abs": "https://arxiv.org/abs/2612.37345",
+   "pdf": "https://arxiv.org/pdf/2612.37345"
+  },
+  {
+   "id": "2612.35545",
+   "type": "cross",
+   "title": "List 3-coloring graphs with no induced path on nine vertices",
+   "authors": [
+    "Shenwei Huang",
+    "Yidong Zhou"
+   ],
+   "categories": [
+    "cs.DM",
+    "math.CO"
+   ],
+   "primary": "cs.DM",
+   "comments": "",
+   "abstract": "We give a deterministic polynomial-time algorithm that decides whether a graph with no induced path on nine vertices admits a proper coloring from prescribed subsets of three colors. The algorithm constructs such a coloring whenever one exists. In particular, ordinary $3$-coloring is polynomial-time solvable on $P_9$-free graphs.",
+   "abs": "https://arxiv.org/abs/2612.35545",
+   "pdf": "https://arxiv.org/pdf/2612.35545"
+  },
+  {
+   "id": "2612.37321",
+   "type": "new",
+   "title": "The Erdős--Szekeres conjecture up to a polynomial factor",
+   "authors": [
+    "Yifan Hu",
+    "Guokuan Shao",
+    "Guozhen Shen"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "41 pages, 4 figures",
+   "abstract": "Let $\\mathrm{ES}(n)$ denote the smallest integer such that every set of $\\mathrm{ES}(n)$ points in the plane in general position contains $n$ points in convex position. Erdős and Szekeres conjectured in 1935 that $\\mathrm{ES}(n)=2^{n-2}+1$ and proved the corresponding lower bound in 1960. In this article, we prove that \\[ \\mathrm{ES}(n)\\leqslant2^{n+O(\\log n)}, \\] thereby establishing the conjecture up to a polynomial factor.",
+   "abs": "https://arxiv.org/abs/2612.37321",
+   "pdf": "https://arxiv.org/pdf/2612.37321"
+  },
+  {
+   "id": "2612.37189",
+   "type": "new",
+   "title": "A family of counterexamples to the Lovasz Plummer conjecture with minimum degree at least 4",
+   "authors": [
+    "Cheng Zhao",
+    "Lei Zhang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "In 1986, Lovasz and Plummer proposed the Lovasz--Plummer conjecture in their monograph \\textit{Matching Theory} [Ann. Discrete Math. 29 (1986)] : for every fixed integer $r\\geq3$, the number of perfect matchings in an $r$-regular matching-covered graph admits a uniform exponential lower bound of the number of vertices. The cubic case of this conjecture was settled by Esperet et al. [Adv. Math. 227 (2011), 1646--1664]. In this paper, we construct counterexamples for every $r\\geq 4$. Specifically, for every fixed integer $r\\geq 4$, we construct a sequence of $r$-regular simple matching-covered graphs $G_m$ whose orders tend to infinity and whose numbers of perfect matchings satisfy $M(G_m)=\\exp\\!\\left(\\Theta_r\\!\\left(\\sqrt{|V(G_m)|}\\right)\\right)$. Thus, for $r\\geq 4$, such a uniform exponential lower bound does not hold for all $r$-regular matching-covered graphs.",
+   "abs": "https://arxiv.org/abs/2612.37189",
+   "pdf": "https://arxiv.org/pdf/2612.37189"
+  },
+  {
+   "id": "2612.36673",
+   "type": "new",
+   "title": "Breaking the square-root barrier for Paley cliques and bilinear character sums",
+   "authors": [
+    "Albert Cochrane"
+   ],
+   "categories": [
+    "math.CO",
+    "math.NT"
+   ],
+   "primary": "math.CO",
+   "comments": "10 pages",
+   "abstract": "We prove that the clique number of the Paley graph $G_p$ is $O(p^{2/5})$. The same argument gives $\\bigl|\\sum_{a\\in A,\\,b\\in B}\\chi(a+b)\\bigr|<|A||B|$ for every nontrivial multiplicative character $\\chi$ of $\\mathbb F_p$ and all $A,B\\subseteq\\mathbb F_p$ with $|A|,|B|\\ge Cp^{2/5}$, where $C$ is absolute.",
+   "abs": "https://arxiv.org/abs/2612.36673",
+   "pdf": "https://arxiv.org/pdf/2612.36673"
+  },
+  {
+   "id": "2612.36586",
+   "type": "new",
+   "title": "The Bermond-Thomassen conjecture for sufficiently large $k$",
+   "authors": [
+    "Jiangdong Ai",
+    "Xiangjie Yi"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "36 pages",
+   "abstract": "Let $f(k)$ be the least integer $d$ such that every digraph with minimum out-degree at least $d$ contains $k$ vertex-disjoint directed cycles. We prove that $f(k)=2k-1$ for every $k\\ge10^{9000}$. This confirms the Bermond--Thomassen conjecture for all sufficiently large $k$. We also prove that every digraph with minimum out-degree $d\\ge1$ has a fractional packing of directed cycles of total weight at least $(d+1)/2$, which is best possible. Our proof uses a quantitative form of this fractional bound, a potential function on the out-neighbourhoods that controls the successive deletion of cycles, and an exchange argument for systems of vertex-disjoint paths.",
+   "abs": "https://arxiv.org/abs/2612.36586",
+   "pdf": "https://arxiv.org/pdf/2612.36586"
+  }
+ ],
+ "surveys": [
+  {
+   "id": "2612.36018",
+   "type": "new",
+   "title": "Quadratic Reciprocity from Discrete Walks on Paley Graphs",
+   "authors": [
+    "Carlos Cadavid",
+    "Juan D. Vélez"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "4 pages, expository note",
+   "abstract": "Let $p$ and $q$ be distinct odd primes. We count walks of length $q$ on the additive group of the field with $p$ elements, allowing each increment to be any nonzero square. Modulo $q$, cyclic rotation of the increments reduces the count to walks with a constant increment. A second calculation uses the square of the quadratic character matrix. Comparing the two counts for walks from $0$ to $1$ gives quadratic reciprocity. The argument treats Paley graphs and Paley tournaments uniformly and requires no evaluation of a Gauss sum.",
+   "abs": "https://arxiv.org/abs/2612.36018",
+   "pdf": "https://arxiv.org/pdf/2612.36018"
+  },
+  {
+   "id": "2612.37684",
+   "type": "cross",
+   "title": "From Markov's inequality to Schur's inequality",
+   "authors": [
+    "Tomasz Beberok"
+   ],
+   "categories": [
+    "math.AP",
+    "math.CO"
+   ],
+   "primary": "math.AP",
+   "comments": "The author is grateful to Paul Nevai and Tamás Erdélyi for their stimulating correspondence on this problem",
+   "abstract": "Paul~Nevai asked whether Schur's inequality can be deduced from Markov's inequality by an elementary argument independent of the proofs of Schur's and Bernstein's inequalities. In this note we show that, for each fixed $n \\ge 1$, Markov's inequality for polynomials of degree at most $n$ implies Schur's inequality with constant $n$ for polynomials of degree at most $n - 1$. As a consequence, we obtain an elementary proof of the equivalence of the three inequalities.",
+   "abs": "https://arxiv.org/abs/2612.37684",
+   "pdf": "https://arxiv.org/pdf/2612.37684"
+  }
+ ],
+ "listed_new": 84,
+ "listed_cross": 37
+}
