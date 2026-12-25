@@ -1,0 +1,577 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T07:04:00Z",
+ "status": "final",
+ "source": "https://arxiv.org/list/math.CO/new",
+ "screened": 110,
+ "screened_new": 81,
+ "screened_cross": 29,
+ "scored": 110,
+ "shown": 30,
+ "order": "random",
+ "papers": [
+  {
+   "id": "2612.39750",
+   "type": "new",
+   "title": "Tight examples for the Szemerédi--Trotter theorem",
+   "authors": [
+    "József Solymosi",
+    "Jonathan Tidor"
+   ],
+   "categories": [
+    "math.CO",
+    "math.MG"
+   ],
+   "primary": "math.CO",
+   "comments": "11 pages",
+   "abstract": "We give a simple construction of $n$ points and $n$ lines in the plane with $\\Theta(n^{4/3})$ incidences. This configuration is symmetric under point-line duality and, unlike previous constructions, the point set cannot be written as a Cartesian product. We show this in a strong sense: any Cartesian product of size $n$ intersects the point set in at most $n^{5/6+o(1)}$ points, even after applying a projective transformation. We show that this construction is part of a 2-dimensional family of tight examples for the Szemerédi--Trotter theorem. This family interpolates between Erdős's construction, Elekes's construction, and this new symmetric construction. We also show that there is an analogous family of tight examples defined over each algebraic number field with a real embedding. Inspired by these constructions, we state a precise conjecture that describes the structure of configurations of $n$ points and $m$ lines with $\\Theta(n^{2/3}m^{2/3})$ incidences. Very recently this structural conjecture was resolved by AI.",
+   "abs": "https://arxiv.org/abs/2612.39750",
+   "pdf": "https://arxiv.org/pdf/2612.39750"
+  },
+  {
+   "id": "2612.38255",
+   "type": "new",
+   "title": "Minimally 1-tough graphs of minimum degree three",
+   "authors": [
+    "Liang Luo",
+    "Baoyindureng Wu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "20 pages",
+   "abstract": "Kriesell conjectured that every minimally 1-tough graph has a vertex of degree two. We give a deterministic construction of counterexamples. For each prime \\(q>10^{36}\\), we construct a finite simple graph with toughness one, minimum degree three and vertex connectivity three. Deleting any edge lowers its toughness.",
+   "abs": "https://arxiv.org/abs/2612.38255",
+   "pdf": "https://arxiv.org/pdf/2612.38255"
+  },
+  {
+   "id": "2612.39609",
+   "type": "new",
+   "title": "Minimal counterexamples to the Everett--Reed and Hougardy conjectures",
+   "authors": [
+    "Hidefumi Ohsugi",
+    "Akiyoshi Tsuchiya"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "23 pages, 3 figures",
+   "abstract": "We construct an infinite family of minimal counterexamples to both the Everett--Reed conjecture on perfect contractility and Hougardy's conjecture on strict quasi-parity. More precisely, for every $n\\ge3$, we exhibit a graph $G_n$ on $8n$ vertices that contains an induced claw but no odd hole, no antihole of length at least five and no odd prism. Although $G_n$ has no even pair, every proper induced subgraph of $G_n$ is perfectly contractile. Moreover, we obtain more than $2^n/n$ pairwise nonisomorphic graphs on $8n$ vertices with these properties. Every perfectly contractile graph is a strict quasi-parity graph, but the converse is known to be false. By splitting vertices of $G_n$, we show that the Everett--Reed conjecture fails even for strict quasi-parity graphs. For every $m\\ge25$, we obtain a minimal counterexample in this class on $m$ vertices. We also show that perfect contractility need not be preserved under vertex replication. Furthermore, we disprove several conjectures of Maffray and of Linhares Sales concerning even pairs and graph decompositions. Finally, the graphs $G_n$ give negative answers to two questions of Reed about skew-partitions.",
+   "abs": "https://arxiv.org/abs/2612.39609",
+   "pdf": "https://arxiv.org/pdf/2612.39609"
+  },
+  {
+   "id": "2612.38174",
+   "type": "new",
+   "title": "A deterministic polynomial time algorithm for generic rigidity in 3 dimensions",
+   "authors": [
+    "Josse van Dobben de Bruyn",
+    "Mykhaylo Tyomkyn"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.CC",
+    "math.RA"
+   ],
+   "primary": "math.CO",
+   "comments": "5 pages",
+   "abstract": "We give a deterministic polynomial-time algorithm for deciding generic rigidity in three dimensions, resolving a problem that goes back to Maxwell in 1864.",
+   "abs": "https://arxiv.org/abs/2612.38174",
+   "pdf": "https://arxiv.org/pdf/2612.38174"
+  },
+  {
+   "id": "2612.39184",
+   "type": "new",
+   "title": "An improved bounding function for odd-hole-free graphs",
+   "authors": [
+    "Ran Chen",
+    "Qiming Hu",
+    "Di Wu",
+    "Baogang Xu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "A hole is an induced cycle of length at least four. A graph is odd-hole-free if it has no hole of odd length. For a graph $G$, let $\\chi(G)$ and $\\omega(G)$ denote its chromatic number and clique number, respectively. In this paper, we prove that every odd-hole-free graph $G$ satisfies $\\chi(G)\\leq 2^{4\\omega(G)(\\log_2\\omega(G))^2}$. This improves the doubly exponential bound of Scott and Seymour. We also prove the following result. Let $A$ and $B$ be disjoint vertex sets in an odd-hole-free graph $G$, and let $k=\\omega(A)\\geq1$. Suppose that each vertex of $B$ has a neighbor in $A$ and that every induced path with nonadjacent ends in $A$ and all internal vertices in $B$ has even length. Then $B$ can be partitioned into at most $k^{2\\log_2 k+2}$ sets such that every nonempty clique in each set has a common neighbor in $A$.",
+   "abs": "https://arxiv.org/abs/2612.39184",
+   "pdf": "https://arxiv.org/pdf/2612.39184"
+  },
+  {
+   "id": "2612.39569",
+   "type": "new",
+   "title": "Maximum Cuts and Judicious Bipartitions of 3-Uniform Hypergraphs",
+   "authors": [
+    "Zhanping Yang",
+    "Qinghou Zeng"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Bollobás and Scott conjectured that, apart from finitely many exceptions, every $3$-uniform hypergraph with $m$ edges has a bipartition in which each part contains at most $m/8$ edges. In this paper, we prove a stronger result that, for sufficiently large $m$, every $3$-uniform hypergraph with $m$ edges has a bipartition in which each part contains at most $m/8-(\\sqrt[3]{6}/16-o(1))m^{1/3}$ edges. This is asymptotically best possible, as shown by $K_{2k+1}^{(3)}$. We obtain this result by extending a theorem of Alon, Bollobás, Krivelevich and Sudakov on judicious bipartitions of graphs with large cuts to $3$-uniform hypergraphs, which also answers a question of Scott.",
+   "abs": "https://arxiv.org/abs/2612.39569",
+   "pdf": "https://arxiv.org/pdf/2612.39569"
+  },
+  {
+   "id": "2612.38344",
+   "type": "new",
+   "title": "Complete tripartite factors in graphs with small independence number",
+   "authors": [
+    "Jinze Hu",
+    "Zhen Liu",
+    "Menghan Ma"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $H=K_{r,s,t}$, where $3\\le r\\le s\\le t$, and put $h=r+s+t$. We prove that for every $\\varepsilon>0$ there is an $\\alpha>0$ such that every sufficiently large graph $G$ of order $n$ divisible by $h$ has an $H$-factor provided that $\\alpha(G)\\le\\alpha n$ and $\\delta(G)\\ge\\bigl(\\frac12+\\frac{r-2}{2h}+\\varepsilon\\bigr)n$. This sharp bound confirms the conjecture of Chen, Han, Wang and Yang for $r\\ge3$. Together with the known case $r\\le2$, it settles the problem for all complete tripartite graphs.",
+   "abs": "https://arxiv.org/abs/2612.38344",
+   "pdf": "https://arxiv.org/pdf/2612.38344"
+  },
+  {
+   "id": "2612.38355",
+   "type": "new",
+   "title": "Minimal spectral radius of maximal planar graphs--I",
+   "authors": [
+    "Zhenzhen Lou",
+    "Suil O",
+    "Mingqing Zhai"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $\\rho(n)$ be the minimum spectral radius of an $n$-vertex maximal planar graph. We show that \\[ \\rho(n)=6-\\frac{40\\pi\\sqrt3}{n\\log n} +O\\!\\Big(\\frac{1}{n(\\log n)^2}\\Big). \\] For all sufficiently large $n$, every minimizer has exactly twelve vertices of degree five and all other vertices of degree six; hence its planar dual is a fullerene. Any two five-valent vertices are at graph distance at least $a\\sqrt n$. Both conclusions also hold for any $n$-vertex maximal planar graph whose spectral radius is within $\\epsilon/[n(\\log n)^2]$ of the minimum, where $a,\\epsilon>0$ are absolute constants. We first show that the vertices of degree different from six form twelve well-separated clusters in any graph sufficiently close to the minimum. A potential on the triangular lattice gives the leading constant and the Perron vector estimates needed to replace each cluster by a single five-valent vertex. We then restore the order by transferring vertex values between two nearby triangulations.",
+   "abs": "https://arxiv.org/abs/2612.38355",
+   "pdf": "https://arxiv.org/pdf/2612.38355"
+  },
+  {
+   "id": "2612.39264",
+   "type": "new",
+   "title": "A proof of the Lovász--Simonovits conjecture",
+   "authors": [
+    "Jianfeng Hou",
+    "Caiyun Hu",
+    "Hezhi Wang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We prove the Lovász--Simonovits conjecture and characterise all extremal graphs. This determines the minimum number of $r$-cliques in an $n$-vertex graph with $e$ edges for every $n$ when $r=3$ and for all sufficiently large $n$ when $r\\geq 4$ is fixed. We also extend both results to a range of growing clique orders. Our proof combines a sharp inequality for independent triples in the complement with estimates for the higher-order logarithmic coefficients of its independence polynomial.",
+   "abs": "https://arxiv.org/abs/2612.39264",
+   "pdf": "https://arxiv.org/pdf/2612.39264"
+  },
+  {
+   "id": "2612.38780",
+   "type": "new",
+   "title": "Improving de Caen's Bound for Turán Systems via Poisson Insertion",
+   "authors": [
+    "Jae Oh Woo"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.DM",
+    "math.PR"
+   ],
+   "primary": "math.CO",
+   "comments": "25 pages, 1 figure. Formal verification in Lean 4 and computational certificates available at this https URL",
+   "abstract": "In 1983 de Caen established a general lower bound for Turán systems. We improve its leading constant for every fixed uniformity $r \\geq 3$. Let $T(n,a+1,r)$ denote the minimum number of edges in an $r$-uniform hypergraph on $n$ vertices with independence number at most $a$, and write $T(n,a+1,r)=(t_*(r)+o(1))n^r a^{1-r}$ as $a\\to\\infty$ and $n/a\\to\\infty$. De Caen's bound gives $t_*(r)\\geq 1/r$. We prove $t_*(r)\\geq 1/[r(1-\\varepsilon_r)]$, where $\\varepsilon_r=(4r)^{-6(r-1)}/[8(r-1)!]$, and for triples the stronger bound $t_*(3)\\geq 12500/35907>0.34812$. Our approach studies a Poisson sample conditioned to contain no forbidden edge. An exact differential identity decomposes the decrease of a normalized insertion failure probability into two nonnegative contributions, a repair deficit and the residual variance after linear regression on the sample size. By examining a typical forbidden edge, we show that either large codegrees suppress insertion or disjoint obstructions force a positive repair deficit. This yields the general improvement without any assumption on the codegrees of the original hypergraph. For triples, a second-order insertion identity further exploits the variance term. We also determine the limiting insertion probability in the dilute-codegree regime for subcritical activity. The finite bounds, including the rational certificate for triples, are formally verified in Lean 4.",
+   "abs": "https://arxiv.org/abs/2612.38780",
+   "pdf": "https://arxiv.org/pdf/2612.38780"
+  },
+  {
+   "id": "2612.39746",
+   "type": "new",
+   "title": "An asymptotically tight bound on the defect in the list version of Hadwiger's conjecture",
+   "authors": [
+    "Yangyan Gu",
+    "Rongxing Xu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "52 pages",
+   "abstract": "A coloring has defect at most $d$ if each vertex has at most $d$ neighbors of its own color. For an integer $t\\ge2$, let $\\lambda(t)$ be the least integer $d$ such that every $K_{t+1}$-minor-free graph has a $t$-coloring of defect at most $d$. Define $\\lambda_\\ell(t)$ analogously, requiring each vertex to receive a color from an arbitrary list of $t$ colors assigned to it. Clearly, $\\lambda(t)\\le\\lambda_\\ell(t)$. Edwards, Kang, Kim, Oum and Seymour \\hyperlink{cite.EKKOS2015}{\\mbox{[\\emph{SIAM J. Discrete Math.}, 2015]}} proved that $\\lambda(t)=O(t^2\\ln t)$. Their proof also gives $\\lambda_\\ell(t)=O(t^2\\ln t)$. For ordinary coloring, van den Heuvel and Wood \\hyperlink{cite.HW2018}{\\mbox{[\\emph{J. Lond. Math. Soc.}, 2018]}} improved the bound to $\\lambda(t)\\le t-1$ for $t\\ge3$. We prove that \\[ \\lambda_\\ell(t)=(1+o(1))\\frac{\\ln t}{\\ln\\ln t}. \\] For all sufficiently large $t$, this also improves the upper bound on $\\lambda(t)$.",
+   "abs": "https://arxiv.org/abs/2612.39746",
+   "pdf": "https://arxiv.org/pdf/2612.39746"
+  },
+  {
+   "id": "2612.39308",
+   "type": "new",
+   "title": "Counting three-term progressions with binary differences",
+   "authors": [
+    "Simone Costa"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We answer the second question in Green's Problem 17. For fixed $\\alpha>0$ and all sufficiently large $n$, every subset of $\\mathbb{F}_3^n$ of density at least $\\alpha$ contains $\\gg_\\alpha 6^n$ three-term arithmetic progressions with a nonzero common difference in $\\{0,1\\}^n$. We use Manuja's proof of the Gaussian counting conjecture of Bhangale, Khot, Liu and Minzer. The reduction to the Gaussian estimate uses a global inverse theorem and an invariance argument.",
+   "abs": "https://arxiv.org/abs/2612.39308",
+   "pdf": "https://arxiv.org/pdf/2612.39308"
+  },
+  {
+   "id": "2612.38920",
+   "type": "new",
+   "title": "A two-relation inequality and Sullivan's second neighbourhood conjecture",
+   "authors": [
+    "Jionghua Chang",
+    "Yaokun Feng",
+    "Yueyue Zhao"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "21 pages, 1 figures",
+   "abstract": "For a vertex $v$ of an oriented graph, let $N^{-}(v)$ be the set of in-neighbours of $v$ and let $N^{++}(v)$ be the set of vertices at distance exactly two from $v$. We prove that every oriented graph has a vertex $v$ with $|N^{++}(v)|\\ge |N^{-}(v)|$. This confirms a conjecture of Sullivan. More generally, let $A$ and $B$ be reflexive relations on a finite set $V$ such that there are no distinct $i,j\\in V$ with $iAj$ and $jBi$, and let $C=AB\\cup BA$. We prove that some $i\\in V$ satisfies $|C(i)|+1\\ge |A(i)|+|B(i)|$, and that the same holds with nonnegative weights on $V$. This confirms two conjectures of Lim. Our proof uses a counterexample with the fewest pairs, Hall's theorem, a counting argument over the field with two elements, Rado's theorem on independent transversals, and an alternating trace form on pairs of matrices.",
+   "abs": "https://arxiv.org/abs/2612.38920",
+   "pdf": "https://arxiv.org/pdf/2612.38920"
+  },
+  {
+   "id": "2612.37998",
+   "type": "new",
+   "title": "Chromatic symmetric functions of claw-free, net-free graphs",
+   "authors": [
+    "Adithya Prabha",
+    "Yash Pattekar"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "62 pages. Lean 4 formalization: this https URL",
+   "abstract": "Foley, Hoàng and Merkel conjectured that every graph with no induced claw and no induced net has an $e$-positive chromatic symmetric function. We prove this for graphs of independence number at most three, by a weighted insertion on heaps. We also show that a connected graph in the class with independence number at least four is a proper circular arc graph or has a homogeneous pair of cliques that contains an induced four-cycle. An averaging identity for such pairs then reduces the conjecture to a theorem in a recent preprint of Vailaya, that proper circular arc graphs are $e$-positive. A proof of the full statement in Lean 4 imports his formalization of that theorem.",
+   "abs": "https://arxiv.org/abs/2612.37998",
+   "pdf": "https://arxiv.org/pdf/2612.37998"
+  },
+  {
+   "id": "2612.39535",
+   "type": "new",
+   "title": "A partition proof of the Borodin-Kostochka conjecture",
+   "authors": [
+    "Brian Rabern",
+    "Chris Vlessis"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "35 pages, 2 figures. Appendix C gives a four-page proof skeleton. Links to both Lean 4 proofs are included",
+   "abstract": "We give a proof, formalized in Lean 4, that every finite simple graph $G$ with $\\Delta(G)\\ge 9$ satisfies $\\chi(G)\\le\\max\\{\\omega(G),\\Delta(G)-1\\}$. The main step is to partition a $K_9$-free graph of maximum degree at most nine into two $4$-colorable subgraphs. We do this by exchanging vertices between the parts. We choose the exchanges so that a return to an earlier $5$-critical subgraph would give an edge cut of size at most three in another $5$-critical graph. The exceptional case reduces to a list coloring problem on eleven vertices. We obtained our first Lean proof independently of Wang. The proof given here combines ideas from his endgame with ours.",
+   "abs": "https://arxiv.org/abs/2612.39535",
+   "pdf": "https://arxiv.org/pdf/2612.39535"
+  },
+  {
+   "id": "2612.38451",
+   "type": "new",
+   "title": "A proof of Tao's conjecture on sum-difference exponents and rational complexity",
+   "authors": [
+    "Eric Li"
+   ],
+   "categories": [
+    "math.CO",
+    "math.NT"
+   ],
+   "primary": "math.CO",
+   "comments": "13 pages, 1 figure. The results have been formally verified in Lean. Formalisation: this https URL",
+   "abstract": "We prove the conjecture following (1.7) in Tao's paper on sum-difference exponents for boundedly many slopes. Suppose the projections $x+ry$ of a finite set of rational pairs have at most $N$ values each for $r$ in a set $R$ consisting of $0,1,\\infty$ and $k$ additional rational slopes, where the projection at infinity is $y$. For $s\\in\\mathbb{Q}\\setminus R$, let $\\mathrm{SD}(R;s)$ be the least exponent $\\sigma$ for which $x+sy$ always takes at most $N^\\sigma$ values. We prove $2-\\mathrm{SD}(R;s)\\asymp_k 1/D$, where $D$ measures the degree and coefficient size needed to express $s$ as a quotient of integer polynomials in the additional slopes. The main step is an interpolation inequality. We encode many independent elements of a difference set in the coefficients of one polynomial, so that the cost of sampling the polynomial is shared among them. For the reverse estimate, comparing sets of polynomial values at two nearby degrees removes a logarithmic loss. Examples show why the lower bound must depend on $k$. The results of this paper have been formally verified in Lean.",
+   "abs": "https://arxiv.org/abs/2612.38451",
+   "pdf": "https://arxiv.org/pdf/2612.38451"
+  },
+  {
+   "id": "2612.39394",
+   "type": "new",
+   "title": "Hypergraph Hamilton decompositions",
+   "authors": [
+    "Richard Lang",
+    "Simón Piga",
+    "Nicolás Sanhueza-Matamala"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "77 pages",
+   "abstract": "We extend Walecki's theorem to hypergraphs by decomposing every large enough complete $k$-uniform hypergraph into Hamilton $\\ell$-cycles whenever the necessary divisibility conditions are met.",
+   "abs": "https://arxiv.org/abs/2612.39394",
+   "pdf": "https://arxiv.org/pdf/2612.39394"
+  },
+  {
+   "id": "2612.38388",
+   "type": "new",
+   "title": "Nowhere-zero $3$-flows in $6$-edge-connected signed graphs",
+   "authors": [
+    "You Lu",
+    "Zhenyu Tian",
+    "Yezhou Wu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Wu et al. [\\emph{SIAM Journal on Discrete Mathematics}, 28 (2014), 1628--1637] conjectured that every $5$-edge-connected flow-admissible signed graph admits a nowhere-zero $3$-flow. Tutte's $3$-flow conjecture follows as a special case by taking all edges to be positive. Wu et al. confirmed their conjecture for $8$-edge-connected signed graphs. In this paper, we lower this bound from $8$ to $6$ by proving that every $6$-edge-connected flow-admissible signed graph admits a nowhere-zero $3$-flow.",
+   "abs": "https://arxiv.org/abs/2612.38388",
+   "pdf": "https://arxiv.org/pdf/2612.38388"
+  },
+  {
+   "id": "2612.39642",
+   "type": "new",
+   "title": "Conway's thrackle conjecture: an upper bound of $6n/5$",
+   "authors": [
+    "Ivan Filković"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "24 pages, 10 figures. Computer-assisted proof with partial formalization in Lean 4. Builds on arXiv:2612.01414",
+   "abstract": "A thrackle is a drawing of a graph in the plane in which every two edges meet exactly once, either at a common endpoint or at a proper crossing. Conway conjectured that a thrackleable graph has at most as many edges as vertices. We prove with computer assistance that two even cycles sharing a single vertex cannot be thrackled if the sum of their lengths is at most $22$. Beyond the earlier verification of Conway's conjecture through $16$ vertices, this requires excluding eight figure-eights on $17$, $19$ and $21$ vertices. We encode necessary conditions on their crossing patterns as Boolean formulae and check LRAT refutations with a streaming checker whose soundness, together with that of the encoder, is formalized in Lean 4; the checks themselves run as compiled code. Woodall's path doubling then restricts how short faces of the parity embedding can meet and how closely they can lie. A face-only discharging argument yields $m\\le\\lfloor 6(n-1)/5\\rfloor$ for every thrackleable graph with $n\\ge6$ vertices and $m$ edges, and $m\\le\\lfloor 6(n-2)/5\\rfloor$ for bipartite thrackleable graphs with $n\\ge12$. The leading coefficient $6/5$ improves on the recently reported $29/24$ and is best possible for the face inequalities used in the proof.",
+   "abs": "https://arxiv.org/abs/2612.39642",
+   "pdf": "https://arxiv.org/pdf/2612.39642"
+  },
+  {
+   "id": "2612.38884",
+   "type": "new",
+   "title": "2-factor Hamiltonian cubic bipartite graphs",
+   "authors": [
+    "Rong-Xia Hao",
+    "Jianbing Liu",
+    "Yilun Luo",
+    "Chenhao Zha"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "A graph is $2$-factor Hamiltonian if every $2$-factor is a Hamilton cycle. Funk et al.~[\\emph{Journal of Combinatorial Theory, Series B} \\textbf{87} (2003), 138--144] conjectured that every nonempty cubic bipartite graph with this property is isomorphic to $K_{3,3}$, the Heawood graph or a graph obtained from copies of these two graphs by repeated star products. In this paper, we prove their conjecture. We also show that every such graph has girth at most six.",
+   "abs": "https://arxiv.org/abs/2612.38884",
+   "pdf": "https://arxiv.org/pdf/2612.38884"
+  },
+  {
+   "id": "2612.37824",
+   "type": "cross",
+   "title": "The optimal diameter bound for partitioning three-dimensional sets into six parts",
+   "authors": [
+    "Alexander Tolmachev"
+   ],
+   "categories": [
+    "math.MG",
+    "math.CO"
+   ],
+   "primary": "math.MG",
+   "comments": "14 pages, 3 figures",
+   "abstract": "We prove that every set of diameter $D>0$ in $\\mathbb{R}^3$ can be partitioned into at most six parts, each of diameter at most $D\\sqrt{2/3}$. Together with Heppes's 1998 theorem for the sphere, this gives $d_{3,6}=\\sqrt{2/3}$. To our knowledge, this is the first exact value of $d_{3,k}$ for arbitrary subsets of $\\mathbb{R}^3$ in the nontrivial range $k\\ge4$. We introduce a rule for cutting the edges of an enclosing regular octahedron using twelve support values of the set. Only the edges of two regular tetrahedra formed by the face centres can realize the bound. By rotating the tetrahedra independently, we show that every compact extremal set contains eight caps of a fixed positive angular radius on one sphere, centred at the vertices of an inscribed cube. For sets of at most $N$ points the optimal factor is $\\sqrt{2/3}-\\Theta(N^{-1/2})$. For both the sphere and the solid ball, the largest open cap whose removal preserves the bound has angular radius $\\arccos(5/(3\\sqrt3))\\approx15.79^\\circ$.",
+   "abs": "https://arxiv.org/abs/2612.37824",
+   "pdf": "https://arxiv.org/pdf/2612.37824"
+  },
+  {
+   "id": "2612.38543",
+   "type": "new",
+   "title": "A proof of the Faudree--Lehel conjecture",
+   "authors": [
+    "Kecai Deng"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "12 pages",
+   "abstract": "The irregularity strength $s(G)$ is the least positive integer $k$ for which the edges of $G$ can be assigned weights in $\\{1,\\ldots,k\\}$ so that all weighted degrees are distinct. We prove that $s(G)\\le n/d+C$ for every $d$-regular graph $G$ of order $n$ with $d\\ge2$, where $C$ is an absolute constant. This confirms the conjecture of Faudree and Lehel. A key ingredient is a sharp estimate of order $\\sqrt m$ for the expected maximum deviation of cumulative degree counts on $m$ prescribed vertices of $G$ in the random subgraph model of Frieze, Gould, Karoński and Pfender.",
+   "abs": "https://arxiv.org/abs/2612.38543",
+   "pdf": "https://arxiv.org/pdf/2612.38543"
+  },
+  {
+   "id": "2612.38967",
+   "type": "new",
+   "title": "Rainbow Independent Sets in Cycles and Graphs of Maximum Degree Two",
+   "authors": [
+    "Xinmin Hou",
+    "Tongchang Miao"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "9 pages, 2 figures",
+   "abstract": "For an indexed family $(I_1,\\dots,I_k)$ of independent sets in a finite simple graph $G$, a rainbow independent set of size $m$ consists of $m$ distinct, pairwise nonadjacent vertices, each chosen from $I_i$ for a different index $i\\in\\{1,\\dots,k\\}$. For integers $1\\le m\\le n$ and a graph $G$, let $f_G(n,m)$ denote the smallest integer $k$ such that every family of $k$ independent sets of size $n$ in $G$ has a rainbow independent set of size $m$. For a graph class $\\mathcal{C}$, let $f_{\\mathcal{C}}(n,m)$ be the supremum of $f_G(n,m)$ over all $G\\in\\mathcal{C}$. Aharoni, Briggs, Kim, and Kim (JGT, 2023) conjectured that $f_{C_t}(n,n)=n$ for all integers $n\\ge 1$ and $t\\ge 2n+1$, where $C_t$ denotes the cycle of length $t$. In this paper, we first confirm this conjecture. Using this result, we also prove another conjecture of theirs, showing that $f_{\\mathcal{D}(2)}(n,n-1)=n-1$ for every integer $n\\ge 2$, where $\\mathcal{D}(2)$ denotes the class of finite simple graphs with maximum degree at most two.",
+   "abs": "https://arxiv.org/abs/2612.38967",
+   "pdf": "https://arxiv.org/pdf/2612.38967"
+  },
+  {
+   "id": "2612.37886",
+   "type": "new",
+   "title": "A counterexample to Kahn's conjecture on matroid bases",
+   "authors": [
+    "Nicholas J. A. Harvey"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "In 1991, Kahn proposed a conjecture that generalizes both Rota's basis conjecture and Dinitz's conjecture. We give a counterexample to Kahn's conjecture for every even $n \\geq 4$, using only four distinct bases of a graphic matroid.",
+   "abs": "https://arxiv.org/abs/2612.37886",
+   "pdf": "https://arxiv.org/pdf/2612.37886"
+  },
+  {
+   "id": "2612.37823",
+   "type": "new",
+   "title": "A generalisation of Dirac's theorem to uniformly dense hypergraphs",
+   "authors": [
+    "Pedro Araújo",
+    "Simón Piga",
+    "Mathias Schacht"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "46 pages",
+   "abstract": "We study uniform density conditions in $k$-uniform hypergraphs, which combined with non-vanishing minimum degree assumptions yield tight Hamilton cycles.",
+   "abs": "https://arxiv.org/abs/2612.37823",
+   "pdf": "https://arxiv.org/pdf/2612.37823"
+  },
+  {
+   "id": "2612.38618",
+   "type": "cross",
+   "title": "The Sharp Exponent in the Second Selection Lemma",
+   "authors": [
+    "Yang Cao",
+    "Haoran Qi",
+    "Hanzhi Wang"
+   ],
+   "categories": [
+    "cs.CG",
+    "math.CO"
+   ],
+   "primary": "cs.CG",
+   "comments": "",
+   "abstract": "Fix $d\\ge2$ and choose an $\\varepsilon$-fraction of the $d$-simplices spanned by $n$ points in general position in $\\mathbb{R}^d$. We prove that $\\Omega_d(\\varepsilon^{d+1}n^{d+1})$ of the chosen simplices share an interior point. The exponent $d+1$ is sharp even when the points are in convex position and boundaries count.",
+   "abs": "https://arxiv.org/abs/2612.38618",
+   "pdf": "https://arxiv.org/pdf/2612.38618"
+  },
+  {
+   "id": "2612.39501",
+   "type": "new",
+   "title": "Connectivity and planarity in uniquely hamiltonian graphs",
+   "authors": [
+    "On-Hei Solomon Lo"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Fleischner conjectured that every uniquely hamiltonian graph has vertex connectivity at most three, and Thomassen asked whether the minimum degree of uniquely hamiltonian graphs is bounded by an absolute constant. For every integer $k \\ge 2$, we construct triangle-free uniquely hamiltonian graphs with vertex connectivity and minimum degree both equal to $k$. This disproves Fleischner's conjecture and answers Thomassen's question in the negative. In contrast, planar uniquely hamiltonian graphs must contain vertices of small degree. Bondy and Jackson conjectured that every such graph has at least two vertices of degree two. We prove this conjecture.",
+   "abs": "https://arxiv.org/abs/2612.39501",
+   "pdf": "https://arxiv.org/pdf/2612.39501"
+  },
+  {
+   "id": "2612.39753",
+   "type": "cross",
+   "title": "The Strong Littlewood Conjecture for Every N and a Simpler Inverse Theorem",
+   "authors": [
+    "Abdulaziz E. Alsalem"
+   ],
+   "categories": [
+    "math.NT",
+    "math.CA",
+    "math.CO"
+   ],
+   "primary": "math.NT",
+   "comments": "8 pages, Formalised in Lean ( this https URL ), comments welcome",
+   "abstract": "We prove the strong Littlewood conjecture for every $N$ and give a much shorter argument for the inverse Littlewood conjecture. The paper is fully formalised in Lean.",
+   "abs": "https://arxiv.org/abs/2612.39753",
+   "pdf": "https://arxiv.org/pdf/2612.39753"
+  },
+  {
+   "id": "2612.38189",
+   "type": "new",
+   "title": "Improved upper bounds for $C_4$-free graphs",
+   "authors": [
+    "Tianchi Yang",
+    "Xingxing Yu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "The study on the extremal problem for the 4-cycle dates back to Erdős's work in 1938. We establish improved upper bounds for $ex(n,C_4)$. Our approach combines weighted quasirandomness estimates with degree-deficiency arguments. These new bounds are tight up to $O(n^{31/32})$ when $n=q^2-q+1+c$, $3q/2\\le c\\le 2q$, and $q$ is a prime power. We also observe that if certain combinatorial designs exist then these new bounds are tight up to $O(n^{31/32})$ for large $n$.",
+   "abs": "https://arxiv.org/abs/2612.38189",
+   "pdf": "https://arxiv.org/pdf/2612.38189"
+  },
+  {
+   "id": "2612.38445",
+   "type": "new",
+   "title": "Cycles in bipartite graphs of large girth: a proof of Conjecture 5 and a counterexample to Conjecture 6 of De Winter, Lazebnik and Verstraëte",
+   "authors": [
+    "Eric Li"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "21 pages, 1 figure. The results have been formally verified in Lean. Formalisation: this https URL",
+   "abstract": "We resolve two conjectures of De Winter, Lazebnik and Verstraëte on counting cycles in bipartite graphs of prescribed girth. We prove Conjecture 5 on $10$- and $14$-cycles for $q\\ge49$, even with unequal part sizes. For $k=4,6$, among bipartite graphs of girth at least $2k$ on $2(1+q+\\cdots+q^{k-1})$ vertices, the incidence graphs of generalized $k$-gons of order $(q,q)$, when they exist, are exactly the maximizers of the number of $(2k+2)$-cycles. The proof compares the entropy of the first half of a cycle with the number of choices lost at its two ends. For equal part sizes, Conjecture 6 proposes this characterization at every fixed even length at least $2k$, including the case $k=3$. We disprove it for $28$-cycles in projective planes of arbitrarily large order. Through length $26$ the cycle counts are polynomials in the order. At length $28$ a positive multiple of the number of labelled Fano subplanes must be added. This answers a question of Lazebnik, Mellinger and Vega and confirms a prediction of Voropaev. The results of this paper have been formally verified in Lean.",
+   "abs": "https://arxiv.org/abs/2612.38445",
+   "pdf": "https://arxiv.org/pdf/2612.38445"
+  }
+ ],
+ "surveys": [
+  {
+   "id": "2612.38644",
+   "type": "new",
+   "title": "A two-page proof of the Szemerédi-Trotter theorem in $\\mathbb{F}_p^2$",
+   "authors": [
+    "Thang Pham",
+    "Chun-Yen Shen",
+    "Dung The Tran",
+    "Boqing Xue"
+   ],
+   "categories": [
+    "math.CO",
+    "math.NT"
+   ],
+   "primary": "math.CO",
+   "comments": "5 pages",
+   "abstract": "We give a self-contained two-page proof of the Szemerédi-Trotter theorem over prime fields and fields of characteristic zero. For a set $\\mathcal P$ of $m$ points and a set $\\mathcal L$ of $n$ distinct affine lines in $\\mathbb F_p^2$, we prove that \\[ I(\\mathcal P,\\mathcal L)\\lesssim m+n+(mn)^{2/3}+\\frac{mn}{p}. \\] The same bound holds without the last term in characteristic zero. We use an algebraic substitute for polynomial partitioning. The key step is to count zeros of a Wronskian on a single line.",
+   "abs": "https://arxiv.org/abs/2612.38644",
+   "pdf": "https://arxiv.org/pdf/2612.38644"
+  },
+  {
+   "id": "2612.39222",
+   "type": "new",
+   "title": "Almost disjoint families with no singleton intersections have Property B",
+   "authors": [
+    "Jared León"
+   ],
+   "categories": [
+    "math.CO",
+    "math.LO"
+   ],
+   "primary": "math.CO",
+   "comments": "11 pages, 2 figures",
+   "abstract": "In 1987, Erdős asked the following question. Let $\\mathcal A$ be a family of countably infinite sets such that the intersection of any two distinct members is finite and not a singleton. Is there a $2$-colouring of the union of the members of $\\mathcal A$ such that no member is monochromatic? Miller had already proved that the answer is affirmative if the sizes of the pairwise intersections are uniformly bounded, even without the exclusion of singleton intersections. He also showed that finiteness of the pairwise intersections alone does not suffice. In 1989, Komjáth conjectured that the answer to Erdős's question was negative. Very recently, a number of internet users generated a Lean proof answering Erdős's question in the affirmative. To the best of our knowledge, no manuscript detailing this proof is available. In this short note, we give a self-contained and elementary presentation of this proof. We also note that the same argument allows for finite family members that contain at least two elements.",
+   "abs": "https://arxiv.org/abs/2612.39222",
+   "pdf": "https://arxiv.org/pdf/2612.39222"
+  }
+ ],
+ "listed_new": 81,
+ "listed_cross": 29
+}
