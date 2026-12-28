@@ -1,0 +1,561 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T07:03:19Z",
+ "status": "final",
+ "source": "https://arxiv.org/list/math.CO/new",
+ "screened": 90,
+ "screened_new": 73,
+ "screened_cross": 17,
+ "scored": 90,
+ "shown": 30,
+ "order": "random",
+ "papers": [
+  {
+   "id": "2612.40211",
+   "type": "new",
+   "title": "On the coarse Hadwiger conjecture and Scott's conjecture",
+   "authors": [
+    "Bartosz Walczak"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.DM",
+    "math.MG"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We present proofs, found by GPT-6.3 Astra, of the following two results. 1. For every graph $H$, there is a constant $c_H$ such that for every $d$, the class of graphs that exclude $H$ as a $d$-fat minor has Assouad-Nagata dimension at most $c_H$. This proves the non-uniform version of the coarse Hadwiger conjecture. Our follow-up paper will present the proof of the absolute bound of $2$ using a dimension reduction argument, also found by GPT-6.3 Astra. 2. For every graph $H$, there are a positive integer $\\rho$ and a function $f$ with the following property. Every graph $G$ of clique number $\\omega$ that excludes induced subdivisions of $H$ admits a vertex coloring with at most $f(\\omega)$ colors in which every monochromatic component is contained in a ball of radius $\\rho$ in $G$. This is a relaxation of Scott's conjecture, which asked whether one could take $\\rho=0$. Together with known results, this implies that Burling's construction is the only counterexample to Scott's conjecture, in the sense that the chromatic number of a graph $G$ excluding induced subdivisions of $H$ is bounded in terms of the clique number and the maximum $k$ such that $G$ contains the $k$th graph from Burling's construction as an induced subgraph.",
+   "abs": "https://arxiv.org/abs/2612.40211",
+   "pdf": "https://arxiv.org/pdf/2612.40211"
+  },
+  {
+   "id": "2612.41226",
+   "type": "new",
+   "title": "Two conjectures on perfect matchings in vertex-deleted subgraphs",
+   "authors": [
+    "Xiaoling He"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $X$ be a finite set and let $X_1,\\ldots,X_t\\subseteq X$ with $|X_i|\\le r$ for all $i$. Let $\\mathcal{K}$ consist of the graphs $G$ with $X\\subseteq V(G)$ such that each $G-X_i$ has a perfect matching. We prove a conjecture of Lovász (1978) that $\\mathcal{K}$ has a finite basis under edge addition, subdivision of an edge by two new vertices, and addition of a $K_2$ component. Every basis graph has at most $2|X|-\\max_i|X_i|+224r^3\\binom{t}{3}$ vertices. Lovász and Plummer conjectured that every edge-minimal member of $\\mathcal{K}$ has at most $r^3\\binom{t}{3}$ vertices of degree at least three. We give a counterexample with $r=1$ and $t=3$, and prove the upper bound $112r^3\\binom{t}{3}$. For $r=1$, the optimal constant is $3$. When the $X_i$ are the three singleton subsets of a three-element set $X$, we show that the largest basis graph has nine vertices and is unique up to isomorphism fixing $X$ pointwise.",
+   "abs": "https://arxiv.org/abs/2612.41226",
+   "pdf": "https://arxiv.org/pdf/2612.41226"
+  },
+  {
+   "id": "2612.40165",
+   "type": "new",
+   "title": "The lower bound theorem for cubical polytopes",
+   "authors": [
+    "Caius Folkerts"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "18 pages",
+   "abstract": "In 1993 Jockusch conjectured that the face numbers of stacked cubical polytopes give lower bounds for the number of $i$-faces of a cubical $d$-polytope $P$ with $n$ vertices. This is known as the Cubical Lower Bound Conjecture. We prove this conjecture and show that if $d\\geq4$ and equality holds for some $1\\leq i\\leq d-1$, then $P$ is stacked cubical. The lower bounds hold more generally for closed connected cubical homology $(d-1)$-manifolds, $d\\geq4$.",
+   "abs": "https://arxiv.org/abs/2612.40165",
+   "pdf": "https://arxiv.org/pdf/2612.40165"
+  },
+  {
+   "id": "2612.40234",
+   "type": "new",
+   "title": "On the Dupuis-Wagon conjecture for vertex-transitive graphs",
+   "authors": [
+    "Hao Li",
+    "Yaqi Han"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "12 pages",
+   "abstract": "We prove an asymptotic version of the Dupuis--Wagon conjecture. Almost all vertex-transitive graphs are Hamilton-connected, and almost all bipartite vertex-transitive graphs of even order are Hamilton-laceable. Counting isomorphism classes of order $n$, we bound the exceptional proportions by $2^{-n/24+o(n)}$ and $2^{-n/8+o(n)}$, respectively. We also show that almost all bipartite vertex-transitive graphs of even order are connected Cayley graphs. For fixed $\\alpha>0$ and a fixed positive integer $p$, we prove that in every sufficiently large connected vertex-transitive graph of order $n$ and valency at least $\\alpha n$, any $p$ disjoint pairs of vertices can be joined by vertex-disjoint paths covering the graph, provided that in the bipartite case each pair meets both parts.",
+   "abs": "https://arxiv.org/abs/2612.40234",
+   "pdf": "https://arxiv.org/pdf/2612.40234"
+  },
+  {
+   "id": "2612.40658",
+   "type": "new",
+   "title": "On Erdős's conjecture on longest cycles in random graphs",
+   "authors": [
+    "Hanzhi Bai",
+    "Xiaohan Wu",
+    "Jin Yan"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "22 pages",
+   "abstract": "In 1975, Erdős conjectured that, for every fixed~$C>1/2$, the length of a longest cycle in the uniform random graph~$G(n,\\lfloor Cn\\rfloor)$ is asymptotic to~$f(C)n$ with probability tending to one, where~$f(C)\\to1$ as~$C\\to\\infty$. He also suggested that~$f$ is continuous and strictly increasing on~$[1/2,\\infty)$. We found the following result with assistance of ChatGPT, which settles the conjecture and confirms both suggestions. For every fixed~$c\\ge0$, the circumference (zero for an acyclic graph) and the order of a longest path, divided by~$n$, converge almost surely to the same deterministic limit~$\\phi(c)$ in both~$G(n,c/n)$ and~$G(n,\\lfloor cn/2\\rfloor)$. The function~$\\phi$ is continuous, vanishes on~$[0,1]$, is strictly increasing and locally bi-Lipschitz on~$(1,\\infty)$, and tends to one at infinity. Thus~$f(C)=\\phi(2C)$.",
+   "abs": "https://arxiv.org/abs/2612.40658",
+   "pdf": "https://arxiv.org/pdf/2612.40658"
+  },
+  {
+   "id": "2612.41326",
+   "type": "new",
+   "title": "Sunflowers and Friends: New Bounds via Quasi-Additivity",
+   "authors": [
+    "Simone Costa",
+    "Stefano Della Fiore"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $s_k(n)$ be the maximum cardinality of a family of subsets of an $n$-element set containing no sunflower with $k$ distinct members. In this paper we prove that, for every $k\\ge3$, \\[ s_k(n)\\le 1+\\frac{(1+\\rho_k)^n-1}{\\gamma_k},\\qquad \\rho_k=\\left(1-\\frac2k\\left(1-\\frac2k\\right)^{(k-2)/2}\\right)^{1/k}, \\] where $\\gamma_k>0$ depends only on $k$ and $\\gamma_3=\\rho_3=0.850449\\ldots\\,$. The bound follows from a weighted inequality in which a maximal member $A$ of the family contributes $x^{|A|}$ and any other member contributes $\\gamma_k x^{|A|}$. For antichains we give a proof based on polynomial separators. The same method gives an exponential upper bound for families without weak ${\\Delta}$-systems of any fixed size $k\\ge3$, with bases less than $1.760550$ for $k=3$ and $1.879130$ for $k=4$. For arbitrary families we use a quasi-additivity inequality for Strassen's upper support functional. We also obtain bounds on the size of ternary codes with prescribed separation properties. In particular, we prove that a sequence in $\\mathbb F_3^n$ of length greater than ${(2/\\rho_3)}(2+\\rho_3)^n$ contains three terms on distinct indices satisfying $xy+yz+zx=0$ coordinatewise.",
+   "abs": "https://arxiv.org/abs/2612.41326",
+   "pdf": "https://arxiv.org/pdf/2612.41326"
+  },
+  {
+   "id": "2612.40224",
+   "type": "new",
+   "title": "A Proof of the Linear Arboricity Conjecture for Graphs with Large Constant Maximum Degree",
+   "authors": [
+    "Guantao Chen",
+    "Frederic Folz",
+    "Songling Shan"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "116",
+   "abstract": "A linear forest is a graph in which every component is a path, and the linear arboricity of a graph \\(G\\) is the minimum number of linear forests that partition its edge set. The Linear Arboricity Conjecture of Akiyama, Exoo and Harary states that the linear arboricity of \\(G\\) is at most \\(\\lceil(\\Delta(G)+1)/2\\rceil\\), where \\(\\Delta(G)\\) is the maximum degree of \\(G\\). We prove the conjecture when \\(\\Delta(G)\\) is at least a large constant.",
+   "abs": "https://arxiv.org/abs/2612.40224",
+   "pdf": "https://arxiv.org/pdf/2612.40224"
+  },
+  {
+   "id": "2612.39953",
+   "type": "new",
+   "title": "The multiplicative Merino-Welsh conjecture for simple graphs",
+   "authors": [
+    "Carlos M. da Fonseca",
+    "Dev D. Goyal"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "22 pages; two standalone exact rational Python verification scripts included as ancillary files",
+   "abstract": "Let $G$ be a finite multigraph without loops or bridges, and let $A(G)$, $D(G)$, and $B(G)$ be the numbers of its acyclic orientations, totally cyclic orientations, and maximal spanning forests. The multiplicative Merino-Welsh conjecture, proposed by Conde and Merino, asserts that $A(G) D(G) \\ge B(G)^2$. We prove this conjecture for all bridgeless simple graphs, and hence also for the full $2$-subdivision $S(H)$ of every finite bridgeless multigraph $H$. More generally, if $\\operatorname{ex}(G)$ denotes the parallel excess of a loopless bridgeless multigraph $G$ -- the minimum number of edges that must be deleted to make $G$ simple -- we prove that $B(G)^2 \\le (15/14)^{\\operatorname{ex}(G)} A(G) D(G)$. Ordinary deletion-contraction stalls whenever every edge belongs to a parallel pair or a $2$-edge cut. Induction on the weighted ratio $B(G)/((15/14)^{\\operatorname{ex}(G)/2}\\sqrt{A(G)D(G)})$ eliminates all parallel bundles and all edges without a series mate, reducing any minimal counterexample to the full $2$-subdivision $S(H)$ of a $4$-edge-connected multigraph $H$ of edge multiplicity at most two in which the four edges of every $4$-edge cut form a $4$-cycle. Around any vertex $v$ of $H$ of degree at most eight, the arbitrarily large exterior of $v$ enters local inequalities only through two finitely generated convex cones (for $A$ and $D$) and averaged principal minors of a positive-definite inverse-Laplacian quadratic form (for $B$), whose ratios are monotone by the theory of real stable polynomials. Fourteen exact rational star certificates (together with one redundant degree-four check), a degree-seven cut-growth bound, an eight-site matching bound, and a discharging transfer of $1/80$ along single edges then force the sum of expected spanning-tree degrees in $H$ to exceed $2|V(H)|-2$, a contradiction.",
+   "abs": "https://arxiv.org/abs/2612.39953",
+   "pdf": "https://arxiv.org/pdf/2612.39953"
+  },
+  {
+   "id": "2612.40105",
+   "type": "new",
+   "title": "Flags, faces and Kalai's $3^d$ conjecture",
+   "authors": [
+    "Andriy Bondarenko",
+    "Daria Poliakova"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "5 pages",
+   "abstract": "Let $\\mathcal F(P)$ and $N(P)$ be the numbers of complete flags and nonempty faces of a convex $d$-polytope $P$. Bárány asked whether $\\mathcal F(P)\\le c_d N(P)$. We prove that $\\mathcal F(P)\\le d!\\,N(P)^4/(6\\sqrt{3})^d$. To our knowledge, this is the first polynomial bound in $N(P)$ whose degree is independent of $d$. The dependence of the coefficient on $d$ allows us to deduce from results of Kuperberg and Winter that every centrally symmetric $d$-polytope has at least $(3\\sqrt{3}\\,\\pi)^{d/4}$ nonempty faces. This proves a weak form of Kalai's $3^d$ conjecture.",
+   "abs": "https://arxiv.org/abs/2612.40105",
+   "pdf": "https://arxiv.org/pdf/2612.40105"
+  },
+  {
+   "id": "2612.40513",
+   "type": "new",
+   "title": "The sharp uniform constant in the Manickam-Miklós-Singhi problem",
+   "authors": [
+    "Shiao Liu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "159 pages, no figures. Verification code and data are included as ancillary files",
+   "abstract": "How few of the $k$-subsets of a zero-sum list can have nonnegative sum? We prove that the minimum proportion is $k/n$ whenever $3n>10k$. The constant is sharp already for triples. Sampling both extensions of a set and sets disjoint from it bounds how often a set containing a largest weight can fail. We then count by the largest two or three weights. Ordering the conditional success probabilities lets us compare these counts by partial sums. The proof uses exact finite calculations and five seven-sum bounds from the literature.",
+   "abs": "https://arxiv.org/abs/2612.40513",
+   "pdf": "https://arxiv.org/pdf/2612.40513"
+  },
+  {
+   "id": "2612.40351",
+   "type": "new",
+   "title": "Random-order entropy bounds for permanents and two conjectures of Gurvits and Samorodnitsky",
+   "authors": [
+    "The Nguyen"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.IT",
+    "math.PR"
+   ],
+   "primary": "math.CO",
+   "comments": "21 pages",
+   "abstract": "The random-order entropy method bounds the permanent of a nonnegative matrix by a product of row factors $\\mathcal{R}(a)$, each given by a concave maximization over the simplex. We compare this factor with two explicit functions of a row. First, we show that $\\mathcal{R}(a)\\le\\sqrt2\\prod_j(1-a_j)^{1-a_j}$ for every probability vector $a$. Hence every row-stochastic $n\\times n$ matrix $A$ satisfies \\[ \\mathrm{per} A\\le2^{n/2}\\prod_{i,j}(1-a_{ij})^{1-a_{ij}}, \\] which was conjectured for doubly stochastic matrices by Gurvits (2011) and by Gurvits and Samorodnitsky (2014). We determine the equality cases. Second, we show that $\\mathcal{R}(a)$ is at most the Orlicz norm in Samorodnitsky's extension of the Brégman--Minc inequality, recently proved by Sra; our argument uses Sra's scalar inequality but not his induction. So the random-order bound dominates both conjectured bounds, row by row. As a consequence, the constant $\\sqrt2$ can be replaced by $\\rho_k=\\frac{(k!)^{1/k}}k\\bigl(\\frac k{k-1}\\bigr)^{k-1}$ when all entries are at most $1/k$, and this is sharp for every $k\\ge2$. We also prove that near-equality with constant $\\sqrt2$ forces $A$ to consist, up to $o(n)$ rows, of nearly uniform $2\\times2$ blocks, and we find the exact worst-case ratio, exponential in $n$, between the product above and the Bethe permanent.",
+   "abs": "https://arxiv.org/abs/2612.40351",
+   "pdf": "https://arxiv.org/pdf/2612.40351"
+  },
+  {
+   "id": "2612.40142",
+   "type": "new",
+   "title": "A proof of Bouchet's $6$-flow conjecture",
+   "authors": [
+    "Miaomiao Han",
+    "Jiaao Li",
+    "You Lu",
+    "Rong Luo"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We prove Bouchet's $6$-flow conjecture that every flow-admissible signed graph admits a nowhere-zero $6$-flow.",
+   "abs": "https://arxiv.org/abs/2612.40142",
+   "pdf": "https://arxiv.org/pdf/2612.40142"
+  },
+  {
+   "id": "2612.40591",
+   "type": "new",
+   "title": "On the asymptotic enumeration of simple perfect squared rectangles",
+   "authors": [
+    "Xin Nie"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "20 pages, 19 figures",
+   "abstract": "We show that the number of simple perfect squared rectangles of order $n$ is bounded from above by a constant times $\\rho^n$ for some $\\rho<4$. This disproves a conjecture of Tutte (\\emph{A Census of Planar Maps}, Canad.\\ J.\\ Math.\\ 15 (1963), 249-271). The proof combines the submap density theorem of Bender, Gao and Richmond with the observation that certain map patches always give rise to imperfect local configurations of squares, and hence cannot be contained in the $3$-connected planar map derived from a simple perfect squared rectangle.",
+   "abs": "https://arxiv.org/abs/2612.40591",
+   "pdf": "https://arxiv.org/pdf/2612.40591"
+  },
+  {
+   "id": "2612.40891",
+   "type": "new",
+   "title": "Exact hyperplane covers using $O(2^n/n^2)$ hyperplanes",
+   "authors": [
+    "Tom Johnston"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "9 pages",
+   "abstract": "We say a family of hyperplanes is an exact cover of $S \\subseteq \\{0,1\\}^n$ if $S$ is precisely the set of points from $\\{0,1\\}^n$ lying on at least one of the hyperplanes. A famous result of Alon and Füredi shows that an exact cover of $\\{0,1\\}^n \\setminus \\{0\\}$ requires at least $n$ hyperplanes, and Füredi later asked how many hyperplanes may be necessary to exactly cover an arbitrary subset of $\\{0,1\\}^n$. We show that $O(2^n/n^2)$ hyperplanes always suffice, matching the $\\Omega(2^n/n^2)$ lower bound shown by Aaronson, Groenland, Grzesik, Johnston and Kielak in 2021.",
+   "abs": "https://arxiv.org/abs/2612.40891",
+   "pdf": "https://arxiv.org/pdf/2612.40891"
+  },
+  {
+   "id": "2612.41269",
+   "type": "new",
+   "title": "Breaking the Gaussian barrier for subset sums",
+   "authors": [
+    "Suman Chakraborty"
+   ],
+   "categories": [
+    "math.CO",
+    "math.NT",
+    "math.PR"
+   ],
+   "primary": "math.CO",
+   "comments": "53 pages, comments are welcome",
+   "abstract": "Suppose that the sums of $n$ integers, taken $\\lfloor n/2\\rfloor$ at a time, are all distinct. How many consecutive integers are needed to contain them? We need at least $\\binom{n}{\\lfloor n/2\\rfloor}$, one for each sum. The same number arises in a classical question of Erdős. If $n$ positive integers have distinct subset sums, how small can the largest of them be? Here a Gaussian approximation gives the bound asymptotically. For all sufficiently large $n$, we improve both lower bounds by a fixed positive proportion. These results follow from a single theorem on the overlap of unit intervals centered at subset sums. The same method gives an explicit improvement in the leading constant for the three-term Erdős-Sárközy problem.",
+   "abs": "https://arxiv.org/abs/2612.41269",
+   "pdf": "https://arxiv.org/pdf/2612.41269"
+  },
+  {
+   "id": "2612.40815",
+   "type": "cross",
+   "title": "The topology of dual structures on Artin groups",
+   "authors": [
+    "Emanuele Delucchi",
+    "Giovanni Paolini",
+    "Mario Salvetti"
+   ],
+   "categories": [
+    "math.GR",
+    "math.AT",
+    "math.CO"
+   ],
+   "primary": "math.GR",
+   "comments": "66 pages, 4 figures",
+   "abstract": "We construct a homotopy equivalence between the interval complex of a noncrossing partition poset and the corresponding orbit configuration space, for an arbitrary Coxeter group with any fixed Coxeter element. As a corollary, we obtain the isomorphism between standard and dual Artin groups in complete generality. These have been major open problems in the theory of Coxeter and Artin groups.",
+   "abs": "https://arxiv.org/abs/2612.40815",
+   "pdf": "https://arxiv.org/pdf/2612.40815"
+  },
+  {
+   "id": "2612.41430",
+   "type": "new",
+   "title": "A counterexample to Tuza's saturation conjecture",
+   "authors": [
+    "Mei Lu",
+    "Yilin Pan",
+    "Haixiang Zhang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $\\text{sat}(n,H)$ be the minimum number of edges in a maximal $H$-free graph on $n$ vertices. Tuza's conjecture asserts that $\\text{sat}(n,H)/n$ converges as $n\\to\\infty$ for every $H$ with an edge. We construct a $3$-connected graph $H$ on $111$ vertices for which $\\text{sat}(n,H)/n$ does not converge, disproving the conjecture.",
+   "abs": "https://arxiv.org/abs/2612.41430",
+   "pdf": "https://arxiv.org/pdf/2612.41430"
+  },
+  {
+   "id": "2612.40011",
+   "type": "new",
+   "title": "A list packing theorem and a solution to the Faudree-Rousseau-Schelp-Schuster conjecture",
+   "authors": [
+    "Andrzej Żak",
+    "Agnieszka Görlich"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "In 1981, Faudree, Rousseau, Schelp and Schuster conjectured that every graph of girth at least five other than a star embeds in its complement. We prove this conjecture for all sufficiently large orders. We derive this result from a list packing theorem for two graphs of order $m$ and maximum degree $O(\\sqrt m)$, only one of which is required to be $C_4$-free. For all sufficiently large $m$, the graphs admit a packing avoiding any prescribed set of $o(m^2)$ forbidden pairs, provided that each vertex belongs to at least $cm$ admissible pairs \\rev{for some fixed $c>0$}. The proof relies on the weighted version of a deep theorem of Glock, Joos, Kim, Kühn and Lichev on conflict-free hypergraph matchings. We construct test functions that count configurations of bounded size in a partial packing. The main step is to convert these counts into simultaneous estimates for weighted degrees and codegrees in the residual graph of available pairs. This is achieved by combining the Bonferroni inequalities with exponential weights. A switching argument then completes the packing.",
+   "abs": "https://arxiv.org/abs/2612.40011",
+   "pdf": "https://arxiv.org/pdf/2612.40011"
+  },
+  {
+   "id": "2612.40604",
+   "type": "new",
+   "title": "Asymptotic Wreath Decompositions",
+   "authors": [
+    "Amin Bahmanian"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.DM"
+   ],
+   "primary": "math.CO",
+   "comments": "40 pages. 3 figures",
+   "abstract": "Given a cyclic order of $n$ vertices and an integer $s$ with $s\\mid n$ and $1\\le s\\le h<n$, the sets of $h$ consecutive vertices starting at every $s$th position form the edges of a (spanning) wreath of stride $s$. The cases $s=1$ and $s=h$ give a tight Hamiltonian cycle and a perfect matching, respectively. For every fixed $h\\ge3$ there exists a constant $\\gamma_h>0$ such that the following holds for all sufficiently large $n$. Let $\\mathcal G$ be a simple regular $n$-vertex $h$-uniform hypergraph whose complement has at most $\\gamma_h n$ edges containing any given $(h-1)$-set. Then $\\mathcal G$ contains pairwise edge-disjoint wreaths of prescribed strides $s_1,\\ldots,s_k$ (where $1\\le s_i\\le h$ and $s_i\\mid n$ for each $i$) whose leave (the spanning subhypergraph consisting of uncovered edges) is almost regular, meaning that any two of its vertex degrees differ by at most one, if and only if $\\sum_{i=1}^k n/s_i\\le |\\mathcal G|$, where $|\\mathcal G|$ is the number of edges of $\\mathcal G$. Moreover, its almost regular degree function can be prescribed. More generally, under the same condition on the complement, we allow the largest and smallest vertex degrees of $\\mathcal G$ to differ by at most $\\beta_h n$, where $\\beta_h>0$ depends only on $h$. We characterize packings of prescribed wreaths whose leave has a prescribed almost regular degree function. For complete hypergraphs, our results resolve the conjecture of Kühn and Osthus and establish the conjectures of Baranyai and Katona and of Frankl and Bailey--Stevens for every uniformity and all sufficiently large orders.",
+   "abs": "https://arxiv.org/abs/2612.40604",
+   "pdf": "https://arxiv.org/pdf/2612.40604"
+  },
+  {
+   "id": "2612.40745",
+   "type": "new",
+   "title": "2-Factors with Many Cycles in Planar Cubic Bridgeless Graphs",
+   "authors": [
+    "Lili Hao",
+    "Weihua He",
+    "Weihua Yang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "18pages",
+   "abstract": "In 2002, Diwan proved that every planar cubic bridgeless graph on at least six vertices has a disconnected 2-factor. In this paper, we prove his conjecture that for every positive integer $k$, every sufficiently large planar cubic bridgeless graph has a 2-factor with at least $k$ cycles.",
+   "abs": "https://arxiv.org/abs/2612.40745",
+   "pdf": "https://arxiv.org/pdf/2612.40745"
+  },
+  {
+   "id": "2612.39949",
+   "type": "new",
+   "title": "Hamiltonian graphs have linearly many cycle lengths",
+   "authors": [
+    "Guantao Chen",
+    "Yanli Hao",
+    "Songling Shan"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Jacobson and Lehel conjectured that, for each fixed $k\\ge3$, the number of cycle lengths in a $k$-regular Hamiltonian graph is at least linear in its order. Verstraëte conjectured that the same holds for every Hamiltonian graph of minimum degree at least three. We prove both statements in a stronger form. If $G$ is a Hamiltonian graph of order $n$ and minimum degree at least three, then every edge of $G$ lies on cycles of at least $1+10^{-13}n$ distinct lengths. Equivalently, the paths of length at least two between any two distinct vertices of $G$ have at least $1+10^{-13}n$ distinct lengths. The main tool is a bound for a path $P$ with a set $F$ of chords: the paths in $P+F$ between the ends of $P$ have at least $1+10^{-12}|V(F)|$ distinct lengths, where $V(F)$ is the set of vertices incident with a chord in $F$. The proof uses Kneser's theorem and the Plünnecke--Ruzsa inequality.",
+   "abs": "https://arxiv.org/abs/2612.39949",
+   "pdf": "https://arxiv.org/pdf/2612.39949"
+  },
+  {
+   "id": "2612.40620",
+   "type": "new",
+   "title": "The Ulam diametric problem for permutations: structure, exact bounds, and stability",
+   "authors": [
+    "Yubo Sun",
+    "Xiaochen Zhao",
+    "Gennian Ge"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "21 pages",
+   "abstract": "Devlin and Douhovnikoff conjectured that any anticode of diameter at most $d$ in the Ulam metric on $S_n$ has size at most $(n)_d=n!/(n-d)!$, and that for $d<n-2$, the extremal families are precisely the cylinders with $d$ free symbols. In this paper, we confirm their conjecture whenever $n$ exceeds an explicit threshold of the form $2^{d+O(d^{2/3})}$. More generally, for $1\\le d<n$, we show that every anticode of diameter at most $d$ with size exceeding $\\Theta_d n^{d-1}$ admits a unique maximal extension of diameter at most $d$, where $\\Theta_d$ depends only on $d$. Specifically, this extension is a \\emph{lifted Ulam ball}, obtained by inserting $d-2r$ free symbols into a Ulam ball of radius $r$. Building upon this result, we fix $d$ and consider each $0\\le k\\le\\lfloor d/2\\rfloor$. For sufficiently large $n$, we determine the maximum size among anticodes not contained in any such lifted ball of radius smaller than $k$. We also reveal an unusual stability phenomenon in the Ulam diametric problem. For fixed $d\\ge2$, among lifted Ulam balls with $d-2r$ free symbols and radius $r$, those of radii zero and one both have size $n^d+O_d(n^{d-1})$, yet any two distinct maximal lifted balls intersect in at most $O_d(n^{d-1})$ permutations. Consequently, an anticode of nearly maximum size can be structurally far from every maximum anticode.",
+   "abs": "https://arxiv.org/abs/2612.40620",
+   "pdf": "https://arxiv.org/pdf/2612.40620"
+  },
+  {
+   "id": "2612.41053",
+   "type": "new",
+   "title": "Longest cycles and equality in the local Jung bound",
+   "authors": [
+    "Jinze Hu",
+    "Zhen Liu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We prove the local form of Jung's circumference conjecture posed by Ma, Ning, and Zhao and characterize all cases of equality. Let $C$ be a cycle in a graph $G$ and let $H$ be a component of $G-V(C)$. Suppose that $C$ is locally longest with respect to $H$ and that every vertex of $H$ has a $k$-fan to $C$, where $k\\ge2$. If $H$ contains a path on at least $k-1$ vertices, then $|C|\\ge k(d-k+2)$, where $d=\\min_{v\\in V(H)}d_G(v)$. This also answers the second local question of Ma, Ning, and Zhao and yields both Jung's global bound and the minimum-degree version of Bondy's 1980 conjecture. For each admissible order and minimum degree, we determine the sharp bound on the order of a path outside a longest cycle and, when this bound is positive, the least connectivity guaranteeing it. We settle Voss's conjecture for all parameter pairs, remove a degree restriction in a result on Fan's conjecture, and classify ten degree-sum variants proposed by Nikoghosyan. Finally, in every non-Hamiltonian $2$-connected graph $G$, we find a longest path whose ends form an independent triple with a vertex of minimum degree, giving the sharp bound $\\sigma_3(G)\\le c(G)+\\delta(G)$, where $\\sigma_3(G)$ is the minimum degree sum of an independent triple and $c(G)$ is the circumference.",
+   "abs": "https://arxiv.org/abs/2612.41053",
+   "pdf": "https://arxiv.org/pdf/2612.41053"
+  },
+  {
+   "id": "2612.41025",
+   "type": "new",
+   "title": "Far-apart Erdős--Pósa Property of Tree Minors",
+   "authors": [
+    "Raj Kaul"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "25 pages",
+   "abstract": "We prove that trees have the far-apart Erdős--Pósa property. More precisely, for each tree $T$, there exist functions $f,g:\\mathbb{N}\\rightarrow \\mathbb{N}$ such that, for all $k,d\\in \\mathbb{N}$ and every graph $G$, either $G$ has $k$ subgraphs that are pairwise at distance greater than $d$ and each contains $T$ as a minor, or there exists $X\\subseteq V(G)$ with $|X|\\leqslant f(k)$ such that $G-B_G(X,g(d))$ is $T$ minor-free, where $B_G(X,r)$ is the set of vertices of $G$ that have distance at most $r$ from a vertex in $X$. The key feature is that the radius of the balls is independent of $k$. Moreover, this holds with $f(k)=2|V(T)|(k-1)$ and $g(d)\\in \\mathcal{O}_T(d)$. Finally, the result remains true when $G$ is a possibly infinite graph (but where $T$ remains finite), and our proof also extends to a version for infinite-sized packings.",
+   "abs": "https://arxiv.org/abs/2612.41025",
+   "pdf": "https://arxiv.org/pdf/2612.41025"
+  },
+  {
+   "id": "2612.40370",
+   "type": "new",
+   "title": "Short cycles in 2-factors of bridgeless planar cubic graphs",
+   "authors": [
+    "Lina Ba",
+    "Lili Hao",
+    "Weihua He",
+    "Weihua Yang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Diwan conjectured that every bridgeless planar cubic graph has a 2-factor with a cycle of length at most 8. In this paper, we prove that every bridgeless planar cubic graph has a 2-factor containing a cycle of length at most eight. Moreover, for simple, triangle-free, cyclically 4-edge-connected planar cubic graphs, the short cycle can be chosen to avoid any prescribed vertex. The tetrahedral fullerene on 28 vertices shows that the bound is best possible even for graphs of girth five.",
+   "abs": "https://arxiv.org/abs/2612.40370",
+   "pdf": "https://arxiv.org/pdf/2612.40370"
+  },
+  {
+   "id": "2612.40843",
+   "type": "new",
+   "title": "Cycles in Hamiltonian graphs of minimum degree at least three",
+   "authors": [
+    "Chengli Li",
+    "Gexin Yu",
+    "Bo Zhou"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We prove that there is an absolute constant $c>0$ such that every Hamiltonian graph of order $n$ and minimum degree at least three contains cycles of at least $cn$ distinct lengths. This proves the Hamiltonian version of a conjecture of Verstraëte, strengthens an earlier conjecture of Jacobson and Lehel, and improves the bound $n^{1-o(1)}$ of Bucić, Gishboliner and Sudakov. We also prove the Bondy--Jackson conjecture that every uniquely Hamiltonian planar graph has at least two vertices of degree two.",
+   "abs": "https://arxiv.org/abs/2612.40843",
+   "pdf": "https://arxiv.org/pdf/2612.40843"
+  },
+  {
+   "id": "2612.41063",
+   "type": "new",
+   "title": "A proof of Ustimenko's eigenvalue conjecture for the graphs $D(k,q)$ via Bruhat--Tits quotients",
+   "authors": [
+    "Fuyuan Yang",
+    "Hongyan Cai",
+    "Chao Zhang",
+    "Qiang Sun"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "12 pages, comments are welcome",
+   "abstract": "The graphs $D(k,q)$ introduced by Lazebnik and Ustimenko over the finite field $\\mathbb{F}_q$ are $q$-regular and bipartite. Ustimenko's eigenvalue conjecture dates back to 2003 and asserts that the second largest adjacency eigenvalue of every connected component of $D(k,q)$ is at most $2\\sqrt q$ for all $k\\ge2$. In this paper, we completely resolve this conjecture. We first consider the case $k=4n-5$ with $n\\ge2$. By encoding the line coordinates as $2\\times2$ matrices over the truncated polynomial ring $\\mathbb{F}_q[T]/(T^n)$, we show that two lines with a common neighboring point have the same determinant. Moreover, each determinant fiber admits a coset incidence representation on the kernel of reduction modulo $T$ in $\\text{SL}_2(\\mathbb{F}_q[T]/(T^n))$. By adjoining one projective direction, we identify the resulting incidence graph with the subgraph induced by the first two levels of a principal congruence quotient of a Bruhat--Tits tree. Papikian's results on Ramanujan diagrams, which rely on Drinfeld's theorem, together with an operator norm comparison, give the desired bound for $k=4n-5$. Finally, the natural covering tower extends the bound to all $k\\ge2$.",
+   "abs": "https://arxiv.org/abs/2612.41063",
+   "pdf": "https://arxiv.org/pdf/2612.41063"
+  },
+  {
+   "id": "2612.40711",
+   "type": "new",
+   "title": "Packing paths in digraphs and the Beineke--Harary conjecture",
+   "authors": [
+    "Hongxi Liu",
+    "Leilei Zhang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "A central question in mixed connectivity is what cuts that combine vertex and edge deletions imply about the existence of disjoint paths. In these paper, we prove the 1967 conjecture of Beineke and Harary on mixed connectivity in the stronger form proposed by Enomoto and Kaneko. A pair $(k,\\ell)$ is a connectivity pair for distinct vertices $u$ and $v$ if deleting $k$ other vertices and $\\ell$ remaining edges separates them, and neither count can be reduced without increasing the other. We show that for every such pair with $\\ell\\ge 1$, there are $k+\\ell$ pairwise edge-disjoint $(u,v)$-paths, of which $k+1$ are pairwise internally vertex-disjoint. Both bounds are simultaneously sharp.",
+   "abs": "https://arxiv.org/abs/2612.40711",
+   "pdf": "https://arxiv.org/pdf/2612.40711"
+  },
+  {
+   "id": "2612.39918",
+   "type": "cross",
+   "title": "Diameter of $\\mathrm{SL}_n(\\mathbf{F}_q)$ with generating sets containing an element of bounded support",
+   "authors": [
+    "Urban Jezernik",
+    "Matevž Miščič"
+   ],
+   "categories": [
+    "math.GR",
+    "math.CO"
+   ],
+   "primary": "math.GR",
+   "comments": "34 pages",
+   "abstract": "Let $A$ be a symmetric generating set of $\\mathrm{SL}_n(\\mathbf{F}_q)$ containing a nonidentity element whose fixed space has codimension at most $s$. We show that every element of $\\mathrm{SL}_n(\\mathbf{F}_q)$ is a product of at most $(n\\log q)^{C(s)}$ elements of $A$, where $C(s)=\\exp(\\exp(O(s^{10}\\log s)))$ for $s\\geq 2$. For each fixed $s$, this confirms Babai's conjecture for such generating sets. When $s=1$ the element is a transvection, and this is a theorem of Halasi, Garonzi-Halasi-Somlai and Eberhard. Our proof builds on this case, as we assemble a transvection from a few conjugates of the given element. We record configurations of such conjugates in a Gram matrix whose size depends only on $s$, so that the ones we need are described by polynomials of bounded degree, and escape from subvarieties then finds them among conjugates by short words. Over small fields, a single conjugate suffices by an adaptation of the commutator trick of Babai, Beals and Seress for permutations. Over large fields, three conjugates in general position instead generate a classical group of degree $3s$ up to bounded index, where Babai's conjecture is known to hold.",
+   "abs": "https://arxiv.org/abs/2612.39918",
+   "pdf": "https://arxiv.org/pdf/2612.39918"
+  },
+  {
+   "id": "2612.40703",
+   "type": "new",
+   "title": "Counting antichains in $[t]^n$ by flux, for large $t$",
+   "authors": [
+    "Rotem Ashkenazi"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "33 pages, 1 figure. Lean 4 formalization of part of the results included as ancillary files",
+   "abstract": "Let $\\alpha([t]^n)$ be the number of antichains in $[t]^n=\\{0,\\dots,t-1\\}^n$ with the coordinatewise order, and $\\ell$ the size of a largest one. We prove that $\\log_2\\alpha([t]^n)=(1+2^{-\\Theta(n)})\\ell$ if $t\\ge e^{\\theta n}$ with $\\theta>0$ fixed. Falgas-Ravry, Räty and Tomon suggested this for all $t$. It was known for $t\\le cn/(\\log n)^4$, by work of Korshunov, of Jenssen, Park and Sarantis, and, in a recent preprint, of the author; the range in between remains open. We also improve by a factor $\\log n$ the best relative error known to hold for all $n,t\\ge2$, and for $t\\ge e^{\\theta n}$ we describe the size and the average shape of a typical antichain. Antichains correspond to down-sets. We fix a flow on $[t]^n$ for which at most $\\ell$ units leave any down-set, and show that few down-sets have a small outflow. This needs a normalized matching flow whose weights near the middle are $O(1/n)$, uniformly in $t$, which we obtain by repeatedly halving the set of coordinates. The same flow gives a supersaturation theorem of the form proposed by Noel, Scott and Sudakov, with constants independent of $t$.",
+   "abs": "https://arxiv.org/abs/2612.40703",
+   "pdf": "https://arxiv.org/pdf/2612.40703"
+  }
+ ],
+ "surveys": [
+  {
+   "id": "2612.40705",
+   "type": "new",
+   "title": "A proof of the density Hales-Jewett theorem",
+   "authors": [
+    "Jan Hubička",
+    "Matěj Konečný",
+    "Stevo Todorčević"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.DM",
+    "math.LO"
+   ],
+   "primary": "math.CO",
+   "comments": "7 pages. The proof is fully formalized in Lean 4. The formalization is available at this https URL",
+   "abstract": "We give a fully self-contained combinatorial proof of the density Hales-Jewett theorem by induction on the alphabet size, packing subspaces in individual sections of insensitive sets and using double counting of substitutions.",
+   "abs": "https://arxiv.org/abs/2612.40705",
+   "pdf": "https://arxiv.org/pdf/2612.40705"
+  }
+ ],
+ "listed_new": 73,
+ "listed_cross": 17
+}
