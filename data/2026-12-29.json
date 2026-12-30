@@ -1,0 +1,601 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T14:06:54Z",
+ "status": "final",
+ "source": "https://arxiv.org/list/math.CO/new",
+ "screened": 233,
+ "screened_new": 177,
+ "screened_cross": 56,
+ "scored": 233,
+ "shown": 30,
+ "order": "random",
+ "papers": [
+  {
+   "id": "2612.43873",
+   "type": "cross",
+   "title": "Small weak $\\varepsilon$-nets in the plane: the exact constant for three points is $1/2$, and tighter bounds for more",
+   "authors": [
+    "Wenkun He"
+   ],
+   "categories": [
+    "cs.CG",
+    "math.CO",
+    "math.MG"
+   ],
+   "primary": "cs.CG",
+   "comments": "67 pages, 7 figures. Lean 4 proofs: this https URL",
+   "abstract": "For each positive integer $k$, let $\\varepsilon_k$ be the least real number such that for every finite set $P$ in the plane, some set of at most $k$ points of the plane meets every convex set containing more than $\\varepsilon_k|P|$ points of $P$. We prove that $\\varepsilon_3=1/2$, which closes the interval $[5/11,8/15]$ of Mustafa and Ray. We also prove $4/9\\le\\varepsilon_4\\le6/13$ and $2/5\\le\\varepsilon_5\\le5/12$, where the best previous intervals were $[2/7,1/2]$ and $[20/79,10/21]$, and we give lower bounds for $6\\le k\\le9$. Together with published recurrences, the new upper bounds for three, four and five points improve the upper bounds for most $k\\le20$. The value $\\varepsilon_3=1/2$ implies that three candidates suffice for a Condorcet-winning set in every planar Euclidean election, and that three points secure at least half of the voters against any single opposing point in the Euclidean one-round discrete Voronoi game. Table 5 gives the precise Lean 4 statements verified for Theorems 1 and 2 and the election result.",
+   "abs": "https://arxiv.org/abs/2612.43873",
+   "pdf": "https://arxiv.org/pdf/2612.43873"
+  },
+  {
+   "id": "2612.44343",
+   "type": "new",
+   "title": "Recovery of planted independent sets and pointwise anti-concentration of the independence number",
+   "authors": [
+    "Yiming Chen",
+    "Xiaofan Guo"
+   ],
+   "categories": [
+    "math.CO",
+    "math.ST"
+   ],
+   "primary": "math.CO",
+   "comments": "44 pages",
+   "abstract": "We study the recovery of a planted independent set in the Erdős--Rényi random graph $G_{n,p}$, where $p=n^{-1+\\delta}$ for fixed $0<\\delta<1/3$. For exact recovery, we show that when the planted size $k$ is the upper $\\tau$-quantile of the independence number before planting, the optimal success probability is $\\frac{\\tau+o(1)}{\\binom{n}{k}(1-p)^{\\binom{k}{2}}}$ for any fixed $\\tau\\in(0,1)$. For almost-exact recovery, let $k_0$ be the largest integer $j$ with $\\binom nj(1-p)^{\\binom j2}\\ge1$. If $k_0-k=(x+o(1))\\frac{4\\log^2(np)}{e^2np^2}$ for fixed $x\\ne1+2\\log 2$, then \\[\\sup_{\\substack{\\widehat S=\\widehat S(G)\\\\|\\widehat S|=k}}\\frac{\\mathbb E_*|\\widehat S\\cap S|}{k}\\longrightarrow\\begin{cases}1, & x<1+2\\log 2,\\\\ 0, & x>1+2\\log 2.\\end{cases}\\] By complementation, this gives a second-order refinement of the all-or-nothing threshold of Mossel et al. [43] for planted cliques. For $1/4<\\delta<1/3$, we also obtain Gaussian profiles for the optimal list recovery probability and the normalized minimum mean squared error. As an application, we derive asymptotics for the optimal probability of recovering a hidden community with a small Hamming error, where edges occur with probability $cp$ inside the community and $p$ elsewhere, for fixed $0<c<1$. A key tool for exact and small-error recovery is the pointwise anti-concentration inequality \\[\\sup_{j\\in\\mathbb Z}\\mathbb P\\bigl(\\alpha(G_{n,p})=j\\bigr)\\le C_\\delta\\frac{np^{3/2}}{\\log n},\\] which resolves a conjecture of Bohman and Hofstad [7].",
+   "abs": "https://arxiv.org/abs/2612.44343",
+   "pdf": "https://arxiv.org/pdf/2612.44343"
+  },
+  {
+   "id": "2612.45155",
+   "type": "new",
+   "title": "List $3$-coloring graphs with no long induced paths",
+   "authors": [
+    "Shenwei Huang",
+    "Yidong Zhou"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "For each fixed positive integer $t$, we give a deterministic polynomial-time algorithm for list $3$-coloring graphs with no induced path on $t$ vertices. Given an $n$-vertex graph in this class and lists drawn from a common palette of three colors, the algorithm constructs a coloring respecting the lists or determines that none exists. For $t\\ge3$ its running time is at most $(n+2)^{O(t^{12}\\log^4 t)}$. The algorithm also finds a coloring of minimum total cost when the allowed vertex-color pairs have integer costs.",
+   "abs": "https://arxiv.org/abs/2612.45155",
+   "pdf": "https://arxiv.org/pdf/2612.45155"
+  },
+  {
+   "id": "2612.42160",
+   "type": "new",
+   "title": "Rainbow matchings and the rainbow Hilton-Milner theorem for uniform hypergraphs",
+   "authors": [
+    "Cheng Chi",
+    "Hongliang Lu",
+    "Shuang Sun",
+    "Yan Wang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "A rainbow matching in $s+1$ families $\\mathcal F_1,\\ldots,\\mathcal F_{s+1}\\subseteq\\binom{[n]}k$ consists of $s+1$ pairwise disjoint edges, one from each family. A common $s$-cover is an $s$-set meeting every edge of every family. Fix an integer $k\\ge3$ and let $s$ be sufficiently large in terms of $k$. For $n\\ge k(s+1)$, we prove that if the families have no rainbow matching and satisfy \\[ |\\mathcal F_i|\\ge\\binom{k(s+1)-1}k \\text{ and } |\\mathcal F_i|>\\binom nk-\\binom{n-s}k-\\binom{n-s-k}{k-1}+1 \\] for every $i\\in[s+1]$, then either the families have a unique common $s$-cover or $\\mathcal F_1=\\cdots=\\mathcal F_{s+1}=\\binom Qk$ for some $(k(s+1)-1)$-set $Q\\subseteq[n]$. Moreover, both bounds are sharp as $n$ varies. As a first corollary, we settle the rainbow Erdős matching conjecture of Aharoni and Howard and of Huang, Loh and Sudakov in this range and characterize all extremal systems. As a second corollary, we resolve the rainbow Hilton--Milner conjecture of Lu, Wang and Yu in the same range.",
+   "abs": "https://arxiv.org/abs/2612.42160",
+   "pdf": "https://arxiv.org/pdf/2612.42160"
+  },
+  {
+   "id": "2612.43965",
+   "type": "new",
+   "title": "Sharp bounds for piercing $d$-intervals",
+   "authors": [
+    "Chaya Keller"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.CG"
+   ],
+   "primary": "math.CO",
+   "comments": "4 pages",
+   "abstract": "For every fixed $r\\ge 2$, we give a simple construction of a finite family of $d$-intervals on the line in which every $r$ members have a common point, yet $\\Omega_r(d^{r/(r-1)})$ points are needed to pierce the family. This bound is tight up to a constant factor depending only on $r$. For $r=3$, the resulting bound of $\\Theta(d^{3/2})$ answers a question of Matoušek from 2001. For $r=2$, the bound of $\\Theta(d^2)$ answers questions of Alon and Tardos from 1998.",
+   "abs": "https://arxiv.org/abs/2612.43965",
+   "pdf": "https://arxiv.org/pdf/2612.43965"
+  },
+  {
+   "id": "2612.43571",
+   "type": "new",
+   "title": "Vertex deletion and connectivity in digraphs",
+   "authors": [
+    "Jifu Lin",
+    "Hechao Liu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We settle four conjectures of Mader concerning connectivity in digraphs, two affirmatively and two negatively. For positive integers $k,\\ell,m$, let $D$ be a $k$-strong digraph of minimum semidegree at least $2k\\ell+m-1$. We prove that $D$ contains a nonempty subdigraph $H$ with $\\max\\{\\delta^+(H),\\delta^-(H)\\}\\ge m-1$ such that $D-W$ is $k$-strong for every $W\\subseteq V(H)$ of size at most $\\ell$. We give sharper bounds and extend the result to $k$-arc-connectivity. We deduce that every critically $k$-arc-connected digraph has minimum semidegree at most $2k-1$, with equality possible for every $k$. We disprove both path conjectures by constructing oriented graphs and general digraphs in which deleting any weakly connected set of the prescribed order destroys $k$-strong connectivity. In each class the minimum semidegree can exceed the proposed bound by an arbitrarily large constant. We also settle the arc-deletion conjecture of Chu, Park and Ryu for paths of order three and bound the number of possible middle vertices.",
+   "abs": "https://arxiv.org/abs/2612.43571",
+   "pdf": "https://arxiv.org/pdf/2612.43571"
+  },
+  {
+   "id": "2612.43083",
+   "type": "cross",
+   "title": "Dichotomy for Complexity of Graph Covering Testing",
+   "authors": [
+    "Pavel Klavík",
+    "Kamila Klavíková",
+    "Jan Kratochvíl"
+   ],
+   "categories": [
+    "cs.CC",
+    "cs.DM",
+    "math.CO"
+   ],
+   "primary": "cs.CC",
+   "comments": "",
+   "abstract": "We resolve the 35-year-old problem of classifying the complexity of $H$-Cover posed by Abello, Fellows, and Stillwell in 1991. For a fixed connected graph $H$, the problem asks whether an input graph $G$ admits a locally bijective homomorphism to $H$. We prove that $H$-Cover is either polynomial-time solvable for arbitrary inputs or $\\mathsf{NP}$-complete even for simple inputs. The proof reduces the classification to the finite CSP dichotomy. For each $H$, we construct an equivalent constraint satisfaction problem with only unary and binary relations. Both reductions run in linear time for fixed $H$. We also give two combinatorial conditions on $H$ that imply $\\mathsf{NP}$-completeness. For the remaining targets, we characterize the resulting constraint problems up to primitive-positive equivalence using bijections, two-to-one maps and the involutions that exchange the two elements of each fiber.",
+   "abs": "https://arxiv.org/abs/2612.43083",
+   "pdf": "https://arxiv.org/pdf/2612.43083"
+  },
+  {
+   "id": "2612.45152",
+   "type": "new",
+   "title": "Sharp degree sums for Hamilton cycles in large oriented graphs",
+   "authors": [
+    "Gengtao Liu",
+    "Ke Zhao"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $\\delta(G)$, $\\delta^+(G)$ and $\\delta^-(G)$ denote the minimum degree, outdegree and indegree of an oriented graph $G$, respectively. Häggkvist conjectured that every such graph of order $n$ with $\\delta(G)+\\delta^+(G)+\\delta^-(G)>(3n-3)/2$ contains a Hamilton cycle. Kelly, Kühn and Osthus proved an asymptotic version of this conjecture for large oriented graphs. The main result of this paper states that every sufficiently large oriented graph $G$ of order $n$ with $\\delta(G)+\\delta^+(G)+\\delta^-(G)\\ge \\lfloor(3n-4)/2\\rfloor$ contains a Hamilton cycle if and only if $G$ is strong and has a cycle factor. In particular, the bounds $\\lfloor(3n-4)/2\\rfloor+1$ and $\\lceil(3n-4)/2\\rceil$ on the degree sum guarantee a Hamilton cycle in arbitrary and strong oriented graphs, respectively. Both bounds are sharp for every sufficiently large $n$. This confirms Häggkvist's conjecture for sufficiently large $n$.",
+   "abs": "https://arxiv.org/abs/2612.45152",
+   "pdf": "https://arxiv.org/pdf/2612.45152"
+  },
+  {
+   "id": "2612.44104",
+   "type": "new",
+   "title": "Subquartic graphs are strongly 20-edge-choosable",
+   "authors": [
+    "Kecai Deng",
+    "Gexin Yu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "6 pages, 1 figure",
+   "abstract": "We prove that every subquartic graph has list strong chromatic index at most 20. This sharp bound implies the Erdős--Nešetřil conjecture for $\\Delta=4$.",
+   "abs": "https://arxiv.org/abs/2612.44104",
+   "pdf": "https://arxiv.org/pdf/2612.44104"
+  },
+  {
+   "id": "2612.45201",
+   "type": "new",
+   "title": "$1324$-avoiding is not P-recursive",
+   "authors": [
+    "Rong-Hua Wang",
+    "Michael X.X. Zhong"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $a_n$ denote the number of permutations of length $n$ avoiding the pattern $1324$. We prove that the sequence $(a_n)_{n\\ge0}$ is not P-recursive. Equivalently, its ordinary generating function $A(x)=\\sum_{n\\ge0}a_nx^n$ is not D-finite. Bóna's injection bounds $a_n$ by the number of skew indecomposable $1324$-avoiders of length $n+1$. We encode these permutations as walks carrying an ordered list of colours. By estimating the probability that the colour counts on the two sides of a cut match, we obtain $a_nR^n\\le \\exp(-c\\log n\\,\\log\\log n)$ for some $c>0$ and all sufficiently large $n$, where $R$ is the radius of convergence of $A$. Consequently, every derivative of $A$ has a finite left limit at $R$, which rules out D-finiteness by a criterion of Bell and Mishna. We also prove that, for every integer $q\\ge1$, the $q$ series $\\sum_{n\\ge0}a_{qn+r}x^{qn+r}$, $0\\le r<q$, are algebraically independent over $\\mathbb C(x)$.",
+   "abs": "https://arxiv.org/abs/2612.45201",
+   "pdf": "https://arxiv.org/pdf/2612.45201"
+  },
+  {
+   "id": "2612.42014",
+   "type": "new",
+   "title": "The Erdős-Gyárfás conjecture for graphs of large girth",
+   "authors": [
+    "Fuhong Ma"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Erdős and Gyárfás asked whether every graph of minimum degree at least three contains a cycle whose length is a power of two. We prove that every graph of minimum degree at least three and sufficiently large girth contains a cycle whose length is a power of two. In fact, if such a graph has order \\(n\\) and girth \\(g\\), then for some \\(t\\) with \\(3g/10\\le t\\le\\log n\\) it contains a cycle of every even length in \\([t^9,t^{10}]\\). This also gives a quantitative answer to a question of Ma on consecutive even cycle lengths.",
+   "abs": "https://arxiv.org/abs/2612.42014",
+   "pdf": "https://arxiv.org/pdf/2612.42014"
+  },
+  {
+   "id": "2612.44200",
+   "type": "cross",
+   "title": "Proper Sample Compression Requires Exponential Size",
+   "authors": [
+    "Steve Hanneke",
+    "Amirreza Shaeiri"
+   ],
+   "categories": [
+    "stat.ML",
+    "cs.LG",
+    "math.CO",
+    "math.ST"
+   ],
+   "primary": "stat.ML",
+   "comments": "",
+   "abstract": "A sample compression scheme is proper if the reconstructed hypothesis always belongs to the concept class. We prove that for every sufficiently large $d$, there is a countable binary concept class of VC dimension $d$ on a countable domain for which every proper scheme must retain $2^{\\Omega(d)}$ examples, even with an arbitrarily large but fixed amount of side information. The lower bound already holds for samples on which exactly one concept in the class agrees with the all-zero labeling. Together with the recent upper bound of Chernikov (2026), this gives the proper sample compression theorem: as a function of $d$, the smallest total size that suffices for proper compression of every class of VC dimension $d$ is $2^{\\Theta(d)}$. In particular, our result refutes the proper variant of the linear sample compression conjecture and, in answer to a question of Chernikov, rules out any polynomial bound.",
+   "abs": "https://arxiv.org/abs/2612.44200",
+   "pdf": "https://arxiv.org/pdf/2612.44200"
+  },
+  {
+   "id": "2612.43924",
+   "type": "new",
+   "title": "Seymour's edge-coloring conjecture for planar $r$-graphs",
+   "authors": [
+    "Ping Jiang",
+    "Yulai Ma",
+    "Yongtang Shi"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "14 Pages",
+   "abstract": "An $r$-regular graph is an $r$-graph if every odd set of vertices is joined to its complement by at least $r$ edges. Seymour conjectured that every planar $r$-graph admits a proper $r$-edge-coloring. For $r=3$, this is equivalent to the Four Color Theorem. In this paper we prove Seymour's conjecture. For $r\\geq 8$, we use a recoloring lemma for digraphs to find a perfect matching $M$ of a minimum counterexample $G$ such that $G-M$ is an $(r-1)$-graph. Combining our theorem with a result of Lee, we show that the cut polytope of a simple graph is normal if and only if the graph has no $K_5$-minor, as conjectured by Sturmfels and Sullivant.",
+   "abs": "https://arxiv.org/abs/2612.43924",
+   "pdf": "https://arxiv.org/pdf/2612.43924"
+  },
+  {
+   "id": "2612.44632",
+   "type": "new",
+   "title": "The k-page crossing number of the complete graph",
+   "authors": [
+    "Philipp Hungerländer (University of Klagenfurt and Anexia Holding GmbH)"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.CG",
+    "cs.LO"
+   ],
+   "primary": "math.CO",
+   "comments": "49 pages, 7 figures, 4 tables. Lean 4 formalization: this https URL and this https URL",
+   "abstract": "In a $k$-page drawing of a graph, all vertices lie on a line and every edge lies in one of $k$ half-planes bounded by this line. We determine the minimum number $\\nu_k(K_n)$ of crossings in such a drawing of the complete graph: for all $k$ and $n$, $\\nu_k(K_n)=\\frac12\\sum_{j=1}^{\\lfloor n/k\\rfloor}(j-1)(n-1-j)(n-kj)$. This value was conjectured by de Klerk, Pasechnik and Salazar, and implicitly already by Blažek and Koman in 1964. Before, it was known only for $k\\le2$, $n\\le3k$ and some small $n$. The proof is short and elementary: we prove a sharp lower bound for the number of crossings on a single page in which the weight of an edge depends only on the number of vertices between its ends, and we add it over the $k$ pages. For $n>2k$ we also describe all optimal drawings of $K_n$. If $k$ divides $n$, the optimal drawing is essentially unique. If not, there are several essentially different ones for $n\\ge7$. We determine their number, exactly for two and three pages, and up to a constant factor for every fixed $k$. The inequality for one page also gives a crossing lemma for $k$-page drawings of arbitrary graphs. Its leading constant is best possible up to a factor of at most $1+\\frac1{2k}$. We show that the best constant lies between $0.08$ and $0.093$ for two pages. For one page it lies between $0.24$ and $0.25$, below the conjectured value $1/3$, and for interval graphs it is $1/4$. For complete bipartite graphs and $k\\ge4$ we show that the known drawings are asymptotically optimal up to a factor of at most $\\frac85$. For large $q$ we also improve the upper bounds for the number of edges of outer $q$-planar and two-layer $q$-planar graphs, and in the second case the new constant is best possible. All theorems and propositions are proved formally in Lean 4. The author directed the work, and a large language model developed most of the arguments and wrote the formal proof.",
+   "abs": "https://arxiv.org/abs/2612.44632",
+   "pdf": "https://arxiv.org/pdf/2612.44632"
+  },
+  {
+   "id": "2612.42143",
+   "type": "cross",
+   "title": "Maximum Independent Set in Even-Hole-Free Graphs in Polynomial Time",
+   "authors": [
+    "Duc A. Hoang"
+   ],
+   "categories": [
+    "cs.DS",
+    "cs.DM",
+    "math.CO"
+   ],
+   "primary": "cs.DS",
+   "comments": "A Lean formalization of our results is available at this https URL",
+   "abstract": "An independent set of a graph is a set of pairwise nonadjacent vertices. Given a graph, Maximum Independent Set asks for an independent set of maximum size. A hole is an induced cycle of length at least four, and a graph is even-hole-free if it contains no hole of even length. The complexity of Maximum Independent Set on even-hole-free graphs has been open for many years, and a quasipolynomial-time algorithm for it is known. We show that Maximum Independent Set can be solved in polynomial time on even-hole-free graphs. More precisely, we give an algorithm that finds a maximum independent set of every $n$-vertex even-hole-free graph in time polynomial in $n$.",
+   "abs": "https://arxiv.org/abs/2612.42143",
+   "pdf": "https://arxiv.org/pdf/2612.42143"
+  },
+  {
+   "id": "2612.44175",
+   "type": "cross",
+   "title": "Lee--Yang Circle Theorem for the $O(D)$ Model",
+   "authors": [
+    "Dang-Zheng Liu"
+   ],
+   "categories": [
+    "math.PR",
+    "math.CO"
+   ],
+   "primary": "math.PR",
+   "comments": "19 pages",
+   "abstract": "We prove, for every \\(D\\ge2\\), a Lee--Yang circle theorem for the \\(O(D)\\) model on arbitrary finite graphs, thereby resolving Simon's open problem.",
+   "abs": "https://arxiv.org/abs/2612.44175",
+   "pdf": "https://arxiv.org/pdf/2612.44175"
+  },
+  {
+   "id": "2612.43080",
+   "type": "new",
+   "title": "A linear bound for prescribed edges in matching covered graphs",
+   "authors": [
+    "Yaxian Zhang",
+    "Fuliang Lu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "In 1983, Lovász conjectured that any $k$ prescribed edges of a matching covered graph lie in a conformal matching covered subgraph whose cyclomatic number is bounded in terms of $k$ alone. We prove this conjecture and show that the optimal bound grows linearly with $k$. More precisely, the least such bound $g^*(k)$ satisfies $1+8(k-2)\\le g^*(k)\\le 1+74(k-2)$ for~$k\\ge2$. For $k\\ge3$, the lower bound holds even for simple planar bricks of maximum degree at most five. For three prescribed edges, our examples and a result of de Carvalho and Little give $g^*(3)=9$. For bipartite graphs, we prove the sharp bound $k-1$.",
+   "abs": "https://arxiv.org/abs/2612.43080",
+   "pdf": "https://arxiv.org/pdf/2612.43080"
+  },
+  {
+   "id": "2612.41903",
+   "type": "new",
+   "title": "The sharp threshold for the Turan number of friendship graphs",
+   "authors": [
+    "Ailian Chen",
+    "Jiahuang Lin"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $F_r$ consist of $r$ triangles sharing a vertex and otherwise vertex-disjoint. Erdős, Füredi, Gould and Gunderson proved that $\\ex(n,F_r)=\\lfloor n^2/4\\rfloor+f_r$ for $n\\ge50r^2$, where $f_r=r^2-r$ for odd $r$ and $f_r=r^2-3r/2$ for even $r$. We prove their conjecture that the formula holds for $n\\ge4r$. The sharp threshold $n_*(r)$ is $4r-1$ for odd $r\\ge3$ and $4r-3$ for even $r\\ge2$. For $r\\ge3$, the formula overestimates the Turán number at order $n_*(r)-1$ by exactly one. We characterize all extremal graphs for $n\\ge n_*(r)$. The key step uses two Tutte--Berge barriers to select vertices to move from one part of a partition to the other.",
+   "abs": "https://arxiv.org/abs/2612.41903",
+   "pdf": "https://arxiv.org/pdf/2612.41903"
+  },
+  {
+   "id": "2612.43706",
+   "type": "new",
+   "title": "Forbidden cycle lengths in graphs: Average degree, chromatic number and Turán numbers",
+   "authors": [
+    "Zhen Liu",
+    "Chenglong Yu",
+    "Qinghou Zeng"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Erdős and Mihók asked which sequences of integers meet the cycle lengths of every graph of sufficiently large average degree, and which do so for sufficiently large chromatic number. We answer both questions. For average degree, the even terms must form an infinite sequence $e_1<e_2<\\cdots$ with $\\log e_{i+1}=O(e_i)$, and this condition suffices. For chromatic number, let $a_i$ be the largest even term among the first $i$ terms of $3\\le\\sigma_1<\\sigma_2<\\cdots$, or zero if none exists. The exact condition is $\\log\\sigma_{i+1}=O(a_i+\\log\\sigma_i)$. Thus sequences of odd integers may grow polynomially, while sequences of even integers may grow exponentially. The average degree criterion answers Montgomery's question on exponential gaps. We use short cycles to adjust path lengths with fixed ends and random partitions to control edge deletions across several length scales. We prove that in every graph of infinite chromatic number the odd cycle lengths have upper logarithmic density $1/2$ and all cycle lengths together have upper logarithmic density $1$, answering two questions of Erdős. For finite graphs of chromatic number $k$ we obtain the lower bound $\\frac{1}{2}\\log k-O(1)$ for the sum of the reciprocals of the distinct odd cycle lengths, answering a question of Sudakov and Verstraëte. We also prove $\\mathrm{ex}(n,C_{2k})\\le Cn\\max\\{k,n^{2/k}\\}$ for $2\\le k\\le n/2$. Up to constant factors, the transition to order $kn$ occurs at $k=\\log n/\\log\\log n$. For the multicolour Ramsey number $\\mathrm{R}_r(C_{2k})$, the corresponding transition to order $kr$ occurs at $k=\\log r/\\log\\log r$, again up to constant factors.",
+   "abs": "https://arxiv.org/abs/2612.43706",
+   "pdf": "https://arxiv.org/pdf/2612.43706"
+  },
+  {
+   "id": "2612.44961",
+   "type": "new",
+   "title": "The Bounded-Linear Dichotomy in Poset Saturation is False",
+   "authors": [
+    "Maria-Romina Ivan",
+    "Sean Jaffe"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "11 pages, 15 figures",
+   "abstract": "Given a finite poset $\\mathcal P$, the size of the smallest $\\mathcal F\\subseteq\\mathcal P([n])$ such that it does not contain an induced copy of $\\mathcal P$, but $\\mathcal F\\cup\\{X\\}$ contains such a copy whenever $X\\in\\mathcal P([n])\\setminus\\mathcal F$, is called the saturation number of $\\mathcal P$, denoted by $\\text{sat}^*(n,\\mathcal P)$. One of the main conjectures in poset saturation is that $\\text{sat}^*(n,\\mathcal P)$ exhibits a sharp dichotomy, namely that for a given $\\mathcal P$ the saturation number is either bounded or at least linear in $n$. This has been proven for a wide range of posets such as the antichain, the linear sum of any two posets with an antichain in the middle, and most recently for all posets on at most 4 points. Furthermore, a weaker dichotomy has been established, namely that the saturation number is either bounded or at least $2\\sqrt n$. In this paper we show that the original bounded versus linear conjecture is false, that 4 points is the exact threshold, and that the bounded or at least $\\sqrt n$ dichotomy is not just a theoretical possibility. More precisely, we exhibit a 5-point poset whose saturation number is $\\Theta(\\sqrt n)$.",
+   "abs": "https://arxiv.org/abs/2612.44961",
+   "pdf": "https://arxiv.org/pdf/2612.44961"
+  },
+  {
+   "id": "2612.43607",
+   "type": "new",
+   "title": "A solution to Kotzig's problem on tournaments",
+   "authors": [
+    "Yulai Ma",
+    "Jiaxiang Yang"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "A tournament is an orientation of a complete graph. A tournament is Kotzig if deleting any one vertex produces the same isomorphism type. We prove that a nonempty finite tournament is Kotzig if and only if it is obtained by replacing every vertex of a vertex-transitive tournament by a copy of the same transitive tournament or by a copy of the same tournament obtained by deleting one vertex from an arc-transitive tournament on at least three vertices. Our result solves a problem posed by Kotzig in 1973 and recorded by Bondy and Murty [Graph Theory with Applications (1976), Problem 45, p.~252].",
+   "abs": "https://arxiv.org/abs/2612.43607",
+   "pdf": "https://arxiv.org/pdf/2612.43607"
+  },
+  {
+   "id": "2612.43242",
+   "type": "new",
+   "title": "Ackermann hidden in the chords of cycles",
+   "authors": [
+    "Jaehoon Kim"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Hamburger and Szegedy asked whether a sufficiently large constant average degree forces a cycle with at least as many chords as vertices. We prove that this is not true. In fact, the maximum number of edges in an $n$-vertex graph with no such cycle is $(1+o(1))n\\alpha(n)/\\log\\alpha(n)$, where $\\alpha$ is the inverse Ackermann function and logarithms have base two. This improves the previous upper bound $O(n\\log^8 n)$ of Draganić, Methuku, Munhá Correia and Sudakov. More generally, for $0<c\\leq n$, the maximum number of edges when every cycle $C$ has less than $c|C|$ chords is \\[ \\Theta\\!\\left(n\\left(1+c+\\frac{\\alpha(n)}{\\log(2+\\alpha(n)/c)}\\right)\\right). \\] If $c=\\Theta(1)$, the maximum is again $(1+o(1))n\\alpha(n)/\\log\\alpha(n)$. On the other hand, the maximum is $\\Theta((1+c)n)$ if the maximum degree of the graph is at most the Ackermann function of its average degree. We also consider the case where $c(k)$ depends on the length $k$ of the cycle. We determine the maximum up to a multiplicative constant factor when $c(k)$ satisfies natural growth conditions.",
+   "abs": "https://arxiv.org/abs/2612.43242",
+   "pdf": "https://arxiv.org/pdf/2612.43242"
+  },
+  {
+   "id": "2612.43673",
+   "type": "new",
+   "title": "Power bounds for sum-free subsets of sets of integers",
+   "authors": [
+    "Dongchun Han",
+    "Qinghai Zhong"
+   ],
+   "categories": [
+    "math.CO",
+    "math.NT"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $\\mathsf S(N)$ be the largest integer $k$ such that every set of $N$ positive integers contains a sum-free subset of size $k$. Erdős proved that $\\mathsf S(N)\\ge N/3$, and Eberhard, Green, and Manners showed that $\\mathsf S(N)=N/3+o(N)$. We prove that there exist absolute constants $0<c_1<c_2<1$ such that $N^{c_1}\\le\\mathsf S(N)-N/3\\le N^{c_2}$ for all sufficiently large $N$. For the lower bound, we combine Fourier analysis with double counting. For the upper bound, we prove a stability theorem for sets with few Schur triples and use hypergraph containers in a probabilistic construction.",
+   "abs": "https://arxiv.org/abs/2612.43673",
+   "pdf": "https://arxiv.org/pdf/2612.43673"
+  },
+  {
+   "id": "2612.43878",
+   "type": "cross",
+   "title": "Weak $\\varepsilon$-nets in the plane: an $O(\\varepsilon^{-3/2})$ upper bound and an $Ω\\bigl(\\varepsilon^{-1}\\log^4\\frac1\\varepsilon\\big/(\\log\\log\\frac1\\varepsilon)^3\\bigr)$ lower bound",
+   "authors": [
+    "Wenkun He"
+   ],
+   "categories": [
+    "cs.CG",
+    "math.CO",
+    "math.MG"
+   ],
+   "primary": "cs.CG",
+   "comments": "52 pages, 7 figures. Lean 4 proofs: this https URL",
+   "abstract": "For a finite planar set $P$, a weak $\\varepsilon$-net is a finite set of points anywhere in the plane that hits every convex set containing more than $\\varepsilon|P|$ points of $P$. For $0<\\varepsilon\\le1$ we show that $O(\\varepsilon^{-3/2})$ points suffice. This removes the factor $\\varepsilon^{-\\gamma}$ from Rubin's bound $O(\\varepsilon^{-3/2-\\gamma})$ for every fixed $\\gamma>0$. As $\\varepsilon\\to0^+$, the worst-case minimum net size is $\\Omega\\bigl(\\varepsilon^{-1}\\log^4(1/\\varepsilon)/(\\log\\log(1/\\varepsilon))^3\\bigr)$. The best previous planar order known to us, due to Keller, is $\\varepsilon^{-1}\\log^2(1/\\varepsilon)/(\\log\\log(1/\\varepsilon))^{1/2}$. For each integer $k\\ge1$, write $\\varepsilon_k$ for the least $\\varepsilon$ at which $k$ points suffice for every $P$. Our explicit bounds include $\\varepsilon_k\\le100\\,(\\ln k)^{5/3}k^{-2/3}$ for $k\\ge2$, $k\\,\\varepsilon_k\\ge\\frac3{4\\ln2}\\log_2(1/\\varepsilon_k)$ for every $k$, and $\\varepsilon_k>4/(k+5)$ for $k\\ge22$. The threshold claims in Table 6 are proved in Lean 4.",
+   "abs": "https://arxiv.org/abs/2612.43878",
+   "pdf": "https://arxiv.org/pdf/2612.43878"
+  },
+  {
+   "id": "2612.43509",
+   "type": "new",
+   "title": "MDS conjecture in odd characteristic",
+   "authors": [
+    "Bocong Chen",
+    "Jing Huang",
+    "Hao Wu",
+    "Guanghui Zhang"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.IT"
+   ],
+   "primary": "math.CO",
+   "comments": "20 pages, preliminary version",
+   "abstract": "Let $q$ be an odd prime power. We prove that the maximum length of a linear maximum distance separable code of dimension $2\\le k\\le q$ over $\\F_q$ is $q+1$. We also establish a vanishing result for polynomial identities associated with the minimal linear dependences of an arc over an arbitrary field of odd characteristic.",
+   "abs": "https://arxiv.org/abs/2612.43509",
+   "pdf": "https://arxiv.org/pdf/2612.43509"
+  },
+  {
+   "id": "2612.44886",
+   "type": "new",
+   "title": "A crossing lemma with constant 2/27",
+   "authors": [
+    "Philipp Hungerländer (University of Klagenfurt and Anexia Holding GmbH)"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.CG",
+    "cs.LO"
+   ],
+   "primary": "math.CO",
+   "comments": "21 pages, 1 figure, 2 tables. Lean 4 formalization: this https URL and this https URL",
+   "abstract": "We prove that every graph with $n$ vertices and $e\\ge3n$ edges has crossing number at least $e(e-3n)(2e-3n)/(27n^2)$. So the crossing lemma $\\mathrm{cr}(G)\\ge c e^3/n^2$ holds with every constant $c<2/27=1/13.5$ if $e/n$ is sufficiently large, for example with $c=1/24$ for $e\\ge9.2 n$. The best earlier constants were $1/27.3$ and, in a recent preprint, $1/26.42$. It is known that the constant cannot be larger than $8/(9\\pi^2)\\approx1/11.1$. The bound follows from the inequality $\\mathrm{cr}(G)\\ge\\binom{r}{2}(e-(r+1)n+\\binom{r+2}{2})$ for all integers $r$ with $1\\le r<n$. This inequality contains both Euler's bound $e-3n+6$ and the Harary-Hill conjecture. An analogous inequality for bipartite graphs contains the Zarankiewicz conjecture, and it shows that every bipartite graph with $N$ vertices and $e$ edges has at least $(e-2N)(2e-N)^2/(27N^2)$ crossings. So for bipartite graphs every constant below $4/27$ is possible; the best earlier constants were $1/16.5$ and, in a recent preprint, $1/15.723$. As an application, we get a short proof of Albertson's conjecture for all chromatic numbers that are at least $18$. The smaller cases were known, and a recent preprint contains a different proof for all cases. This conjecture says that every graph has at least as many crossings as the complete graph with the same chromatic number. The proof of the inequalities is short. It uses a topological lemma and other ideas from OpenAI's recent proofs of the Harary-Hill and Zarankiewicz conjectures. All theorems and corollaries are proved formally in Lean 4, building on OpenAI's formal proofs. The author directed the work, and a large language model developed most of the arguments and wrote the new parts of the formal proof; see the disclosure at the end of the paper.",
+   "abs": "https://arxiv.org/abs/2612.44886",
+   "pdf": "https://arxiv.org/pdf/2612.44886"
+  },
+  {
+   "id": "2612.43521",
+   "type": "new",
+   "title": "On the minimum number of spanning trees in regular simple graphs",
+   "authors": [
+    "Shaohan Xu",
+    "Fengming Dong",
+    "Kexiang Xu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "Let $\\tau(G)$ denote the number of spanning trees of a graph $G$. For each integer $d\\ge3$, let $\\mathcal C(n,d)$ be the class of connected $d$-regular simple graphs of order $n$ and set $c(d)=\\liminf_{n\\to\\infty}\\bigl\\{\\tau(G)^{1/n}:G\\in\\mathcal C(n,d)\\bigr\\}$. Answering a question of Alon [Random Struct. Algorithms 1 (1990), 175-181], we show that for every integer $d\\ge3$, $c(d)=\\big[(d+1)^{d-2}(d-1)\\big]^{1/(d+1)}$. In fact, the minimum of $\\tau(G)^{1/n}$ over $G\\in\\mathcal C(n,d)$ converges to $c(d)$ as $n\\to\\infty$. For every $G\\in\\mathcal C(n,d)$ we also obtain $\\tau(G)\\ge \\frac{dn}{(d-2)n+2}c(d)^n$, with equality if and only if $G\\cong K_{d+1}$. Moreover, we confirm Robson's conjecture that every connected simple graph of maximum degree at most $d$ and cycle rank $\\mu$ has at least $(d+1)^{2\\mu/d}$ spanning trees. Equality holds precisely for trees and for $K_{d+1}$.",
+   "abs": "https://arxiv.org/abs/2612.43521",
+   "pdf": "https://arxiv.org/pdf/2612.43521"
+  },
+  {
+   "id": "2612.44549",
+   "type": "new",
+   "title": "A dense Hall--Paige conjecture",
+   "authors": [
+    "Wenxu Lu",
+    "Guanghui Wang",
+    "Zhiwei Zhang"
+   ],
+   "categories": [
+    "math.CO",
+    "math.GR"
+   ],
+   "primary": "math.CO",
+   "comments": "30 pages, 2 figures",
+   "abstract": "We prove a dense version of the Hall--Paige theorem, resolving two problems of Müyesser and Pokrovskiy asymptotically. Let $G$ be a finite group of order $n$. For $X,Y,Z\\subseteq G$, a \\emph{complete mapping of $(X,Y,Z)$} is a bijection $\\phi:X\\to Y$ such that $x\\mapsto x\\phi(x)$ is a bijection onto $Z$. Write $\\sigma(U)$ for the sum of the images of the elements of $U$ in the abelianization of $G$. For every fixed $\\varepsilon>0$ and all sufficiently large $n$, any three subsets $X,Y,Z\\subseteq G$ with $|X|=|Y|=|Z|\\geqslant(\\rho_p+\\varepsilon)n$ admit a complete mapping if and only if $\\sigma(X)+\\sigma(Y)=\\sigma(Z)$. Here $p$ is the least prime divisor of $n$ and $\\rho_p=3k(k+1)/(2p(3k-p+1))$ with $k=\\lceil 2(p-1)/3\\rceil$. Examples in cyclic groups show that $\\rho_p$ is asymptotically best possible. We also prove that if $G$ is sufficiently quasirandom, then the sum condition holds automatically and the sharp asymptotic density threshold is $1/2$.",
+   "abs": "https://arxiv.org/abs/2612.44549",
+   "pdf": "https://arxiv.org/pdf/2612.44549"
+  },
+  {
+   "id": "2612.45366",
+   "type": "new",
+   "title": "Motion of primitive coherent configurations",
+   "authors": [
+    "Bohdan Kivva"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "",
+   "abstract": "We prove that every primitive coherent configuration (PCC) $\\mathfrak{X}$ of rank $r\\ge3$ on $n\\ge3$ vertices that is not a \\emph{Cameron sandwich}---an association scheme lying between $\\mathfrak{J}(m,k)^{\\otimes\\ell}$ and the Cameron scheme of $S_m^{(k)}\\wr S_\\ell$---satisfies $$motion(\\mathfrak{X})\\ge\\gamma_r\\cdot n\\quad(\\text{for }n>n_0(r))\\qquad\\text{and}\\qquad motion(\\mathfrak{X})\\ge n / \\exp\\!\\big(13\\sqrt{\\ln n}\\big),$$ where $\\gamma_r=10^{-16}r^{-9}$. This establishes the fixed-rank case of Babai's motion conjecture [7] (as revised by Eberhard [19]), together with a uniform near-linear bound for arbitrary rank. Prior to this work, only the cases of rank~$3$ [2] and rank~$4$ [29], as well as distance-regular graphs [27,30,38], had been resolved. Via Wielandt's theorem, we obtain the corresponding bounds on the alternating thickness $\\theta(Aut(\\mathfrak{X}))$ of every non-sandwich PCC: \\[\\theta(Aut(\\mathfrak{X}))=O(r^9\\log n) \\qquad\\text{and}\\qquad \\theta(Aut(\\mathfrak{X}))\\le\\exp\\!\\big(O(\\sqrt{\\ln n})\\big).\\] This resolves the $n^\\varepsilon$ form of Babai's Thickness Conjecture [3] (with Eberhard's revision) for every $\\varepsilon>0$, and confirms Babai's stronger polylogarithmic thickness conjecture [6] for every fixed rank. Specialized to orbital configurations, these results yield the corresponding motion and thickness bounds for primitive permutation groups without using the classification of finite simple groups. Along the way, we develop several tools of independent interest, including a rank-free local spectral approximation for homogeneous coherent configurations, a distinguishing-from-multiplicity bound, and a harmonic fission theorem for product systems.",
+   "abs": "https://arxiv.org/abs/2612.45366",
+   "pdf": "https://arxiv.org/pdf/2612.45366"
+  },
+  {
+   "id": "2612.45309",
+   "type": "new",
+   "title": "The Weight of Three Flags",
+   "authors": [
+    "Reuven Hodges",
+    "Hanzhang Yin"
+   ],
+   "categories": [
+    "math.CO",
+    "cs.CC",
+    "math.AG"
+   ],
+   "primary": "math.CO",
+   "comments": "108 pages. Lean: this https URL",
+   "abstract": "We prove that Schubert, the problem of computing type A Schubert structure constants, belongs to $\\#\\mathrm{P}$. Together with our earlier reduction from $\\#\\mathrm{SAT}$ to Schubert, this establishes $\\#\\mathrm{P}$-completeness under polynomial-time metric reductions. Our proof rests on a new counting rule arising from the Marsh-Rietsch parametrization of Deodhar components in open Richardson varieties. This rule expresses each Schubert structure constant as a sum of weights indexed by combinatorial objects we call consistent labels. The same labels are consistent in every characteristic, and the weight of each label counts the distinct solutions of the generic Schubert problem that carry it. Each weight is both the absolute value of the determinant of an integer matrix and a ramification index in the field extension generated by the Deodhar parameters of such a solution. A tensor rank argument shows that every solution carries a unique label. Because this argument holds over valued division rings, it also allows us to use noncommuting matrices to test consistency in deterministic polynomial time. We also prove Sottile's transversality conjecture in type A. More generally, in arbitrary characteristic, Schubert cells in general position on any complete or partial flag variety of type A meet transversely at every point of their intersection, in every expected dimension.",
+   "abs": "https://arxiv.org/abs/2612.45309",
+   "pdf": "https://arxiv.org/pdf/2612.45309"
+  }
+ ],
+ "surveys": [
+  {
+   "id": "2612.43846",
+   "type": "new",
+   "title": "A very short disproof of Erdős Problem #113",
+   "authors": [
+    "Zichao Dong"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "2 pages, 2 figures",
+   "abstract": "Erdős and Simonovits conjectured that a bipartite graph $H$ satisfies $\\operatorname{ex}(n, H) = O(n^{3/2})$ if and only if $H$ is $2$-degenerate. Janzer disproved this conjecture, and Dong, Gao, and Liu subsequently gave a shorter disproof. In this note, we present a very short, self-contained disproof combining their construction with a first-moment argument discovered by AI.",
+   "abs": "https://arxiv.org/abs/2612.43846",
+   "pdf": "https://arxiv.org/pdf/2612.43846"
+  },
+  {
+   "id": "2612.41669",
+   "type": "new",
+   "title": "A short proof of Kostochka's theorem on total coloring of multigraphs of maximum degree five",
+   "authors": [
+    "Rongjin Su",
+    "Enqiang Zhu"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "6 pages",
+   "abstract": "We give a short proof of Kostochka's theorem that every loopless multigraph of maximum degree at most five admits a total seven-coloring.",
+   "abs": "https://arxiv.org/abs/2612.41669",
+   "pdf": "https://arxiv.org/pdf/2612.41669"
+  },
+  {
+   "id": "2612.45294",
+   "type": "new",
+   "title": "A note on Gomory-Hu trees",
+   "authors": [
+    "Matt Devos",
+    "Danielle Rogers",
+    "Alexandra Wesolek"
+   ],
+   "categories": [
+    "math.CO"
+   ],
+   "primary": "math.CO",
+   "comments": "10 pages",
+   "abstract": "In 1961 Gomory and Hu published a famous algorithm that receives as input a graph $G = (V,E)$ with a weight function $w : E \\rightarrow {\\mathbb R}_{\\geq 0}$ and outputs a labelled tree $T$ with vertex set $V$ that explicitly determines for every pair of vertices $u,v \\in V$ a minimum weight edge-cut of $G$ separating $u$ and $v$. The purpose of this note is to use uncrossed minimum cut bases to give a simple alternate correctness proof, together with a non-algorithmic proof of the existence of this tree $T$.",
+   "abs": "https://arxiv.org/abs/2612.45294",
+   "pdf": "https://arxiv.org/pdf/2612.45294"
+  }
+ ],
+ "listed_new": 177,
+ "listed_cross": 56
+}
